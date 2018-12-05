@@ -1,31 +1,27 @@
-All challenge pages are listed below; every challenge has sections titled "Background", "Solutions", and "Resources". Each of these challenges has a museum librarian listed as the owner, and lists a primary goal of either: expanding public access, improving AMNH research, or enhancing education.
-
-The top of every challenge page has a listing of all the **Hackathon Projects** created to solve it.
+All challenge pages are listed below; every challenge has sections titled "Background", "Solutions", and "Resources". Each of these challenges has a museum stakeholder listed as the owner and with primary goals that help them expand their research.
 
 The **Background** describes the problem(s) that the challenge is attempting to solve and overall goals.
 
-Each challenge proposes several **Solutions** which a team of 5 or more people could successfully build a working prototype of during the hackathon.
+Each challenge proposes several **Solutions** which a team of 5 or more people could successfully build a working prototype or a proof of concept of during the hackathon.
 
-Lastly, the **Resources** section contains links to relevant datasets, documentation, formats, or downloads of sample files specifically for the solutions to that challenge. Sample files are often included in this GitHub repository (_<> Code_ tab above), under the "challenges" directory, in a sub-directory named for the challenge.
+Lastly, the **Resources** section contains links to relevant datasets, documentation, formats, or downloads of sample files specifically for the solutions to that challenge. Sample files are often included in this GitHub repository (_<> Code_ tab above), under the "challenges" directory, in a sub-directory named for the challenge - however, some datasets are only available directly from a hard drive due to restrictions on widely publishing the data. Please ask hackathon organizers if you're looking for data from hard drives! More data may also be available by directly asking the museum stakeholders.
 
 ---
 
-* [**AMNH API Portal**](https://github.com/amnh/HackTheStacks/wiki/AMNH-API-Portal): A Unified Online Gateway for AMNH APIs (**4 solutions**) {_Jen Cwiok_} **_{Expanding Public Access}_**
+* [**Untold Stories of Women in Science**](https://github.com/amnh/HackTheDeep/wiki/Untold-Stories-of-Women-in-Science): Tell the Story of a Prominent Female Scientist, Explorer, or Researcher from the Museum {_[**Christine Johnson**](https://github.com/amnh/HackTheDeep/wiki/Christine-Johnson)_}
 
-* [**Cabinet of Curiosities**](https://github.com/amnh/HackTheStacks/wiki/Cabinet-of-Curiosities): Use the Museum's Library and Special Collections to Create Engaging Experiences (**As many solutions as needed**) {_Rebecca Morgan_} **_{Expanding Public Access}_**
+* [**Stinger Inspector**](https://github.com/amnh/HackTheDeep/wiki/Stinger-Inspector): Use Computer Vision and Machine Learning to Reclassify Cnidarians. {_[**Estefania Rodriguez and Luciana Gusmão**](https://github.com/amnh/HackTheDeep/wiki/Estefania-Rodriguez-and-Luciana-Gusm%C3%A3o)_}
 
-* [**Expedition Tracker**](https://github.com/amnh/HackTheStacks/wiki/Expedition-Tracker): Build an ArchivesSpace Integrated Tool to Track/Manage Fieldnotes / Expedition Media (**2 solutions**) {_Greg Raml_} **_{Improving AMNH Research}_**
+* [**Virtual Fossil Fragmenter**](https://github.com/amnh/HackTheDeep/wiki/Virtual-Fossil-Fragmenter): Use Computer Vision and 3D Modeling to Identify Fossil Fragments of Shells, Bivalves, Trilobites. {_[**Melanie Hopkins**](https://github.com/amnh/HackTheDeep/wiki/Melanie-Hopkins)_}
 
-* [**Find the Hidden Object**](https://github.com/amnh/HackTheStacks/wiki/Find-the-Hidden-Object): Use Computer Vision, Shape and Object Recognition to Tag Images with Richer Metadata (**3 solutions**) {_Stacy Schiff_} **_{Improving AMNH Research}_**
+* [**Iron Out the Kinks**](https://github.com/amnh/HackTheDeep/wiki/Iron-Out-the-Kinks): Create Tools to Automate Rendering 3D Models of Marine Microbes from 2D Cross-sections. {_[**Eunsoo Kim and Aaron Heiss**](https://github.com/amnh/HackTheDeep/wiki/Eunsoo-Kim-and-Aaron-Heiss)_}
 
-* [**Library Metasearch**](https://github.com/amnh/HackTheStacks/wiki/Library-Metasearch): Create a Unified Interface to Browse All Internal and External Reference Descriptions ("Instant Answers") (**4-5 solutions**) {_Iris Lee_} **_{Expanding Public Access}_**
+* [**The Eye of Maria**](https://github.com/amnh/HackTheDeep/wiki/The-Eye-of-Maria): Create Animations and Interactive Tools to Understand the Motion of Sailing Objects in the Vicinity of a Hurricane. {_[**David Lindo**](https://github.com/amnh/HackTheDeep/wiki/David-Lindo)_}
 
-* [**Mine For Specimens**](https://github.com/amnh/HackTheStacks/wiki/Mine-For-Specimens): Discover and Dynamically Create Reference Links Between Publications and Catalogued Specimens (**3 solutions**) {_Mai Reitmeyer_} **_{Improving AMNH Research}_**
+* [**Map The Collections**](https://github.com/amnh/HackTheDeep/wiki/Map-The-Collections): Georeference Collections Specimens to Visualize Expeditions and Ecosystems in Space and Time. {_[**Christine Johnson**](https://github.com/amnh/HackTheDeep/wiki/Christine-Johnson)_}
 
-* [**Museum Time Machine**](https://github.com/amnh/HackTheStacks/wiki/Museum-Time-Machine): Create a User Experience that Virtually "Recreates" the Museum at Various Points in History (**2-3 solutions**) {_Tom Baione_} **_{Enhancing Education}_**
+* [**Trilobite Bits**](https://github.com/amnh/HackTheDeep/wiki/Trilobite-Bits): Use computer vision to count the segments of or identify other characteristics of trilobites. {_[**Melanie Hopkins**](https://github.com/amnh/HackTheDeep/wiki/Melanie-Hopkins)_}
 
-* [**Snippet Search**](https://github.com/amnh/HackTheStacks/wiki/Snippet-Search): Build an Improved Interface on DSpace to Add Context to Keyword Searches and Provide "Snippet" Search Results (**1 solution**) {_Mai Reitmeyer_} **_{Improving AMNH Research}_**
+* [**Find The Plastic Flow**](https://github.com/amnh/HackTheDeep/wiki/Find-The-Plastic-Flow): Map, Animate, and Quantify Sources and Travel Times of Plastic Found in the Gyres of The Great Pacific Garbage Patch. {_[**David Lindo**](https://github.com/amnh/HackTheDeep/wiki/David-Lindo)_}
 
-* [**The Evolution of Darwin's Notes**](https://github.com/amnh/HackTheStacks/wiki/The-Evolution-of-Darwin's-Notes): Use Computer Vision to Explore Darwin's Own "Excised" Notes on Evolution and Piece Them Together (**2-3 solutions**) {_David Kohn_} **_{Enhancing Education}_**
-
-* [**The Story of Natural History**](https://github.com/amnh/HackTheStacks/wiki/The-Story-of-Natural-History): Create A Narrative that Answers the Question: "What is Natural History?" (**As many solutions as needed**) {_Mike Caprio_} **_{Enhancing Education}_**
+* [**Painting the Ocean**](https://github.com/amnh/HackTheDeep/wiki/Painting-the-Ocean): Design Software or Tools that Identify the Path of a Particle or an Oil Spill Using Imagery. {_[**David Lindo**](https://github.com/amnh/HackTheDeep/wiki/David-Lindo)_}
