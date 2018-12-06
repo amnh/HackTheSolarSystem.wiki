@@ -1,0 +1,69 @@
+Asteroids versus meteorites
+
+Studying meteorites and their composition tells us about the solar system
+
+Dynamical history of the solar system 
+Composition and distribution of the elements in the solar system 
+Learn a lot about planetary geology through meteorites - ground truth from meteorites, actual samples from other planets
+Mars and Moon and planetissimal 
+Ceres is a dwarf planet
+
+Mineral phase identification in the samples
+TIFF images 
+
+Cut a little chunk off the large samples
+physical preparation
+mounting
+polishing
+
+Electron microprobe - image on the amng.org website
+Put samples in the probe
+Specialized filament that shoots a beam of electrons at the sample
+The elements in the sample are excited and give off readings to the spectrometer each is 
+1 micron beam is hitting a lot of atoms and getting back a 
+Captures only that element 
+Get out maps of the element intensities
+
+Amount of energy changes depending on the composition - more iron, higher signal
+
+Counts per second per nanoamp beam current SHOULD be the same
+
+32-bit grayscale TIFF map is created
+intensities don't necessarily "translate" to conditions of the electron microprobe
+
+Conditions can change the results of the map creation
+--------
+Amount of time pointing the beam at that spot
+Energy of the beam
+
+Metadata of the conditions needs to be part of the input
+
+
+Proprietary microprobe software outputs 8-bit or 32-bit in grayscale and it also 
+Mosaics of maps that need to be stitched together when it's a larger object - with code written in IDL (interactive data language, used a lot in astro, lots of legacy code written in it for astro stuff from spacecraft)
+use illustrator to 
+
+Use "standard" to normalize the maps, NIST standards which are a metal alloy with a specific composition, use it to correlate against maps to calculate real numbers.
+
+Combinations of maps, combine the pixels - does it fall in this range? - then it's this mineral
+"What pixel is this mineral"?
+image processing pixel by pixel
+Give the software maps of the standards
+Pick the ranges of intensities for each standard
+Do calculations to convert stoichiometry to masses
+
+element to mineral "matrix"?
+
+
+get tutorials from Denton for process
+
+
+round things are "chondrules" - how would you recognize it with computer vision/ML
+crystals in a glass - a glass bead
+
+User defined parameters to "filter" minerals / elements out of or into an image
+Fe Ni S
+
+ENVI GIS - good lead of software to emulate (tries to figure out which pixel is a tree, which is a house - CIA uses it)
+Rasters 
+Hyperspectral Raster Stack - 8 to 10 element maps, trying to look at each pixel in the stack to determine the minerality of that pixel
