@@ -67,3 +67,5 @@ Fe Ni S
 ENVI GIS - good lead of software to emulate (tries to figure out which pixel is a tree, which is a house - CIA uses it)
 Rasters 
 Hyperspectral Raster Stack - 8 to 10 element maps, trying to look at each pixel in the stack to determine the minerality of that pixel
+
+Principal Component Analysis (statistical)
