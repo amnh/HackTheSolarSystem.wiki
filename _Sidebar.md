@@ -1,7 +1,7 @@
 ### [Challenges](https://github.com/amnh/HackTheDeep/wiki/Challenges)
 
 * [**Untold Stories of Women in Science**](https://github.com/amnh/HackTheDeep/wiki/Untold-Stories-of-Women-in-Science)
-* [**Stinger Inspector**](https://github.com/amnh/HackTheDeep/wiki/Stinger-Inspector)
+* [**Element Pixel Identification**](https://github.com/amnh/HackTheSolarSystem/wiki/Element-Pixel-Identification)
 * [**Virtual Fossil Fragmenter**](https://github.com/amnh/HackTheDeep/wiki/Virtual-Fossil-Fragmenter)
 * [**Iron Out the Kinks**](https://github.com/amnh/HackTheDeep/wiki/Iron-Out-the-Kinks)
 * [**The Eye of Maria**](https://github.com/amnh/HackTheDeep/wiki/The-Eye-of-Maria)
