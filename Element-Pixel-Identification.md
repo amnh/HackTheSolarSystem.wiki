@@ -69,3 +69,5 @@ Rasters
 Hyperspectral Raster Stack - 8 to 10 element maps, trying to look at each pixel in the stack to determine the minerality of that pixel
 
 Principal Component Analysis (statistical)
+
+Denton has modules written in IDL that input the data of elements/minerals
