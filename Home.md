@@ -1,6 +1,6 @@
 ## Welcome To The Hack The Solar System Challenge Wiki!
 
-![](https://github.com/amnh/HackTheDeep/blob/master/images/American-Museum-of-Natural-History-New-York-blue-whale.jpg)
+![](https://github.com/amnh/HackTheSolarSystem/blob/master/images/PIA12114%7Eorig.jpg)
 
 ---
 
