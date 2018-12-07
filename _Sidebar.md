@@ -1,7 +1,7 @@
 ### [Challenges](https://github.com/amnh/HackTheDeep/wiki/Challenges)
 
 * [**Untold Stories of Women in Science**](https://github.com/amnh/HackTheDeep/wiki/Untold-Stories-of-Women-in-Science)
-* [**Map the Meteorites**](https://github.com/amnh/HackTheSolarSystem/wiki/Element-Pixel-Identification)
+* [**Map the Meteorites**](https://github.com/amnh/HackTheSolarSystem/wiki/Map-the-Meteorites)
 * [**Track The Stardust**](https://github.com/amnh/HackTheSolarSystem/wiki/Track-The-Stardust)
 * [**Iron Out the Kinks**](https://github.com/amnh/HackTheDeep/wiki/Iron-Out-the-Kinks)
 * [**The Eye of Maria**](https://github.com/amnh/HackTheDeep/wiki/The-Eye-of-Maria)
