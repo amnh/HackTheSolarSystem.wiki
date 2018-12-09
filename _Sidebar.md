@@ -1,7 +1,7 @@
 ### [Challenges](https://github.com/amnh/HackTheSolarSystem/wiki/Challenges)
 
 * [**Untold Stories of Women in Science**](https://github.com/amnh/HackTheSolarSystem/wiki/Untold-Stories-of-Women-in-Science)
-* [**Map the Meteorites**](https://github.com/amnh/HackTheSolarSystem/wiki/Map-the-Meteorites)
+* [**Meteorite Mineral Mapping**](https://github.com/amnh/HackTheSolarSystem/wiki/Meteorite-Mineral-Mapping)
 * [**Track The Stardust**](https://github.com/amnh/HackTheSolarSystem/wiki/Track-The-Stardust)
 * [**Bubbles In A Rock**](https://github.com/amnh/HackTheSolarSystem/wiki/Bubbles-In-A-Rock)
 * [**The Eye of Maria**](https://github.com/amnh/HackTheSolarSystem/wiki/The-Eye-of-Maria)
