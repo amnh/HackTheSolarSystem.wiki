@@ -17,7 +17,7 @@
 * [**Denton Ebel**](https://github.com/amnh/HackTheSolarSystem/wiki/Denton-Ebel)
 * [**Marina Gemma**](https://github.com/amnh/HackTheSolarSystem/wiki/Marina-Gemma)
 * [**Sam Alpert**](https://github.com/amnh/HackTheSolarSystem/wiki/Sam-Alpert)
-* [**Eunsoo Kim and Aaron Heiss**](https://github.com/amnh/HackTheSolarSystem/wiki/Eunsoo-Kim-and-Aaron-Heiss)
+* [**Kim Fendrich**](https://github.com/amnh/HackTheSolarSystem/wiki/Kim-Fendrich)
 * [**David Lindo**](https://github.com/amnh/HackTheSolarSystem/wiki/David-Lindo)
 
 ### [Home](https://github.com/amnh/HackTheSolarSystem/wiki)
