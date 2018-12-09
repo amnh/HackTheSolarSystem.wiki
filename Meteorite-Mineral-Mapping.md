@@ -1,3 +1,36 @@
+> #### This is the description of the challenge
+
+## Background
+
+_**Please note: this is an important note regarding this challenge.**_
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+
+![](https://github.com/amnh/HackTheDeep/blob/master/images/image.png)
+_**This is the caption for the image linked above**_
+
+---
+
+## Solutions
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+
+Some possible solutions might be:
+
+* _**A solution involving a thing.**_ What's the best way to make this thing?
+
+* _**Anything else you can think of!**_
+
+---
+
+## Resources
+
+* [A Link To A Resource](https://www.amnh.org/): This is a valuable resource.
+
+---
+
+> #### Challenge owner: [Jane Doe](https://github.com/amnh/HackTheDeep/wiki/)
+
 We map the abundances of 10 elements in each pixel of 2D polished slices of meteorite, producing registered stacks of element maps of those surfaces. Ebel at al. (GCA 2016, Fig 1) show R-G-B element map combinations where dark red are pyroxene MgSiO3, bright red are olivine Mg2SiO4, etc. This is like a multi-spectral analysis or multivariable discriminant (PCA?) problem of classifying pixels by element ratios. We want to identify the mineral identity (from a set of maybe 8-10) of each pixel. Our existing algorithms are not very sophisticated. Can we do better without requiring deeper information than just the maps?
 
 Asteroids versus meteorites
