@@ -14,7 +14,7 @@
 
 ### [Museum Stakeholders](https://github.com/amnh/HackTheSolarSystem/wiki/Museum-Stakeholders)
 
-* [**Estefania Rodriguez and Luciana Gusmão**](https://github.com/amnh/HackTheSolarSystem/wiki/Estefania-Rodriguez-and-Luciana-Gusm%C3%A3o)
+* [**Denton Ebel**](https://github.com/amnh/HackTheSolarSystem/wiki/Denton-Ebel)
 * [**Melanie Hopkins**](https://github.com/amnh/HackTheSolarSystem/wiki/Melanie-Hopkins)
 * [**Christine Johnson**](https://github.com/amnh/HackTheSolarSystem/wiki/Christine-Johnson)
 * [**Eunsoo Kim and Aaron Heiss**](https://github.com/amnh/HackTheSolarSystem/wiki/Eunsoo-Kim-and-Aaron-Heiss)
