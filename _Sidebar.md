@@ -4,7 +4,7 @@
 * [**Meteorite Mineral Mapping**](https://github.com/amnh/HackTheSolarSystem/wiki/Meteorite-Mineral-Mapping)
 * [**Track The Stardust**](https://github.com/amnh/HackTheSolarSystem/wiki/Track-The-Stardust)
 * [**Bubbles In A Rock**](https://github.com/amnh/HackTheSolarSystem/wiki/Bubbles-In-A-Rock)
-* [**The Eye of Maria**](https://github.com/amnh/HackTheSolarSystem/wiki/The-Eye-of-Maria)
+* [**Planetary Fluid Dynamics**](https://github.com/amnh/HackTheSolarSystem/wiki/Planetary-Fluid-Dynamics)
 * [**Map The Collections**](https://github.com/amnh/HackTheSolarSystem/wiki/Map-The-Collections)
 * [**Trilobite Bits**](https://github.com/amnh/HackTheSolarSystem/wiki/Trilobite-Bits)
 * [**Find The Plastic Flow**](https://github.com/amnh/HackTheSolarSystem/wiki/Find-The-Plastic-Flow)
