@@ -17,6 +17,14 @@ mounting
 polishing
 
 Electron microprobe - image on the amng.org website
+
+The electron microprobe facility at AMNH houses a 5-spectrometer Cameca SX-100 that was installed in July 1996. This probe can detect and analyze elements from B to U at concentrations as low as 0.01 weight percent. Stage movement has a resolution of 0.5 µm. The Bruker energy dispersive spectrometer system is fully integrated with the Cameca quantification software. The laboratory is managed by Adrian Fiege. The electron microprobe laboratory is a joint facility shared between the Museum and Columbia University's Lamont-Doherty Earth Observatory. The AMNH seeks to hire a PhD-level staff member to manage the facility upon Dr. Fiege's departure (please see careers page at AMNH).
+
+X-ray spectrometry
+
+ProbeForEPMA, ProbeImage, and Cameca PeakSight software for automated data acquistion and processing.
+Bruker Esprit v1.8 EDS acquisition software.
+
 Put samples in the probe
 Specialized filament that shoots a beam of electrons at the sample
 The elements in the sample are excited and give off readings to the spectrometer each is 
