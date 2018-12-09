@@ -3,7 +3,7 @@
 * [**Untold Stories of Women in Science**](https://github.com/amnh/HackTheSolarSystem/wiki/Untold-Stories-of-Women-in-Science)
 * [**Map the Meteorites**](https://github.com/amnh/HackTheSolarSystem/wiki/Map-the-Meteorites)
 * [**Track The Stardust**](https://github.com/amnh/HackTheSolarSystem/wiki/Track-The-Stardust)
-* [**Iron Out the Kinks**](https://github.com/amnh/HackTheSolarSystem/wiki/Iron-Out-the-Kinks)
+* [**Bubbles In A Rock**](https://github.com/amnh/HackTheSolarSystem/wiki/Bubbles-In-A-Rock)
 * [**The Eye of Maria**](https://github.com/amnh/HackTheSolarSystem/wiki/The-Eye-of-Maria)
 * [**Map The Collections**](https://github.com/amnh/HackTheSolarSystem/wiki/Map-The-Collections)
 * [**Trilobite Bits**](https://github.com/amnh/HackTheSolarSystem/wiki/Trilobite-Bits)
