@@ -1,12 +1,14 @@
-> #### Create Tools to Automate Rendering 3D Models of Marine Microbes from 2D Cross-sections
-
-### Hackathon Findings
-
-## Hackathon Projects
-
-* [Project Goop](https://github.com/HackTheDeep/teamgoop) by [Team Goop](https://github.com/orgs/HackTheDeep/teams/team-goop) and their [presentation](https://github.com/amnh/HackTheDeep/blob/master/presentations/12%20Team%20Goop.pptx)
+> #### Use Computer Vision and Machine Learning to Discover and Segment Chondrules in Meteorites
 
 ## Background
+
+Computed tomography (CT) is valuable in yielding interpretable tiff stacks of 3D density structure (x-ray attenuation/voxel, 16-bit) of ~1cc samples of meteorite. For example, the stack here would be a target for segmentation (I now have better tiff renderings of this raw data from 2004, which I would point to in the final description):
+http://research.amnh.org/~debel/meteorites/Semarkona/Sem2wc-ts2-Xtif8/
+The chondrules are the round things. This is a grayscale image analysis problem we approached in 2004 (Schoenbeck et al. 2004 abs) for an easier meteorite to segment. Can we segment the round things in Semarkona automatically?
+
+Sub challenge) Find the frame in the tomography - at what point does the flat polished edge of a sample correlate to a frame in the tomography of the rock?
+
+Bubbles (chondrules) in a rock often join together as “dumbells” (Blob3D, UT Austin, Denton has source code)
 
 The oceans are home to vast multitudes of micro-organisms. Up to 90% of the biomass in the ocean (the weight of all its life) is made up of single-celled microbes. At the American Museum of Natural History, efforts are underway to discover and understand this host of living creatures, which could be a variety of many millions of (or even a billion!) different kinds of microbes. In the normal course of studying living things, specimens are added to collections and their genetic and physical structure is analyzed - but how do we study the structure of a single celled organism? When it comes to studying marine microbes, they must be collected from marine expeditions and cultured (kept alive in solutions) in laboratory conditions; AMNH keeps many hundreds of living cultures for study, some of which are the only living cultures of those microbes in the world.
 
