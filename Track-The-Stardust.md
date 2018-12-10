@@ -33,7 +33,9 @@ Some possible solutions might be:
 
 The Stardust mission returned samples from comet Wild 2, embedded at 6km/sec in silica aerogel tiles. We have imaged individual tracks and particles in 3D at high spatial resolution using a laser scanning confocal microscope (LCSM). We want to segment the tracks so we can know their cross-sectional area with depth in aerogel. With chemical maps of particle distribution (synchrotron XRF), we could use this data to reconstruct the original properties of the impacting grains, by reverse modeling the hypervelocity impacts. Greenberg et al. (MaPS 2012, Fig 1) did segmentation by hand. The contrast between aerogel (99% air) and air is small! This is a grayscale image analysis problem. Can we segment a track? Twenty tracks?
 
-Some are like “turnips” (volatile, explosive particles) and some are like “carrots”
+Some are like "turnips" (volatile, explosive particles) and some are like "carrots"
+
+In 2006, NASA’s Stardust mission returned a capsule to Earth with particles collected from the coma of comet 81P/Wild 2. Cometary particles were collected by impact into low-density silica aerogel at a relative velocity of 6.1 km/s. Upon impacting the aerogel, particles were heated, partially volatilized, and disaggregated, leaving behind tracks of melted and compressed aerogel and void space in their wake. Track morphology provides insight into the original properties of the impactor. We have imaged tracks and particles in 3D at high spatial resolution using a laser scanning confocal microscope (LSCM). By measuring characteristics such as track volume, entry hole size, and cross-sectional profiles, we have been able to reconstruct the original impactor size and volume of volatilized material. These results, in conjunction with synchrotron-based X-ray fluorescence maps of the material within the track, allow us to estimate hypervelocity particle ablation rates as well. Ultimately, we would like to reverse model these hypervelocity impacts to uncover the size, shape, porosity, and chemical composition of whole Stardust impactors. Previously, we have manually segmented tracks to measure their cross-sectional area with depth. However, this method is tedious and the contrast between aerogel (99% air) and the surrounding air is minimal, which is a grayscale image analysis problem. Ideally, there would be an automated method to segment tracks accurately, so the physical characteristics of the tracks may be measured.
 
 Looking at comet dust samples tells us about the nature of the comet from which it came
 early stages of solar system formation
@@ -48,7 +50,7 @@ Compare the track to the structure of the material
 
 Confocal (laser) scan looks at light reflected back by the shape of the track
 
-Synchotron X-ray flouresence (SXRF, 2 micron spot, can only do calcium and things heavier, rare earth, titanium) shows the "debris" left behind by the particle's impact and "scraping" along the track.
+Synchotron X-ray fluorescence (SXRF, 2 micron spot, can only do calcium and things heavier, rare earth, titanium) shows the "debris" left behind by the particle's impact and "scraping" along the track.
 
 ISALE - impact modeling code, Denton knows the writers of the code
 Equation state of aerogel
