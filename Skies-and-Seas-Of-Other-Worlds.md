@@ -1,12 +1,8 @@
 > #### Design software to identify the fate and transport of an oil patch in the surfzone using drone imagery
 
-### Hackathon Findings
-
-## Hackathon Projects
-
-* [Paint The Ocean](https://github.com/HackTheDeep/paint-the-ocean) by [Newmans](https://github.com/orgs/HackTheDeep/teams/newmans) and their [presentation](https://github.com/amnh/HackTheDeep/blob/master/presentations/7%20Newmans.key)
-
 ## Background
+
+[Simulations of Planetary Climates with ROCKE-3D at NASA GISS](https://data.giss.nasa.gov/rocke3d/maps/)
 
 Unmanned aerial vehicles (UAVs) are relatively small, remotely operated aircraft that are becoming increasingly
 popular as environmental surveying platforms. Their ability to fly in any direction greatly simplifies launching and landing procedures, making them an ideal instrument for monitoring otherwise difficult-to access and highly dynamic areas, in particular surfzones (Brouwer et al 2014).
