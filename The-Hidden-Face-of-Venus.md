@@ -1,24 +1,8 @@
 > #### Georeference Collections Specimens to Visualize Expeditions and Ecosystems in Space and Time
 
-_**SPECIAL NOTE: This is a major challenge with extensive scope, and likely requires a minimum of three teams working in parallel cooperation with each other to produce a full proof of concept and data transformation and visualization pipeline.**_
-
-* [GS Map the Collections](https://github.com/HackTheDeep/gs-map-the-collections) by [GS@HackTheDeep](https://github.com/orgs/HackTheDeep/teams/gs-hackthedeep) and their [presentation](https://github.com/amnh/HackTheDeep/blob/master/presentations/11a%20GS%40HACK%20THE%20DEEP.pptx)
-
-* [Map Collections Geocoding](https://github.com/HackTheDeep/map-collections-geocoding) by [Oceanocoders](https://github.com/orgs/HackTheDeep/teams/oceanocoders)
-
-* [MTC Class Order Names](https://github.com/HackTheDeep/mtc-classordernames) by [Porifera](https://github.com/orgs/HackTheDeep/teams/porifera)
-
-* [Greatest Maps Vol 3](https://github.com/HackTheDeep/greatest-maps-volume-3) by [Team E](https://github.com/orgs/HackTheDeep/teams/team-e) and their [presentation](https://github.com/amnh/HackTheDeep/blob/master/presentations/9%20Brogrammers.pptx)
-
-* **Collections Data Shamwow** [repo 1](https://github.com/HackTheDeep/map-collections-data-shamwow) [repo 2](https://github.com/HackTheDeep/mapcollectionAPI) [repo 3](https://github.com/HackTheDeep/MapTheCollections.Collection-Validator) by [Team I](https://github.com/orgs/HackTheDeep/teams/team-i) and their [presentation](https://github.com/amnh/HackTheDeep/blob/master/presentations/8%20Team%20I.pptx)
-
-* [Map Collections MapViz](https://github.com/HackTheDeep/map-collections-mapviz) by [Team L](https://github.com/orgs/HackTheDeep/teams/team-l) and their [presentation](https://github.com/amnh/HackTheDeep/blob/master/presentations/10%20Team%20L.pptx)
-
-* **Map The Collections Visualize** [repo 1](https://github.com/HackTheDeep/MapCollectionsTeamV) [repo 2](https://github.com/HackTheDeep/MapTheCollectionsVisualize) [repo 3](https://github.com/HackTheDeep/TEAM-V-Map-The-Collections) by [Team V](https://github.com/orgs/HackTheDeep/teams/team-v) and their [presentation](https://github.com/amnh/HackTheDeep/blob/master/presentations/11%20Team%20V.pptx)
-
 ## Background
 
-Museum collections are the backbone of their respective institutions, and the American Museum of Natural History is no exception. Of the 33 million specimens and artifacts housed in the Museum, approximately 24 million of them (comprised of about 500,000 species) are part of the collections of the Division of Invertebrate Zoology. The staff in the Division of Invertebrate Zoology study and archive the living non-vertebrate animals, which make up 95% of all animal species. Most of the specimens are terrestrial arthropods, but there are large collections of marine and freshwater invertebrates.
+Left and right facing radar (SAR) images of Venus surface (clouds are opaque to visible light) could be combined to produce accurate topographic maps. The open source [NASA Ames Stereo Pipeline](https://www.sciencedirect.com/science/article/abs/pii/S0924271616300107) cannot handle radar stereo images. Can we adapt it to do so?
 
 ![](https://github.com/amnh/HackTheDeep/blob/master/images/urchins.jpg)
 _**A drawer full of urchins from the Invertebrate collections**_
