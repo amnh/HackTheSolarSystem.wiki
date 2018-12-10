@@ -2,7 +2,7 @@
 
 ## Background
 
-Left and right facing radar (SAR) images of Venus surface (clouds are opaque to visible light) could be combined to produce accurate topographic maps. The open source [NASA Ames Stereo Pipeline](https://www.sciencedirect.com/science/article/abs/pii/S0924271616300107) cannot handle radar stereo images. Can we adapt it to do so?
+Left and right facing radar (SAR) images of Venus surface (clouds are opaque to visible light) could be combined to produce accurate topographic maps. The open source [NASA Ames Stereo Pipeline](https://ti.arc.nasa.gov/tech/asr/groups/intelligent-robotics/ngt/stereo/) cannot handle radar stereo images. Can we adapt it to do so? This [paper on production of digital elevation models](https://www.sciencedirect.com/science/article/abs/pii/S0924271616300107) may be helpful!
 
 ![](https://github.com/amnh/HackTheDeep/blob/master/images/urchins.jpg)
 _**A drawer full of urchins from the Invertebrate collections**_
