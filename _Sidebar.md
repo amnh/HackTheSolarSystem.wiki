@@ -16,10 +16,10 @@
 ### [Museum Stakeholders](https://github.com/amnh/HackTheSolarSystem/wiki/Museum-Stakeholders)
 
 * [**Denton Ebel**](https://github.com/amnh/HackTheSolarSystem/wiki/Denton-Ebel)
-* [**Marina Gemma**](https://github.com/amnh/HackTheSolarSystem/wiki/Marina-Gemma)
-* [**Sam Alpert**](https://github.com/amnh/HackTheSolarSystem/wiki/Sam-Alpert)
-* [**Kim Fendrich**](https://github.com/amnh/HackTheSolarSystem/wiki/Kim-Fendrich)
 * [**David Lindo**](https://github.com/amnh/HackTheSolarSystem/wiki/David-Lindo)
+* [**Samuel Alpert**](https://github.com/amnh/HackTheSolarSystem/wiki/Samuel-Alpert)
+* [**Marina Gemma**](https://github.com/amnh/HackTheSolarSystem/wiki/Marina-Gemma)
+* [**Kim Fendrich**](https://github.com/amnh/HackTheSolarSystem/wiki/Kim-Fendrich)
 
 ### [Home](https://github.com/amnh/HackTheSolarSystem/wiki)
 
