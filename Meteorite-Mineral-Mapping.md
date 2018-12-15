@@ -31,6 +31,8 @@ Some possible solutions might be:
 
 > #### Challenge owner: [Jane Doe](https://github.com/amnh/HackTheDeep/wiki/)
 
+[MIPAR software to try](https://www.mipar.us/news.html)
+
 We map the abundances of 10 elements in each pixel of 2D polished slices of meteorite, producing registered stacks of element maps of those surfaces. Ebel at al. (GCA 2016, Fig 1) show R-G-B element map combinations where dark red are pyroxene MgSiO3, bright red are olivine Mg2SiO4, etc. This is like a multi-spectral analysis or multivariable discriminant (PCA?) problem of classifying pixels by element ratios. We want to identify the mineral identity (from a set of maybe 8-10) of each pixel. Our existing algorithms are not very sophisticated. Can we do better without requiring deeper information than just the maps?
 
 Asteroids versus meteorites
