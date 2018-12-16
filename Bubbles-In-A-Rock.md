@@ -66,4 +66,4 @@ _**Please note: because some of the files for this challenge are not yet publish
 
 ---
 
-> #### Challenge owner: [Eunsoo Kim and Aaron Heiss](https://github.com/amnh/HackTheDeep/wiki/Eunsoo-Kim-and-Aaron-Heiss)
+> #### Challenge owner: [**Denton Ebel**](https://github.com/amnh/HackTheSolarSystem/wiki/Denton-Ebel)
