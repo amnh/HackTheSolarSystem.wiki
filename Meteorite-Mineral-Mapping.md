@@ -90,6 +90,4 @@ get tutorials from Denton for process
 Denton has modules written in IDL that input the data of elements/minerals
 ---
 
-> #### Challenge owners: [Jane Doe](https://github.com/amnh/HackTheDeep/wiki/)
-
-
+> #### Challenge owners: [**Marina Gemma**](https://github.com/amnh/HackTheSolarSystem/wiki/Marina-Gemma) and [**Samuel Alpert**](https://github.com/amnh/HackTheSolarSystem/wiki/Samuel-Alpert)
