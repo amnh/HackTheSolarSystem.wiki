@@ -10,6 +10,9 @@ Sub challenge) Find the frame in the tomography - at what point does the flat po
 
 Bubbles (chondrules) in a rock often join together as “dumbells” (Blob3D, UT Austin, Denton has source code)
 
+round things are "chondrules" - how would you recognize it with computer vision/ML
+crystals in a glass - a glass bead
+
 The oceans are home to vast multitudes of micro-organisms. Up to 90% of the biomass in the ocean (the weight of all its life) is made up of single-celled microbes. At the American Museum of Natural History, efforts are underway to discover and understand this host of living creatures, which could be a variety of many millions of (or even a billion!) different kinds of microbes. In the normal course of studying living things, specimens are added to collections and their genetic and physical structure is analyzed - but how do we study the structure of a single celled organism? When it comes to studying marine microbes, they must be collected from marine expeditions and cultured (kept alive in solutions) in laboratory conditions; AMNH keeps many hundreds of living cultures for study, some of which are the only living cultures of those microbes in the world.
 
 ![](https://github.com/amnh/HackTheDeep/blob/master/images/protists.png)
