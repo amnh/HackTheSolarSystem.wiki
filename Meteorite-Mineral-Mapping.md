@@ -20,9 +20,10 @@ Amount of energy changes depending on the composition - more iron, higher signal
 Get out maps of the element intensities
 TIFF images 
 
-Electron microprobe - image on the amnh.org website
-
 The electron microprobe laboratory at AMNH is a joint facility shared between the Museum and Columbia University's Lamont-Doherty Earth Observatory; it houses a 5-spectrometer Cameca SX-100 that was installed in July 1996. This probe can detect and analyze elements from Beryllium to Uranium at concentrations as low as 0.01 weight percent and its stage movement has a resolution of 0.5 µm (microns).
+
+![](https://www.amnh.org/var/ezflow_site/storage/images/empa-at-eps/2223104-1-eng-US/empa-at-eps_full_1220.jpg)
+_**The electron microprobe laboratory at AMNH with the Cameca SX-100 pictured on the far right.**_
 
 ---
 
