@@ -7,7 +7,7 @@
 * [**Bubbles In A Rock**](https://github.com/amnh/HackTheSolarSystem/wiki/Bubbles-In-A-Rock)
 * [**Skies And Seas Of Other Worlds**](https://github.com/amnh/HackTheSolarSystem/wiki/Skies-And-Seas-Of-Other-Worlds)
 * [**The Hidden Face of Venus**](https://github.com/amnh/HackTheSolarSystem/wiki/The-Hidden-Face-of-Venus)
-* [**Trilobite Bits**](https://github.com/amnh/HackTheSolarSystem/wiki/Trilobite-Bits)
+* [**A Martian Quilt**](https://github.com/amnh/HackTheSolarSystem/wiki/A-Martian-Quilt)
 * [**Find The Plastic Flow**](https://github.com/amnh/HackTheSolarSystem/wiki/Find-The-Plastic-Flow)
 * [**Painting the Ocean**](https://github.com/amnh/HackTheSolarSystem/wiki/Painting-the-Ocean)
 
