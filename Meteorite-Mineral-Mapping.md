@@ -78,16 +78,16 @@ Fe Ni S
 
 * [A Link To A Resource](https://www.amnh.org/): This is a valuable resource.
 
-ProbeForEPMA, ProbeImage, and Cameca PeakSight software for automated data acquistion and processing.
+* ProbeForEPMA, ProbeImage, and Cameca PeakSight software for automated data acquistion and processing.
 Bruker Esprit v1.8 EDS acquisition software.
 
-[MIPAR software to try](https://www.mipar.us/news.html)
+* [MIPAR software to try](https://www.mipar.us/news.html)
 
-ENVI GIS - good lead of software to emulate (tries to figure out which pixel is a tree, which is a house - CIA uses it)
+* ENVI GIS - good lead of software to emulate (tries to figure out which pixel is a tree, which is a house - CIA uses it)
 
-get tutorials from Denton for process
+* get tutorials from Denton for process
 
-Denton has modules written in IDL that input the data of elements/minerals
+* Denton has modules written in IDL that input the data of elements/minerals
 ---
 
 > #### Challenge owners: [**Marina Gemma**](https://github.com/amnh/HackTheSolarSystem/wiki/Marina-Gemma) and [**Samuel Alpert**](https://github.com/amnh/HackTheSolarSystem/wiki/Samuel-Alpert)
