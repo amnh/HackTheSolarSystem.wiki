@@ -2,7 +2,7 @@
 
 ## Background
 
-Meteorites are pieces of the solar system that have impacted into another object in the solar system. They can come from asteroids, meteoroids (pieces of asteroid), comets, or even from other planets or moons (natural satellites)... terrestrial meteorites are just a solid chunk from any natural object in the solar system that survives atmospheric entry and lands on the Earth (meteors are just flashes of light, because they burn up completely on the way down).
+Meteorites are pieces of the solar system that have impacted into and landed on another object in the solar system. They can come from asteroids, meteoroids (pieces of asteroid), comets, or even from other planets or moons (natural satellites)... terrestrial meteorites are just a solid chunk from any natural object in the solar system that survives atmospheric entry and lands on the Earth (meteors are just flashes of light, because they burn up completely on the way down).
 
 ![](https://www.amnh.org/var/ezflow_site/storage/images/media/amnh/images/exhibitions/permanent-exhibitions/earth-and-planetary-sciences-halls/hall-of-meteorites2/ross-hall-of-meteorites.-calder-images/a.6.-thirty-four-tons-of-iron-c-hero/1320554-2-eng-US/a.6.-thirty-four-tons-of-iron-c-hero_wideexact_2460.jpg)
 _**The 30,900 kg Ahnighito meteorite in the AMNH Arthur Ross Hall of Meteorites is the largest on display in any museum.**_
