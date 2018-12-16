@@ -1,10 +1,8 @@
-> #### This is the description of the challenge
+> #### Experiment With Technologies to Identify the Mineral Composition of Meteorites Pixel by Pixel
 
 ## Background
 
-_**Please note: this is an important note regarding this challenge.**_
-
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+Meteorites are pieces of the solar system that have pierced the atmosphere of the Earth and survived re-entry. They can come from asteroids, meteoroids (pieces of asteroid), comets, or even from other planets or moons (natural satellites)... meteorites are basically a solid chunk from any natural object in the solar system that makes a trip through Earth's atmosphere (meteors are just flashes of light, because they burn up completely on the way down). 
 
 ![](https://github.com/amnh/HackTheDeep/blob/master/images/image.png)
 _**This is the caption for the image linked above**_
@@ -42,7 +40,7 @@ Studying meteorites and their composition tells us about the solar system
 Dynamical history of the solar system 
 Composition and distribution of the elements in the solar system 
 Learn a lot about planetary geology through meteorites - ground truth from meteorites, actual samples from other planets
-Mars and Moon and planetissimal 
+Mars and Moon and planetesimal 
 Ceres is a dwarf planet
 
 Mineral phase identification in the samples
@@ -53,7 +51,7 @@ physical preparation
 mounting
 polishing
 
-Electron microprobe - image on the amng.org website
+Electron microprobe - image on the amnh.org website
 
 The electron microprobe facility at AMNH houses a 5-spectrometer Cameca SX-100 that was installed in July 1996. This probe can detect and analyze elements from B to U at concentrations as low as 0.01 weight percent. Stage movement has a resolution of 0.5 µm. The Bruker energy dispersive spectrometer system is fully integrated with the Cameca quantification software. The laboratory is managed by Adrian Fiege. The electron microprobe laboratory is a joint facility shared between the Museum and Columbia University's Lamont-Doherty Earth Observatory. The AMNH seeks to hire a PhD-level staff member to manage the facility upon Dr. Fiege's departure (please see careers page at AMNH).
 
