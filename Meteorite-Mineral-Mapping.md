@@ -9,33 +9,6 @@ _**The 30,900 kg Ahnighito meteorite in the AMNH Arthur Ross Hall of Meteorites 
 
 Studying the composition of meteorites tells us a great deal about the solar system and its dynamical history. After the planets in our solar system formed around 4.6 billion years ago, there were a lot of "leftovers" that turned into all the other satellites, dwarf planets (like Ceres), and other small solar system bodies. Understanding the composition and distribution of elements in meteorites tells us how the rest of the solar system's composition and distribution of elements could be. And of course we learn much about planetary geology too; we get the "ground truth" from meteorites when they're actual samples that come from other worlds like Mars or our moon Luna.
 
----
-
-## Solutions
-
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
-
-Some possible solutions might be:
-
-* _**A solution involving a thing.**_ What's the best way to make this thing?
-
-* _**Anything else you can think of!**_
-
----
-
-## Resources
-
-* [A Link To A Resource](https://www.amnh.org/): This is a valuable resource.
-
----
-
-> #### Challenge owner: [Jane Doe](https://github.com/amnh/HackTheDeep/wiki/)
-
-[MIPAR software to try](https://www.mipar.us/news.html)
-
-We map the abundances of 10 elements in each pixel of 2D polished slices of meteorite, producing registered stacks of element maps of those surfaces. Ebel at al. (GCA 2016, Fig 1) show R-G-B element map combinations where dark red are pyroxene MgSiO3, bright red are olivine Mg2SiO4, etc. This is like a multi-spectral analysis or multivariable discriminant (PCA?) problem of classifying pixels by element ratios. We want to identify the mineral identity (from a set of maybe 8-10) of each pixel. Our existing algorithms are not very sophisticated. Can we do better without requiring deeper information than just the maps?
-
-
 
 Mineral phase identification in the samples
 TIFF images 
@@ -61,9 +34,47 @@ The elements in the sample are excited and give off readings to the spectrometer
 Captures only that element 
 Get out maps of the element intensities
 
+Use "standard" to normalize the maps, NIST standards which are a metal alloy with a specific composition, use it to correlate against maps to calculate real numbers.
+
 Amount of energy changes depending on the composition - more iron, higher signal
 
 Counts per second per nanoamp beam current SHOULD be the same
+---
+
+## Solutions
+
+We map the abundances of 10 elements in each pixel of 2D polished slices of meteorite, producing registered stacks of element maps of those surfaces. Ebel at al. (GCA 2016, Fig 1) show R-G-B element map combinations where dark red are pyroxene MgSiO3, bright red are olivine Mg2SiO4, etc. This is like a multi-spectral analysis or multivariable discriminant (PCA?) problem of classifying pixels by element ratios. We want to identify the mineral identity (from a set of maybe 8-10) of each pixel. Our existing algorithms are not very sophisticated. Can we do better without requiring deeper information than just the maps?
+
+Some possible solutions might be:
+
+* _**A solution involving a thing.**_ What's the best way to make this thing?
+
+* _**Anything else you can think of!**_
+
+---
+
+## Resources
+
+* [A Link To A Resource](https://www.amnh.org/): This is a valuable resource.
+
+---
+
+> #### Challenge owners: [Jane Doe](https://github.com/amnh/HackTheDeep/wiki/)
+
+Principal Component Analysis (statistical)
+
+[MIPAR software to try](https://www.mipar.us/news.html)
+
+ENVI GIS - good lead of software to emulate (tries to figure out which pixel is a tree, which is a house - CIA uses it)
+
+Rasters 
+
+Hyperspectral Raster Stack - 8 to 10 element maps, trying to look at each pixel in the stack to determine the minerality of that pixel
+
+get tutorials from Denton for process
+
+Denton has modules written in IDL that input the data of elements/minerals
+
 
 32-bit grayscale TIFF map is created
 intensities don't necessarily "translate" to conditions of the electron microprobe
@@ -75,12 +86,9 @@ Energy of the beam
 
 Metadata of the conditions needs to be part of the input
 
-
 Proprietary microprobe software outputs 8-bit or 32-bit in grayscale and it also 
 Mosaics of maps that need to be stitched together when it's a larger object - with code written in IDL (interactive data language, used a lot in astro, lots of legacy code written in it for astro stuff from spacecraft)
 use illustrator to 
-
-Use "standard" to normalize the maps, NIST standards which are a metal alloy with a specific composition, use it to correlate against maps to calculate real numbers.
 
 Combinations of maps, combine the pixels - does it fall in this range? - then it's this mineral
 "What pixel is this mineral"?
@@ -91,20 +99,6 @@ Do calculations to convert stoichiometry to masses
 
 element to mineral "matrix"?
 
-
-get tutorials from Denton for process
-
-
-round things are "chondrules" - how would you recognize it with computer vision/ML
-crystals in a glass - a glass bead
-
 User defined parameters to "filter" minerals / elements out of or into an image
 Fe Ni S
 
-ENVI GIS - good lead of software to emulate (tries to figure out which pixel is a tree, which is a house - CIA uses it)
-Rasters 
-Hyperspectral Raster Stack - 8 to 10 element maps, trying to look at each pixel in the stack to determine the minerality of that pixel
-
-Principal Component Analysis (statistical)
-
-Denton has modules written in IDL that input the data of elements/minerals
