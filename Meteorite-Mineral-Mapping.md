@@ -7,25 +7,11 @@ Meteorites are pieces of the solar system that have survived atmospheric entry a
 ![](https://www.amnh.org/var/ezflow_site/storage/images/media/amnh/images/exhibitions/permanent-exhibitions/earth-and-planetary-sciences-halls/hall-of-meteorites2/ross-hall-of-meteorites.-calder-images/a.6.-thirty-four-tons-of-iron-c-hero/1320554-2-eng-US/a.6.-thirty-four-tons-of-iron-c-hero_wideexact_2460.jpg)
 _**The 30,900 kg Ahnighito meteorite in the AMNH Arthur Ross Hall of Meteorites is the largest on display in any museum.**_
 
-Studying the composition of meteorites tells us a great deal about the solar system and its dynamical history. After the planets in our solar system formed around 4.6 billion years ago, there were a lot of "leftovers" that turned into all the other satellites, dwarf planets (like Ceres), and other small solar system bodies. Understanding the composition and distribution of elements in meteorites tells us how the rest of the solar system's composition and distribution of elements could be. And of course we learn much about planetary geology too; we get the "ground truth" from meteorites when they're actual samples that come from other worlds like Mars or our moon Luna.
+Studying the composition of meteorites tells us a great deal about the solar system and its dynamical history. After the planets in our solar system formed around 4.6 billion years ago, there were a lot of "leftovers" that turned into all the other satellites, dwarf planets (like Ceres), and other small solar system bodies. Understanding the composition and distribution of minerals in meteorites tells us how the rest of the solar system's composition and distribution of minerals and elements could be. And of course we learn much about planetary geology too; we get the "ground truth" from meteorites when they're actual samples that come from other worlds like Mars or our moon Luna.
 
-
-Mineral phase identification in the samples
-TIFF images 
-
-Cut a little chunk off the large samples
-physical preparation
-mounting
-polishing
+To analyze meteorites, we first cut a little chunk from a large sample, mount it, and polish it. Next a tool called an electron microprobe (EMP) fires cathode rays (a beam of electrons) from a special filament toward the prepared sample. When the beam hits the sample, it scatters its electrons and the instability causes X-ray level photons to be emitted at a characteristic frequency.  The size and current density of the electron beam determines the trade-off between resolution and scan time and/or analysis time. X-ray spectrometry
 
 Electron microprobe - image on the amnh.org website
-
-The electron microprobe facility at AMNH houses a 5-spectrometer Cameca SX-100 that was installed in July 1996. This probe can detect and analyze elements from B to U at concentrations as low as 0.01 weight percent. Stage movement has a resolution of 0.5 µm. The Bruker energy dispersive spectrometer system is fully integrated with the Cameca quantification software. The laboratory is managed by Adrian Fiege. The electron microprobe laboratory is a joint facility shared between the Museum and Columbia University's Lamont-Doherty Earth Observatory. The AMNH seeks to hire a PhD-level staff member to manage the facility upon Dr. Fiege's departure (please see careers page at AMNH).
-
-X-ray spectrometry
-
-ProbeForEPMA, ProbeImage, and Cameca PeakSight software for automated data acquistion and processing.
-Bruker Esprit v1.8 EDS acquisition software.
 
 Put samples in the probe
 Specialized filament that shoots a beam of electrons at the sample
@@ -37,6 +23,11 @@ Get out maps of the element intensities
 Use "standard" to normalize the maps, NIST standards which are a metal alloy with a specific composition, use it to correlate against maps to calculate real numbers.
 
 Amount of energy changes depending on the composition - more iron, higher signal
+
+The electron microprobe facility at AMNH houses a 5-spectrometer Cameca SX-100 that was installed in July 1996. This probe can detect and analyze elements from B to U at concentrations as low as 0.01 weight percent. Stage movement has a resolution of 0.5 µm. The Bruker energy dispersive spectrometer system is fully integrated with the Cameca quantification software. The laboratory is managed by Adrian Fiege. The electron microprobe laboratory is a joint facility shared between the Museum and Columbia University's Lamont-Doherty Earth Observatory. The AMNH seeks to hire a PhD-level staff member to manage the facility upon Dr. Fiege's departure (please see careers page at AMNH).
+
+Mineral phase identification in the samples
+TIFF images 
 
 Counts per second per nanoamp beam current SHOULD be the same
 ---
@@ -62,6 +53,9 @@ Some possible solutions might be:
 > #### Challenge owners: [Jane Doe](https://github.com/amnh/HackTheDeep/wiki/)
 
 Principal Component Analysis (statistical)
+
+ProbeForEPMA, ProbeImage, and Cameca PeakSight software for automated data acquistion and processing.
+Bruker Esprit v1.8 EDS acquisition software.
 
 [MIPAR software to try](https://www.mipar.us/news.html)
 
