@@ -29,7 +29,7 @@ Some possible solutions might be:
 
 ---
 
-> #### Challenge owner: [Jane Doe](https://github.com/amnh/HackTheDeep/wiki/)
+> #### Challenge owner: [**Kim Fendrich**](https://github.com/amnh/HackTheSolarSystem/wiki/Kim-Fendrich)
 
 
 
