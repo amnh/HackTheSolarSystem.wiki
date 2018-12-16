@@ -2,9 +2,9 @@
 
 ## Background
 
-_**Please note: this is an important note regarding this challenge.**_
+_**Please note: This is a RAM heavy challenge and may require hardware with 24GB or more RAM.**_
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+The Stardust mission returned samples from comet Wild 2, embedded at 6km/sec in silica aerogel tiles. We have imaged individual tracks and particles in 3D at high spatial resolution using a laser scanning confocal microscope (LCSM). We want to segment the tracks so we can know their cross-sectional area with depth in aerogel. With chemical maps of particle distribution (synchrotron XRF), we could use this data to reconstruct the original properties of the impacting grains, by reverse modeling the hypervelocity impacts. Greenberg et al. (MaPS 2012, Fig 1) did segmentation by hand. The contrast between aerogel (99% air) and air is small! This is a grayscale image analysis problem. Can we segment a track? Twenty tracks?
 
 ![](https://github.com/amnh/HackTheDeep/blob/master/images/image.png)
 _**This is the caption for the image linked above**_
@@ -31,7 +31,7 @@ Some possible solutions might be:
 
 > #### Challenge owner: [Jane Doe](https://github.com/amnh/HackTheDeep/wiki/)
 
-The Stardust mission returned samples from comet Wild 2, embedded at 6km/sec in silica aerogel tiles. We have imaged individual tracks and particles in 3D at high spatial resolution using a laser scanning confocal microscope (LCSM). We want to segment the tracks so we can know their cross-sectional area with depth in aerogel. With chemical maps of particle distribution (synchrotron XRF), we could use this data to reconstruct the original properties of the impacting grains, by reverse modeling the hypervelocity impacts. Greenberg et al. (MaPS 2012, Fig 1) did segmentation by hand. The contrast between aerogel (99% air) and air is small! This is a grayscale image analysis problem. Can we segment a track? Twenty tracks?
+
 
 Some are like "turnips" (volatile, explosive particles) and some are like "carrots"
 
@@ -67,5 +67,3 @@ Melting point of silica aerogel? (temperatures can be very different) Compressio
 Goal: we want to know the geometry of the process in order to understand the properties of the comet material.
 
 SERVI?
-
-This is a RAM heavy challenge - 24GB or more 
