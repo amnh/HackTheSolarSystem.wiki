@@ -10,7 +10,8 @@
 * [**A Martian Quilt**](https://github.com/amnh/HackTheSolarSystem/wiki/A-Martian-Quilt)
 * [**SVG Challenge 1**](https://github.com/amnh/HackTheSolarSystem/wiki/SVG-Challenge-1)
 * [**SVG Challenge 2**](https://github.com/amnh/HackTheSolarSystem/wiki/SVG-Challenge-2)
-* [**Education Challenge**](https://github.com/amnh/HackTheSolarSystem/wiki/Painting-the-Ocean)
+* [**Education Challenge**](https://github.com/amnh/HackTheSolarSystem/wiki/Education-Challenge)
+
 ### [Online Resources And Data Sets](https://github.com/amnh/HackTheSolarSystem/wiki/Online-Resources-And-Data-Sets)
 
 ### [Museum Stakeholders](https://github.com/amnh/HackTheSolarSystem/wiki/Museum-Stakeholders)
