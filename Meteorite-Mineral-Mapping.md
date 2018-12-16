@@ -76,8 +76,6 @@ Fe Ni S
 
 ## Resources
 
-* [A Link To A Resource](https://www.amnh.org/): This is a valuable resource.
-
 * ProbeForEPMA, ProbeImage, and Cameca PeakSight software for automated data acquistion and processing.
 Bruker Esprit v1.8 EDS acquisition software.
 
