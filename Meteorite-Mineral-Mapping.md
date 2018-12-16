@@ -11,45 +11,28 @@ Studying the composition of meteorites tells us a great deal about the solar sys
 
 To analyze meteorites, we first cut a little chunk from a large sample, mount it, polish it, and place it in a tool called an electron microprobe (EMP). The EMP fires cathode rays (a beam of electrons) from a specialized filament toward the prepared sample; when the beam hits the sample, it scatters its electrons and the instability causes X-ray level photons to be emitted at a characteristic frequency. The size and current density of the electron beam determines the trade-off between resolution and scan time and/or analysis time. X-ray spectrometry
 
-Electron microprobe - image on the amnh.org website
-
-Amount of energy changes depending on the composition - more iron, higher signal
-1 micron beam is hitting a lot of atoms and getting back a lot of signal
-Captures only one element 
-Get out maps of the element intensities
-
 A NIST "standard", which is a metal alloy with a specific composition, is used to normalize maps and correlate against them to calculate real numbers for the composition of the sample.
 
-The electron microprobe facility at AMNH houses a 5-spectrometer Cameca SX-100 that was installed in July 1996. This probe can detect and analyze elements from B to U at concentrations as low as 0.01 weight percent. Stage movement has a resolution of 0.5 µm. The Bruker energy dispersive spectrometer system is fully integrated with the Cameca quantification software. The laboratory is managed by Adrian Fiege. The electron microprobe laboratory is a joint facility shared between the Museum and Columbia University's Lamont-Doherty Earth Observatory. The AMNH seeks to hire a PhD-level staff member to manage the facility upon Dr. Fiege's departure (please see careers page at AMNH).
-
 Mineral phase identification in the samples
+Captures only one element 
+Amount of energy changes depending on the composition - more iron, higher signal
+1 micron beam is hitting a lot of atoms and getting back a lot of signal
+Get out maps of the element intensities
 TIFF images 
 
-Counts per second per nanoamp beam current SHOULD be the same
+Electron microprobe - image on the amnh.org website
+
+The electron microprobe laboratory at AMNH is a joint facility shared between the Museum and Columbia University's Lamont-Doherty Earth Observatory; it houses a 5-spectrometer Cameca SX-100 that was installed in July 1996. This probe can detect and analyze elements from Beryllium to Uranium at concentrations as low as 0.01 weight percent and its stage movement has a resolution of 0.5 µm (microns).
+
 ---
 
 ## Solutions
 
-We map the abundances of 10 elements in each pixel of 2D polished slices of meteorite, producing registered stacks of element maps of those surfaces. Ebel at al. (GCA 2016, Fig 1) show R-G-B element map combinations where dark red are pyroxene MgSiO3, bright red are olivine Mg2SiO4, etc. This is like a multi-spectral analysis or multivariable discriminant (PCA?) problem of classifying pixels by element ratios. We want to identify the mineral identity (from a set of maybe 8-10) of each pixel. Our existing algorithms are not very sophisticated. Can we do better without requiring deeper information than just the maps?
-
-Principal Component Analysis (statistical)
+We map the abundances of 10 elements in each pixel of 2D polished slices of meteorite, producing registered stacks of element maps of those surfaces. Ebel at al. (GCA 2016, Fig 1) show R-G-B element map combinations where dark red are pyroxene MgSiO3, bright red are olivine Mg2SiO4, etc. This is like a multi-spectral analysis or multivariable discriminant (Principal Component Analysis) statistical problem of classifying pixels by element ratios. We want to determine the mineral identity of each pixel (from a set of maybe 8-10 minerals). Our existing algorithms are not very sophisticated. Can we do better without requiring deeper information than just the TIFF images of these maps?
 
 Rasters 
 
 Hyperspectral Raster Stack - 8 to 10 element maps, trying to look at each pixel in the stack to determine the minerality of that pixel
-
-Some possible solutions might be:
-
-* _**A solution involving a thing.**_ What's the best way to make this thing?
-
-* _**Anything else you can think of!**_
-
-
-32-bit grayscale TIFF map is created
-intensities don't necessarily "translate" to conditions of the electron microprobe
-
-Conditions can change the results of the map creation
---------
 Amount of time pointing the beam at that spot
 Energy of the beam
 
@@ -71,6 +54,16 @@ element to mineral "matrix"?
 User defined parameters to "filter" minerals / elements out of or into an image
 Fe Ni S
 
+32-bit grayscale TIFF map is created
+intensities don't necessarily "translate" to conditions of the electron microprobe
+
+Conditions can change the results of the map creation
+
+Some possible solutions might be:
+
+* _**A solution involving a thing.**_ What's the best way to make this thing?
+
+* _**Anything else you can think of!**_
 
 ---
 
