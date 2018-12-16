@@ -34,6 +34,10 @@ We map the abundances of 10 elements in each pixel of 2D polished slices of mete
 
 Principal Component Analysis (statistical)
 
+Rasters 
+
+Hyperspectral Raster Stack - 8 to 10 element maps, trying to look at each pixel in the stack to determine the minerality of that pixel
+
 Some possible solutions might be:
 
 * _**A solution involving a thing.**_ What's the best way to make this thing?
@@ -80,10 +84,6 @@ Bruker Esprit v1.8 EDS acquisition software.
 [MIPAR software to try](https://www.mipar.us/news.html)
 
 ENVI GIS - good lead of software to emulate (tries to figure out which pixel is a tree, which is a house - CIA uses it)
-
-Rasters 
-
-Hyperspectral Raster Stack - 8 to 10 element maps, trying to look at each pixel in the stack to determine the minerality of that pixel
 
 get tutorials from Denton for process
 
