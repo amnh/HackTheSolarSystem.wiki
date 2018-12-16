@@ -7,6 +7,8 @@ Meteorites are pieces of the solar system that have pierced the atmosphere of th
 ![](https://www.amnh.org/var/ezflow_site/storage/images/media/amnh/images/exhibitions/permanent-exhibitions/earth-and-planetary-sciences-halls/hall-of-meteorites2/ross-hall-of-meteorites.-calder-images/a.6.-thirty-four-tons-of-iron-c-hero/1320554-2-eng-US/a.6.-thirty-four-tons-of-iron-c-hero_wideexact_2460.jpg)
 _**The 30,900 kg Ahnighito meteorite in the AMNH Arthur Ross Hall of Meteorites is the largest on display in any museum.**_
 
+Studying the composition of meteorites tells us a great deal about the solar system and its dynamical history. After the planets in our solar system formed around 4.6 billion years ago, there were a lot of "leftovers" that turned into all the other satellites, dwarf planets (like Ceres), and other small solar system bodies. Understanding the composition and distribution of elements in meteorites tells us how the rest of the solar system's composition and distribution of elements could be. And of course we learn much about planetary geology too; we get the "ground truth" from meteorites when they're actual samples that come from other worlds like Mars or our moon Luna.
+
 ---
 
 ## Solutions
@@ -33,15 +35,7 @@ Some possible solutions might be:
 
 We map the abundances of 10 elements in each pixel of 2D polished slices of meteorite, producing registered stacks of element maps of those surfaces. Ebel at al. (GCA 2016, Fig 1) show R-G-B element map combinations where dark red are pyroxene MgSiO3, bright red are olivine Mg2SiO4, etc. This is like a multi-spectral analysis or multivariable discriminant (PCA?) problem of classifying pixels by element ratios. We want to identify the mineral identity (from a set of maybe 8-10) of each pixel. Our existing algorithms are not very sophisticated. Can we do better without requiring deeper information than just the maps?
 
-Asteroids versus meteorites
 
-Studying meteorites and their composition tells us about the solar system
-
-Dynamical history of the solar system 
-Composition and distribution of the elements in the solar system 
-Learn a lot about planetary geology through meteorites - ground truth from meteorites, actual samples from other planets
-Mars and Moon and planetesimal 
-Ceres is a dwarf planet
 
 Mineral phase identification in the samples
 TIFF images 
