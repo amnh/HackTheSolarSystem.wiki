@@ -117,14 +117,12 @@ Anything you can think of!
 ---
 
 ## Resources
-For Solution 1.
-* Drifters' geospatial data collected in the region during Maria: Dr Lindo-Atichati will share a Dropbox link on Slack
-* Floats' geospatial data collected in the region during Maria: Dr Lindo-Atichati will share a Dropbox link on Slack
+* [Processed JunoCam imagery](https://www.missionjuno.swri.edu/junocam/processing?source=junocam&perpage=100): Available from NASA/SWRI's Mission Juno website.
+* [MSSS MARCI Mars latest weather](http://www.msss.com/msss_images/latest_weather.html): A "movie" of the latest Mars weather.
+* [Earlier MSSS weather reports](http://www.msss.com/msss_images/subject/weather_reports.html): An archive of Martian weather reports.
 
-For Solution 2.
-* [Modeled Ocean Currents](http://tds.hycom.org/thredds/GLBu0.08/expt_91.2.html?dataset=GLBu0.08-expt_91.2-uv3z): Gridded eastward velocity (u) and northward velocity (v) data from HYCOM experiment GLBu0.08
-* [Tracking model of virtual ocean particles](https://github.com/OceanParcels/parcels): PARCELS: Probably A Really Computationally Efficient Lagrangian Simulator
-
+* [Scripts for Imagery Processing ](https://github.com/kmgill/cassini_processing): NASA-JPL software engineer, data wrangler and image processor Kevin M. Gill has provided these scripts on Github which can be used for JunoCam image processing.
+* 
 
 ---
 
