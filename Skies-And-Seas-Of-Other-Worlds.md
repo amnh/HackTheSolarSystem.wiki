@@ -120,6 +120,7 @@ Anything you can think of!
 * [Processed JunoCam imagery](https://www.missionjuno.swri.edu/junocam/processing?source=junocam&perpage=100): Available from NASA/SWRI's Mission Juno website.
 * [MSSS MARCI Mars latest weather](http://www.msss.com/msss_images/latest_weather.html): A "movie" of the latest Mars weather.
 * [Earlier MSSS weather reports](http://www.msss.com/msss_images/subject/weather_reports.html): An archive of Martian weather reports.
+* [Kevin M. Gill's Jupiter Photo Album](https://www.flickr.com/photos/kevinmgill/albums/72157683293069824): An album of processed imagery on Flickr.
 
 * [Scripts for Imagery Processing ](https://github.com/kmgill/cassini_processing): NASA-JPL software engineer, data wrangler and image processor Kevin M. Gill has provided these scripts on Github which can be used for JunoCam image processing.
 * 
