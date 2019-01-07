@@ -1,4 +1,4 @@
-> #### This is the description of the challenge
+> #### Automate the Segmentation of the Tracks Dust Particles Make in Aerogel
 
 ## Background
 
