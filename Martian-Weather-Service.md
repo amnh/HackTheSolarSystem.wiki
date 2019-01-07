@@ -20,6 +20,8 @@ https://www.pbs.org/wgbh/nova/video/martian-weather
 
 https://www.space.com/16903-mars-atmosphere-climate-weather.html
 
+https://www.weather.gov/fsd/mars
+
 Servers allocated at LIU and UoU, but no server at AMNH
 
 ![](https://github.com/amnh/HackTheDeep/blob/master/images/image.png)
