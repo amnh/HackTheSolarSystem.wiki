@@ -17,7 +17,7 @@ Tell the Story of a Prominent Woman Scientist, Explorer, or Researcher in Space 
 
 * [**Track The Stardust**](https://github.com/amnh/HackTheSolarSystem/wiki/Track-The-Stardust): Automate the Segmentation of the Tracks Dust Particles Make in Aerogel. {_[**Kim Fendrich**](https://github.com/amnh/HackTheSolarSystem/wiki/Kim-Fendrich)_}
 
-* [**Bubbles In A Rock**](https://github.com/amnh/HackTheSolarSystem/wiki/Bubbles-In-A-Rock): {_[**Denton Ebel**](https://github.com/amnh/HackTheSolarSystem/wiki/Denton-Ebel)_}
+* [**Bubbles In A Rock**](https://github.com/amnh/HackTheSolarSystem/wiki/Bubbles-In-A-Rock): Use Computer Vision and Machine Learning to Discover and Segment Chondrules in Meteorites. {_[**Denton Ebel**](https://github.com/amnh/HackTheSolarSystem/wiki/Denton-Ebel)_}
 
 * [**Skies And Seas Of Other Worlds**](https://github.com/amnh/HackTheSolarSystem/wiki/Skies-And-Seas-Of-Other-Worlds): Visualize Oceans Using Extraterrestrial Topography or Create Software to Help Understand Atmospheric Flow. {_[**David Lindo**](https://github.com/amnh/HackTheSolarSystem/wiki/David-Lindo)_}
 
