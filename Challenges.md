@@ -15,7 +15,7 @@ Tell the Story of a Prominent Woman Scientist, Explorer, or Researcher in Space 
 
 * [**Meteorite Mineral Mapping**](https://github.com/amnh/HackTheSolarSystem/wiki/Meteorite-Mineral-Mapping): Experiment With Technologies to Identify the Mineral Composition of Meteorites Pixel by Pixel {_[**Marina Gemma**](https://github.com/amnh/HackTheSolarSystem/wiki/Marina-Gemma)_ and _[**Samuel Alpert**](https://github.com/amnh/HackTheSolarSystem/wiki/Samuel-Alpert)_}
 
-* [**Track The Stardust**](https://github.com/amnh/HackTheSolarSystem/wiki/Track-The-Stardust):
+* [**Track The Stardust**](https://github.com/amnh/HackTheSolarSystem/wiki/Track-The-Stardust): Automate the Segmentation of the Tracks Dust Particles Make in Aerogel {_[**Kim Fendrich**](https://github.com/amnh/HackTheSolarSystem/wiki/Kim-Fendrich)_}
 
 * [**Bubbles In A Rock**](https://github.com/amnh/HackTheSolarSystem/wiki/Bubbles-In-A-Rock):
 
