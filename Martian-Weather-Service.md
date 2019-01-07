@@ -1,4 +1,4 @@
-> #### This is the description of the challenge
+> #### Build a Prototype of a Martian Weather Service That Delivers Daily Weather Reports to OpenSpace
 
 ## Background
 
