@@ -47,7 +47,7 @@ on the epa.gov site:
 -Nitrous Oxide (N2O) has a GWP 265–298 times that of CO² for a 100-year timescale. N2O emitted today remains in the atmosphere for more than 100 years, on average.
 -Chlorofluorocarbons (CFCs), hydrofluorocarbons (HFCs), hydrochlorofluorocarbons (HCFCs), perfluorocarbons (PFCs), and sulfur hexafluoride (SF6) are sometimes called high-GWP gases because, for a given amount of mass, they trap substantially more heat than CO². (The GWPs for these gases can be in the thousands or tens of thousands.)  
 
-![](https://github.com/amnh/HackTheDeep/blob/master/images/img-1200.JPG)
+![](https://github.com/amnh/HackTheSolarSystem/blob/master/images/img-1200.JPG)
 
 _**Evolution of a dye cloud over a domain of (O)(100 x 100 m). Photo credit to Dr. Reniers and Dr Brouwer**_
 
@@ -70,7 +70,7 @@ One of the fundamental and unresolved questions in surfzone dynamics is how to p
 
 ---
 
-> #### Challenge owner: [David Lindo](https://github.com/amnh/HackTheDeep/wiki/David-Lindo)
+> #### Challenge owner: [David Lindo](https://github.com/amnh/HackTheSolarSystem/wiki/David-Lindo)
 > #### Create Animations and Interactive Tools to Understand the Motion of Sailing Objects in the Vicinity of a Hurricane
 
 * [Deep Bloo](https://github.com/HackTheDeep/eye-of-maria-DeepBlue) by [Bluecadet](https://github.com/orgs/HackTheDeep/teams/bluecadet) and their [presentation](https://github.com/amnh/HackTheDeep/blob/master/presentations/2%20DeepBloo.key)
