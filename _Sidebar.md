@@ -21,6 +21,7 @@
 * [**Marina Gemma**](https://github.com/amnh/HackTheSolarSystem/wiki/Marina-Gemma)
 * [**Samuel Alpert**](https://github.com/amnh/HackTheSolarSystem/wiki/Samuel-Alpert)
 * [**Gabrielle Rabinowitz**](https://github.com/amnh/HackTheSolarSystem/wiki/Gabrielle-Rabinowitz)
+* [**Micah Acinapura**](https://github.com/amnh/HackTheSolarSystem/wiki/Micah-Acinapura)
 
 ### [Home](https://github.com/amnh/HackTheSolarSystem/wiki)
 
