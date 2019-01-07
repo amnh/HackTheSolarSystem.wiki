@@ -4,7 +4,7 @@ The **Background** describes the problem(s) that the challenge is attempting to 
 
 Each challenge proposes several **Solutions** which a team of 5 or more people could successfully build a working prototype or a proof of concept of during the hackathon.
 
-Lastly, the **Resources** section contains links to relevant datasets, documentation, formats, or downloads of sample files specifically for the solutions to that challenge. Sample files are often included in this GitHub repository (_<> Code_ tab above), under the "challenges" directory, in a sub-directory named for the challenge - however, some datasets are only available directly from a hard drive due to restrictions on widely publishing the data. Please ask hackathon organizers if you're looking for data from hard drives! More data may also be available by directly asking the museum stakeholders.
+Lastly, the **Resources** section contains links to relevant datasets, documentation, formats, or downloads of sample files specifically for the solutions to that challenge. Sample files are often included in this GitHub repository (_<> Code_ tab above), under the "challenges" directory, in a sub-directory named for the challenge - however, some datasets are only available directly from a hard drive due to restrictions on widely publishing the data. Please ask hackathon organizers if you're looking for data from hard drives! More data may also be available by directly asking the Museum stakeholders; they may think of more datasets or provide better data as you discuss their challenge with them and work on it.
 
 ---
 
