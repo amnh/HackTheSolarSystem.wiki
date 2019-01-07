@@ -28,17 +28,3 @@ Tell the Story of a Prominent Woman Scientist, Explorer, or Researcher in Space 
 * [**Martian Weather Service**](https://github.com/amnh/HackTheSolarSystem/wiki/Martian-Weather-Service): {_[**Micah Acinapura**](https://github.com/amnh/HackTheSolarSystem/wiki/Micah-Acinapura)_}
 
 * [**Mapping Our Sun**](https://github.com/amnh/HackTheSolarSystem/wiki/Mapping-Our-Sun): {_[**Micah Acinapura**](https://github.com/amnh/HackTheSolarSystem/wiki/Micah-Acinapura)_}
-
-* [**Virtual Fossil Fragmenter**](https://github.com/amnh/HackTheDeep/wiki/Virtual-Fossil-Fragmenter): Use Computer Vision and 3D Modeling to Identify Fossil Fragments of Shells, Bivalves, Trilobites. {_[**Melanie Hopkins**](https://github.com/amnh/HackTheDeep/wiki/Melanie-Hopkins)_}
-
-* [**Iron Out the Kinks**](https://github.com/amnh/HackTheDeep/wiki/Iron-Out-the-Kinks): Create Tools to Automate Rendering 3D Models of Marine Microbes from 2D Cross-sections. {_[**Eunsoo Kim and Aaron Heiss**](https://github.com/amnh/HackTheDeep/wiki/Eunsoo-Kim-and-Aaron-Heiss)_}
-
-* [**The Eye of Maria**](https://github.com/amnh/HackTheDeep/wiki/The-Eye-of-Maria): Create Animations and Interactive Tools to Understand the Motion of Sailing Objects in the Vicinity of a Hurricane. {_[**David Lindo**](https://github.com/amnh/HackTheDeep/wiki/David-Lindo)_}
-
-* [**Map The Collections**](https://github.com/amnh/HackTheDeep/wiki/Map-The-Collections): Georeference Collections Specimens to Visualize Expeditions and Ecosystems in Space and Time. {_[**Christine Johnson**](https://github.com/amnh/HackTheDeep/wiki/Christine-Johnson)_}
-
-* [**Trilobite Bits**](https://github.com/amnh/HackTheDeep/wiki/Trilobite-Bits): Use computer vision to count the segments of or identify other characteristics of trilobites. {_[**Melanie Hopkins**](https://github.com/amnh/HackTheDeep/wiki/Melanie-Hopkins)_}
-
-* [**Find The Plastic Flow**](https://github.com/amnh/HackTheDeep/wiki/Find-The-Plastic-Flow): Map, Animate, and Quantify Sources and Travel Times of Plastic Found in the Gyres of The Great Pacific Garbage Patch. 
-
-* [**Painting the Ocean**](https://github.com/amnh/HackTheDeep/wiki/Painting-the-Ocean): Design Software or Tools that Identify the Path of a Particle or an Oil Spill Using Imagery. {_[**David Lindo**](https://github.com/amnh/HackTheDeep/wiki/David-Lindo)_}
