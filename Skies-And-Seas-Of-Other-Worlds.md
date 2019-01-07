@@ -128,4 +128,4 @@ Anything you can think of!
 
 ---
 
-> #### Challenge owner: [David Lindo](https://github.com/amnh/HackTheDeep/wiki/David-Lindo)
+> #### Challenge owner: [David Lindo](https://github.com/amnh/HackTheSolarSystem/wiki/David-Lindo)
