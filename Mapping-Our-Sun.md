@@ -5,15 +5,15 @@
 _**Please note: this is an important note regarding this challenge.**_
 
 Email Micah the text of the Martian challenge
- How to prep it to be loadable into OpenSpace
+* How to prep it to be loadable into OpenSpace
 
 OpenSpace challenge with Unity converter for SPICE
- Parser - xyz and time, some standard thing like a JSON
+* Parser - xyz and time, some standard thing like a JSON
 
 World Wide Telescope - 2D version of OpenSpace
 
 Sun data from the SDO for solar flares; 
- Scripting for collecting images
+* Scripting for collecting images
 
 Solar browsing module in OpenSpace - projecting imagery of the sun onto the sphere of the sun
 
