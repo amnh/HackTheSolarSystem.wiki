@@ -1,4 +1,4 @@
-> #### This is the description of the challenge
+> #### Use Collected Image Data to Create Projection Maps of the Sun in OpenSpace
 
 ## Background
 
