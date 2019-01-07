@@ -8,6 +8,28 @@ Lastly, the **Resources** section contains links to relevant datasets, documenta
 
 ---
 
+* [**The Women of Space Science**](https://github.com/amnh/HackTheSolarSystem/wiki/The-Women-of-Space-Science)
+Tell the Story of a Prominent Woman Scientist, Explorer, or Researcher in Space Science {_[**Gabrielle Rabinowitz**](https://github.com/amnh/HackTheDeep/wiki/Gabrielle-Rabinowitz)_}
+
+* [**Teacher Challenge**](https://github.com/amnh/HackTheSolarSystem/wiki/Teacher-Challenge)
+
+* [**Meteorite Mineral Mapping**](https://github.com/amnh/HackTheSolarSystem/wiki/Meteorite-Mineral-Mapping)
+
+* [**Track The Stardust**](https://github.com/amnh/HackTheSolarSystem/wiki/Track-The-Stardust)
+
+* [**Bubbles In A Rock**](https://github.com/amnh/HackTheSolarSystem/wiki/Bubbles-In-A-Rock)
+
+* [**Skies And Seas Of Other Worlds**](https://github.com/amnh/HackTheSolarSystem/wiki/Skies-And-Seas-Of-Other-Worlds)
+
+* [**The Hidden Face of Venus**](https://github.com/amnh/HackTheSolarSystem/wiki/The-Hidden-Face-of-Venus)
+
+* [**A Martian Quilt**](https://github.com/amnh/HackTheSolarSystem/wiki/A-Martian-Quilt)
+
+* [**Martian Weather Service**](https://github.com/amnh/HackTheSolarSystem/wiki/Martian-Weather-Service)
+
+* [**Mapping Our Sun**](https://github.com/amnh/HackTheSolarSystem/wiki/Mapping-Our-Sun)
+
+
 * [**Untold Stories of Women in Science**](https://github.com/amnh/HackTheDeep/wiki/Untold-Stories-of-Women-in-Science): Tell the Story of a Prominent Female Scientist, Explorer, or Researcher from the Museum {_[**Christine Johnson**](https://github.com/amnh/HackTheDeep/wiki/Christine-Johnson)_}
 
 * [**Stinger Inspector**](https://github.com/amnh/HackTheDeep/wiki/Stinger-Inspector): Use Computer Vision and Machine Learning to Reclassify Cnidarians. {_[**Estefania Rodriguez and Luciana Gusmão**](https://github.com/amnh/HackTheDeep/wiki/Estefania-Rodriguez-and-Luciana-Gusm%C3%A3o)_}
