@@ -27,6 +27,8 @@ http://www.msss.com/msss_images/subject/weather_reports.html
 
 http://www.msss.com/msss_images/latest_weather.html
 
+https://pdsimage2.wr.usgs.gov/downloads/MARCI/data_B20/data_resx2/color/
+
 Servers allocated at LIU and UoU, but no server at AMNH
 
 ![](https://github.com/amnh/HackTheDeep/blob/master/images/image.png)
