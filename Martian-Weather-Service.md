@@ -16,6 +16,8 @@ Martian weather service for OpenSpace
 * Would we have a server set up at AMNH to server the MWS for OpenSpace
 * "Star API" for the digital universe
 
+https://www.pbs.org/wgbh/nova/video/martian-weather
+
 Servers allocated at LIU and UoU, but no server at AMNH
 
 ![](https://github.com/amnh/HackTheDeep/blob/master/images/image.png)
