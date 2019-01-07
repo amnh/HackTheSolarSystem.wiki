@@ -1,4 +1,4 @@
-All challenge pages are listed below; every challenge has sections titled "Background", "Solutions", and "Resources". Each of these challenges has a museum stakeholder listed as the owner and with primary goals that help them expand their research.
+All challenge pages are listed below; every challenge has sections titled "Background", "Solutions", and "Resources". Each of these challenges has a Museum stakeholder listed as the owner and with primary goals that help them expand their research. Look for the Museum stakeholder on Friday night to meet them and learn about their challenge(s), and discuss with them on the Slack channel!
 
 The **Background** describes the problem(s) that the challenge is attempting to solve and overall goals.
 
