@@ -1,12 +1,5 @@
-df
+    Lead Teacher, BridgeUP: STEM
 
+_**Gabrielle Rabinowitz**_ works as Lead Teacher for the [AMNH BridgeUP: STEM program](https://www.amnh.org/learn-teach/bridgeup-stem), an education program focused on the intersection of computer science and science. BridgeUP: STEM includes programs for high school girls, a one-year post-baccalaureate fellowship for women, middle school institutes, and the annual hackathon. The program is generously funded by the Helen Gurley Brown Revocable Trust for the American Museum of Natural History’s BridgeUP: STEM initiative.
 
-Lead Teacher, BridgeUP: STEM
-Company Name American Museum of Natural History
-Dates Employed Oct 2017 – Present
-Employment Duration 1 yr 4 mos
-Location New York, NY
-
-- Teach middle school students and high school girls how to use Python in a science context.
-- Develop curricula for the program.
-- Provide guidance for the educational component of the BridgeUP: STEM Helen Fellowships
+Gabrielle teaches middle school students and high school girls how to use Python in a science context, develops curricula for the program, and provides guidance for the educational component of the BridgeUP: STEM Helen Fellowships. She earned her BS in Molecular, Cellular, and Developmental Biology from Yale University, and her Masters in Biology from Rockefeller University.
