@@ -9,18 +9,17 @@ Lastly, the **Resources** section contains links to relevant datasets, documenta
 ---
 
 * [**The Women of Space Science**](https://github.com/amnh/HackTheSolarSystem/wiki/The-Women-of-Space-Science):
-Tell the Story of a Prominent Woman Scientist, Explorer, or Researcher in Space Science {_[**Gabrielle Rabinowitz**](https://github.com/amnh/HackTheSolarSystem/wiki/Gabrielle-Rabinowitz)_}
+Tell the Story of a Prominent Woman Scientist, Explorer, or Researcher in Space Science. {_[**Gabrielle Rabinowitz**](https://github.com/amnh/HackTheSolarSystem/wiki/Gabrielle-Rabinowitz)_}
 
-* [**Teacher Challenge**](https://github.com/amnh/HackTheSolarSystem/wiki/Teacher-Challenge): The Description of this Challenge Will Go Here {_[**Gabrielle Rabinowitz**](https://github.com/amnh/HackTheSolarSystem/wiki/Gabrielle-Rabinowitz)_}
+* [**Teacher Challenge**](https://github.com/amnh/HackTheSolarSystem/wiki/Teacher-Challenge): The Description of this Challenge Will Go Here. {_[**Gabrielle Rabinowitz**](https://github.com/amnh/HackTheSolarSystem/wiki/Gabrielle-Rabinowitz)_}
 
-* [**Meteorite Mineral Mapping**](https://github.com/amnh/HackTheSolarSystem/wiki/Meteorite-Mineral-Mapping): Experiment With Technologies to Identify the Mineral Composition of Meteorites Pixel by Pixel {_[**Marina Gemma**](https://github.com/amnh/HackTheSolarSystem/wiki/Marina-Gemma)_ and _[**Samuel Alpert**](https://github.com/amnh/HackTheSolarSystem/wiki/Samuel-Alpert)_}
+* [**Meteorite Mineral Mapping**](https://github.com/amnh/HackTheSolarSystem/wiki/Meteorite-Mineral-Mapping): Experiment With Technologies to Identify the Mineral Composition of Meteorites Pixel by Pixel. {_[**Marina Gemma**](https://github.com/amnh/HackTheSolarSystem/wiki/Marina-Gemma)_ and _[**Samuel Alpert**](https://github.com/amnh/HackTheSolarSystem/wiki/Samuel-Alpert)_}
 
-* [**Track The Stardust**](https://github.com/amnh/HackTheSolarSystem/wiki/Track-The-Stardust): Automate the Segmentation of the Tracks Dust Particles Make in Aerogel {_[**Kim Fendrich**](https://github.com/amnh/HackTheSolarSystem/wiki/Kim-Fendrich)_}
+* [**Track The Stardust**](https://github.com/amnh/HackTheSolarSystem/wiki/Track-The-Stardust): Automate the Segmentation of the Tracks Dust Particles Make in Aerogel. {_[**Kim Fendrich**](https://github.com/amnh/HackTheSolarSystem/wiki/Kim-Fendrich)_}
 
 * [**Bubbles In A Rock**](https://github.com/amnh/HackTheSolarSystem/wiki/Bubbles-In-A-Rock): {_[**Denton Ebel**](https://github.com/amnh/HackTheSolarSystem/wiki/Denton-Ebel)_}
 
-* [**Skies And Seas Of Other Worlds**](https://github.com/amnh/HackTheSolarSystem/wiki/Skies-And-Seas-Of-Other-Worlds):
-{_[**David Lindo**](https://github.com/amnh/HackTheSolarSystem/wiki/David-Lindo)_}
+* [**Skies And Seas Of Other Worlds**](https://github.com/amnh/HackTheSolarSystem/wiki/Skies-And-Seas-Of-Other-Worlds): Visualize Oceans Using Extraterrestrial Topography or Create Software to Help Understand Atmospheric Flow. {_[**David Lindo**](https://github.com/amnh/HackTheSolarSystem/wiki/David-Lindo)_}
 
 * [**The Hidden Face of Venus**](https://github.com/amnh/HackTheSolarSystem/wiki/The-Hidden-Face-of-Venus):
 
