@@ -29,4 +29,4 @@ Some possible solutions might be:
 
 ---
 
-> #### Challenge owner: [Gabrielle Rabinowitz](https://github.com/amnh/HackTheDeep/wiki/)
+> #### Challenge owner: [Gabrielle Rabinowitz](https://github.com/amnh/HackTheSolarSystem/wiki/Gabrielle-Rabinowitz)
