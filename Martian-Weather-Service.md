@@ -11,7 +11,8 @@ JPL HORIZONS - (NASA HORIZONS?)
 
 Martian weather service for OpenSpace
 * Brian Foo's work as a potential platform for the MWS
-* [climate wall](http://brianfoo.com/work/amnh/climate_wall.html)
+* [climate wall description](http://brianfoo.com/work/amnh/climate_wall.html)
+* [climate wall code](https://github.com/amnh-digital/hope-climate-ia)
 * Would we have a server set up at AMNH to server the MWS for OpenSpace
 * "Star API" for the digital universe
 
