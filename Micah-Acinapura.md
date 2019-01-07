@@ -1,1 +1,1 @@
-tk
+Micah Acinapura works as a Software Integration Engineer on the OpenSpace project for the Science Visualization Group at the Muesum. He holds a BA in Computer Science from Earlham College and worked for over ten years building interactive digital experiences in the advertising and gaming industries.
