@@ -8,7 +8,7 @@
 * [**Skies And Seas Of Other Worlds**](https://github.com/amnh/HackTheSolarSystem/wiki/Skies-And-Seas-Of-Other-Worlds)
 * [**The Hidden Face of Venus**](https://github.com/amnh/HackTheSolarSystem/wiki/The-Hidden-Face-of-Venus)
 * [**A Martian Quilt**](https://github.com/amnh/HackTheSolarSystem/wiki/A-Martian-Quilt)
-* [**SVG Challenge 1**](https://github.com/amnh/HackTheSolarSystem/wiki/SVG-Challenge-1)
+* [**Martian Weather Service**](https://github.com/amnh/HackTheSolarSystem/wiki/Martian-Weather-Service)
 * [**SVG Challenge 2**](https://github.com/amnh/HackTheSolarSystem/wiki/SVG-Challenge-2)
 
 ### [Online Resources And Data Sets](https://github.com/amnh/HackTheSolarSystem/wiki/Online-Resources-And-Data-Sets)
