@@ -4,7 +4,17 @@
 
 _**Please note: this is an important note regarding this challenge.**_
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+Martian weather
+
+JPL HORIZONS - (NASA HORIZONS?)
+ Web querying interface
+
+Martian weather service for OpenSpace
+ Brian Foo's work as a potential platform for the MWS
+ Would we have a server set up at AMNH to server the MWS for OpenSpace
+ "Star API" for the digital universe
+
+Servers allocated at LIU and UoU, but no server at AMNH
 
 ![](https://github.com/amnh/HackTheDeep/blob/master/images/image.png)
 _**This is the caption for the image linked above**_
