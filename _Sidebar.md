@@ -20,7 +20,7 @@
 * [**Kim Fendrich**](https://github.com/amnh/HackTheSolarSystem/wiki/Kim-Fendrich)
 * [**Marina Gemma**](https://github.com/amnh/HackTheSolarSystem/wiki/Marina-Gemma)
 * [**Samuel Alpert**](https://github.com/amnh/HackTheSolarSystem/wiki/Samuel-Alpert)
-* [**Gabrielle Rabinowitz**](https://github.com/amnh/HackTheDeep/wiki/Gabrielle-Rabinowitz)
+* [**Gabrielle Rabinowitz**](https://github.com/amnh/HackTheSolarSystem/wiki/Gabrielle-Rabinowitz)
 
 ### [Home](https://github.com/amnh/HackTheSolarSystem/wiki)
 
