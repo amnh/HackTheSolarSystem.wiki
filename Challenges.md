@@ -27,4 +27,4 @@ Tell the Story of a Prominent Woman Scientist, Explorer, or Researcher in Space 
 
 * [**Martian Weather Service**](https://github.com/amnh/HackTheSolarSystem/wiki/Martian-Weather-Service): Build a Prototype of a Martian Weather Service That Delivers Daily Weather Reports to OpenSpace. {_[**Micah Acinapura**](https://github.com/amnh/HackTheSolarSystem/wiki/Micah-Acinapura)_}
 
-* [**Mapping Our Sun**](https://github.com/amnh/HackTheSolarSystem/wiki/Mapping-Our-Sun): {_[**Micah Acinapura**](https://github.com/amnh/HackTheSolarSystem/wiki/Micah-Acinapura)_}
+* [**Mapping Our Sun**](https://github.com/amnh/HackTheSolarSystem/wiki/Mapping-Our-Sun): Use Collected Image Data to Create Projection Maps of the Sun in OpenSpace. {_[**Micah Acinapura**](https://github.com/amnh/HackTheSolarSystem/wiki/Micah-Acinapura)_}
