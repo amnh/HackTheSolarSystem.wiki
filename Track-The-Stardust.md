@@ -5,6 +5,7 @@
 _**Please note: This is a RAM heavy challenge and may require hardware with 24GB or more RAM.**_
 
 The Stardust mission returned samples from comet Wild 2, embedded at 6km/sec in silica aerogel tiles. We have imaged individual tracks and particles in 3D at high spatial resolution using a laser scanning confocal microscope (LCSM). We want to segment the tracks so we can know their cross-sectional area with depth in aerogel. With chemical maps of particle distribution (synchrotron XRF), we could use this data to reconstruct the original properties of the impacting grains, by reverse modeling the hypervelocity impacts. Greenberg et al. (MaPS 2012, Fig 1) did segmentation by hand. The contrast between aerogel (99% air) and air is small! This is a grayscale image analysis problem. Can we segment a track? Twenty tracks?
+s a Confocal Microscopy Specialist at AMNH in the Department of Earth and Planetary Sciences. Her work involves the use of a confocal microscope and custom attached Raman spectrometer to analyze samples of Comet 81P/Wild 2 that were returned to Earth via the NASA Stardust mission. The objective is to locate grains embedded in silica aerogel (the capture medium) and characterize them in situ. These non-destructive methods are used to determine the mineralogy of Stardust grains and constrain their original properties (prior to collection) in order to identify those that warrant further investigation.
 
 ![](https://github.com/amnh/HackTheDeep/blob/master/images/image.png)
 _**This is the caption for the image linked above**_
