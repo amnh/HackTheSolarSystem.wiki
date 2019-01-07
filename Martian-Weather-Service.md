@@ -22,7 +22,10 @@ https://www.space.com/16903-mars-atmosphere-climate-weather.html
 
 https://www.weather.gov/fsd/mars
 
+
 http://www.msss.com/msss_images/subject/weather_reports.html
+
+http://www.msss.com/msss_images/latest_weather.html
 
 Servers allocated at LIU and UoU, but no server at AMNH
 
