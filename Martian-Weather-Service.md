@@ -7,12 +7,13 @@ _**Please note: this is an important note regarding this challenge.**_
 Martian weather
 
 JPL HORIZONS - (NASA HORIZONS?)
- Web querying interface
+* Web querying interface
 
 Martian weather service for OpenSpace
- Brian Foo's work as a potential platform for the MWS
- Would we have a server set up at AMNH to server the MWS for OpenSpace
- "Star API" for the digital universe
+* Brian Foo's work as a potential platform for the MWS
+* [climate wall](http://brianfoo.com/work/amnh/climate_wall.html)
+* Would we have a server set up at AMNH to server the MWS for OpenSpace
+* "Star API" for the digital universe
 
 Servers allocated at LIU and UoU, but no server at AMNH
 
