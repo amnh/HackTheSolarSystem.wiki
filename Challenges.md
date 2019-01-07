@@ -9,11 +9,11 @@ Lastly, the **Resources** section contains links to relevant datasets, documenta
 ---
 
 * [**The Women of Space Science**](https://github.com/amnh/HackTheSolarSystem/wiki/The-Women-of-Space-Science)
-Tell the Story of a Prominent Woman Scientist, Explorer, or Researcher in Space Science {_[**Gabrielle Rabinowitz**](https://github.com/amnh/HackTheDeep/wiki/Gabrielle-Rabinowitz)_}
+Tell the Story of a Prominent Woman Scientist, Explorer, or Researcher in Space Science {_[**Gabrielle Rabinowitz**](https://github.com/amnh/HackTheSolarSystem/wiki/Gabrielle-Rabinowitz)_}
 
-* [**Teacher Challenge**](https://github.com/amnh/HackTheSolarSystem/wiki/Teacher-Challenge)
+* [**Teacher Challenge**](https://github.com/amnh/HackTheSolarSystem/wiki/Teacher-Challenge) The Description of this Challenge Will Go Here {_[**Gabrielle Rabinowitz**](https://github.com/amnh/HackTheSolarSystem/wiki/Gabrielle-Rabinowitz)_}
 
-* [**Meteorite Mineral Mapping**](https://github.com/amnh/HackTheSolarSystem/wiki/Meteorite-Mineral-Mapping)
+* [**Meteorite Mineral Mapping**](https://github.com/amnh/HackTheSolarSystem/wiki/Meteorite-Mineral-Mapping) Experiment With Technologies to Identify the Mineral Composition of Meteorites Pixel by Pixel {_[**Christine Johnson**](https://github.com/amnh/HackTheDeep/wiki/Christine-Johnson)_ and _[**Christine Johnson**](https://github.com/amnh/HackTheDeep/wiki/Christine-Johnson)_}
 
 * [**Track The Stardust**](https://github.com/amnh/HackTheSolarSystem/wiki/Track-The-Stardust)
 
