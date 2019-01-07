@@ -42,4 +42,4 @@ Some possible solutions might be:
 
 ---
 
-> #### Challenge owner: [Jane Doe](https://github.com/amnh/HackTheDeep/wiki/)
+> #### Challenge owner: [Micah Acinapura](https://github.com/amnh/HackTheSolarSystem/wiki/Micah-Acinapura)
