@@ -6,10 +6,7 @@ The Mars Reconnaissance Orbiter (MRO) collected tens of thousands of strips of h
 
 Depending on which trilobite worker you ask, there are from nine to twelve trilobite orders, plus a bunch of sub-groups (families) that are particularly difficult to place. These orders are meant to represent large groups with shared ancestry (i.e., the groups also reflect evolutionary history), and currently include: **Proetida, Asaphida, Phacopida, Lichida, Ptychopariida, Harpida, Corynexochida, Redlichiida and Odontopleurida (shown above, left to right top to bottom)**. There is arguably another order, Agnostida (bottom right), whose diminutive species are contested as being "true" trilobites by some members of the fossil community--at least one subclade may in fact be more closely related to crustaceans.
 
-The trilobite body is divided up into the three regions: cephalon (blue), thorax (white), pygidium (pink)
-![](https://github.com/amnh/HackTheDeep/blob/master/images/Hopkins-trilobites-body-regions.jpg)
-
-> See more at the [**AMNH trilobite website**](https://www.amnh.org/our-research/paleontology/paleontology-faq/trilobite-website).
+![](image)
 
 ---
 
