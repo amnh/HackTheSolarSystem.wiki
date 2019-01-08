@@ -53,8 +53,6 @@ Some possible solutions might be:
 
 Some are like "turnips" (volatile, explosive particles) and some are like "carrots"
 
-
-
 comets are composed of a mixture of high temperature minerals and ices of things - surprising, indicated on a large scale of materials or high temperature processes further out from the solar system than we've seen
 
 Mapping tracks 
@@ -70,8 +68,6 @@ ISALE - impact modeling code, Denton knows the writers of the code
 Equation state of aerogel
 Brandon Johnson
 
-1) Automate the segmentation process 
-ImageJ - Control-shift-H
 
 Track shape indicates "robustness" of particles
 10 microns is a "big" grain
