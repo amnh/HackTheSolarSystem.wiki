@@ -8,8 +8,11 @@
 
 ---
 
+![Small Bodies of the Solar System](https://github.com/amnh/HackTheSolarSystem/blob/master/images/Small_bodies_of_the_Solar_System_THUMB.jpeg)
+_**The 30,900 kg Ahnighito meteorite in the AMNH Arthur Ross Hall of Meteorites is the largest on display in any museum.**_
 
-https://github.com/amnh/HackTheSolarSystem/blob/master/images/Small_bodies_of_the_Solar_System_THUMB.jpeg
+
+
 
 
 ## Computer Vision / Text Reading Implementations
