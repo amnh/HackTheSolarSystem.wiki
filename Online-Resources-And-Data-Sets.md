@@ -9,7 +9,7 @@
 ---
 
 ![Small Bodies of the Solar System](https://github.com/amnh/HackTheSolarSystem/blob/master/images/Small_bodies_of_the_Solar_System_THUMB.jpg)
-_**An infographic with scale comparisons of small bodies by Antonio Ciccolella - [LARGE VERSION]()**_
+_**Infographic showing small bodies to scale by Antonio Ciccolella - [LARGE VERSION]()**_
 
 
 ## Computer Vision / Text Reading Implementations
