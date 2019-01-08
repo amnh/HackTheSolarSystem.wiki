@@ -8,6 +8,10 @@
 
 ---
 
+
+https://github.com/amnh/HackTheSolarSystem/blob/master/images/Small_bodies_of_the_Solar_System_THUMB.jpeg
+
+
 ## Computer Vision / Text Reading Implementations
 
 * [OpenCV](https://docs.opencv.org/master/d9/df8/tutorial_root.html): OpenCV tutorials and resources
