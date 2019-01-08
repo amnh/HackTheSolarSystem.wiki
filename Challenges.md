@@ -18,7 +18,7 @@ Lastly, the **Resources** section contains links to relevant datasets, documenta
 
 * [**The Hidden Face of Venus**](https://github.com/amnh/HackTheSolarSystem/wiki/The-Hidden-Face-of-Venus): Adapt the Open Source NASA Ames Stereo Pipeline for Radar Stereo Images
 
-* [**A Martian Quilt**](https://github.com/amnh/HackTheSolarSystem/wiki/A-Martian-Quilt):
+* [**A Martian Quilt**](https://github.com/amnh/HackTheSolarSystem/wiki/A-Martian-Quilt): Analyze Algorithms and Procedures to Reduce Time in Mars Surface Image Processing {_[**Carter Emmart**](https://github.com/amnh/HackTheSolarSystem/wiki/David-Lindo)_}
 
 * [**Martian Weather Service**](https://github.com/amnh/HackTheSolarSystem/wiki/Martian-Weather-Service): Build a Prototype of a Martian Weather Service That Delivers Daily Weather Reports to OpenSpace. {_[**Micah Acinapura**](https://github.com/amnh/HackTheSolarSystem/wiki/Micah-Acinapura)_}
 
