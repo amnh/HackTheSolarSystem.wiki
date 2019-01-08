@@ -16,7 +16,7 @@ Please post to all social media with the hashtag [#HackTheSolarSystem](https://t
 
 ---
 
-The **Hack The Solar System** challenge is a 24 hour solution-building event produced by [AMNH's BridgeUP: STEM](https://www.amnh.org/learn-teach/bridgeup-stem), an educational initiative focused on the intersection of computer science and science with an after-school program for high school girls and underrepresented youth.
+The **Hack The Solar System** challenge is a 24 hour solution-building event produced by [AMNH's BridgeUP: STEM](https://www.amnh.org/learn-teach/bridgeup-stem), an initiative educating youth and the public about cutting-edge computing in scientific research and science communication.
 
 The challenge starts on _**Saturday, February 9th at 2:00 p.m.**_ and runs until _**Sunday, February 10th at 6:00 p.m.**_ Your team will have about 24 hours to build something that solves some (or all!) of a particular problem statement. You may even collaborate with several teams to work on different aspects of the same solution - Hack The Solar System is all about cooperation, not competition. The emphasis is on building working prototypes or proofs of concept, not clickable demos; even if your project is incomplete, having a solid foundation to build upon will be a huge step forward for the advancement of Earth and planetary sciences and can benefit museums around the world.
 
