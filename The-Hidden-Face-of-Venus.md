@@ -1,4 +1,4 @@
-> #### Georeference Collections Specimens to Visualize Expeditions and Ecosystems in Space and Time
+> #### Adapt the Open Source NASA Ames Stereo Pipeline for Radar Stereo Images
 
 ## Background
 
@@ -6,8 +6,8 @@ Venus is a dim and scorched world of intense heat and volcanism, with temperatur
 
 Left and right facing radar (SAR) images of Venus surface (clouds are opaque to visible light) could be combined to produce accurate topographic maps. The open source [NASA Ames Stereo Pipeline](https://ti.arc.nasa.gov/tech/asr/groups/intelligent-robotics/ngt/stereo/) cannot handle radar stereo images. Can we adapt it to do so? This [paper on production of digital elevation models](https://www.sciencedirect.com/science/article/abs/pii/S0924271616300107) may be helpful!
 
-![](https://github.com/amnh/HackTheDeep/blob/master/images/urchins.jpg)
-_**A drawer full of urchins from the Invertebrate collections**_
+![]()
+_**A caption**_
 
 The digitizing of museum collections is a challenge that every GLAM (galleries, libraries, archives, and museums) institution faces today, and there are no easy answers. Input of all the necessary data and metadata of millions of specimens is the work of many, many, many years - but it starts with gathering all the data currently available and building a foundation of good, clean records in a common collections database system. AMNH uses [Axiell EMu](http://help.emu.axiell.com/latest/en/Topics/EMu/Home.htm) as a specimen/object record database and our goal is to input all our specimens so we can publish available data to partners and consortia, extend our loan management capabilities, and ultimately be able to reconstruct historical ecosystems and relate them to other environmental changes over time.
 
