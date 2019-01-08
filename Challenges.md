@@ -8,11 +8,6 @@ Lastly, the **Resources** section contains links to relevant datasets, documenta
 
 ---
 
-* [**The Women of Space Science**](https://github.com/amnh/HackTheSolarSystem/wiki/The-Women-of-Space-Science):
-Tell the Story of a Prominent Female Scientist, Explorer, or Researcher in Earth and Planetary Sciences. {_[**Gabrielle Rabinowitz**](https://github.com/amnh/HackTheSolarSystem/wiki/Gabrielle-Rabinowitz)_}
-
-* [**Teacher Challenge**](https://github.com/amnh/HackTheSolarSystem/wiki/Teacher-Challenge): The Description of this Challenge Will Go Here. {_[**Gabrielle Rabinowitz**](https://github.com/amnh/HackTheSolarSystem/wiki/Gabrielle-Rabinowitz)_}
-
 * [**Meteorite Mineral Mapping**](https://github.com/amnh/HackTheSolarSystem/wiki/Meteorite-Mineral-Mapping): Experiment With Technologies to Identify the Mineral Composition of Meteorites Pixel by Pixel. {_[**Marina Gemma**](https://github.com/amnh/HackTheSolarSystem/wiki/Marina-Gemma)_ and _[**Samuel Alpert**](https://github.com/amnh/HackTheSolarSystem/wiki/Samuel-Alpert)_}
 
 * [**Track The Stardust**](https://github.com/amnh/HackTheSolarSystem/wiki/Track-The-Stardust): Automate the Segmentation of the Tracks Dust Particles Make in Aerogel. {_[**Kim Fendrich**](https://github.com/amnh/HackTheSolarSystem/wiki/Kim-Fendrich)_}
@@ -28,3 +23,8 @@ Tell the Story of a Prominent Female Scientist, Explorer, or Researcher in Earth
 * [**Martian Weather Service**](https://github.com/amnh/HackTheSolarSystem/wiki/Martian-Weather-Service): Build a Prototype of a Martian Weather Service That Delivers Daily Weather Reports to OpenSpace. {_[**Micah Acinapura**](https://github.com/amnh/HackTheSolarSystem/wiki/Micah-Acinapura)_}
 
 * [**Mapping Our Sun**](https://github.com/amnh/HackTheSolarSystem/wiki/Mapping-Our-Sun): Use Collected Image Data to Create Projection Maps of the Sun in OpenSpace. {_[**Micah Acinapura**](https://github.com/amnh/HackTheSolarSystem/wiki/Micah-Acinapura)_}
+
+* [**The Women of Space Science**](https://github.com/amnh/HackTheSolarSystem/wiki/The-Women-of-Space-Science):
+Tell the Story of a Prominent Female Scientist, Explorer, or Researcher in Earth and Planetary Sciences. {_[**Gabrielle Rabinowitz**](https://github.com/amnh/HackTheSolarSystem/wiki/Gabrielle-Rabinowitz)_}
+
+* [**Teacher Challenge**](https://github.com/amnh/HackTheSolarSystem/wiki/Teacher-Challenge): The Description of this Challenge Will Go Here. {_[**Gabrielle Rabinowitz**](https://github.com/amnh/HackTheSolarSystem/wiki/Gabrielle-Rabinowitz)_}
