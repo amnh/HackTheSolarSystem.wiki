@@ -4,14 +4,14 @@
 
 _**Please note: This is a RAM heavy challenge and may require hardware with 24GB or more RAM.**_
 
-[NASA's Stardust mission](https://stardust.jpl.nasa.gov/home/index.html) launched from the Earth twenty years ago on February 7th, 1999, with the primary goal of collecting samples of a comet and returning them to Earth for laboratory analysis. Comets are ancient bodies of frozen water ice and rocks from the outermost reaches of the solar system, and contain materials that existed before the formation of the solar system, preserved in their ice for billions of years. 
+[NASA's Stardust mission](https://stardust.jpl.nasa.gov/home/index.html) launched from the Earth twenty years ago on February 7th, 1999, with the primary goal of collecting dust samples from a comet and returning them to Earth for laboratory analysis. Comets are ancient bodies composed of various ices and high temperature mineral rocks from the outermost reaches of the solar system, and contain materials that existed before the formation of the solar system, preserved in their ice for billions of years. Studying comet dust samples tells us about the nature of the comet from which it came, and the early stages of solar system formation and its early environmental conditions.
 
 ![](https://github.com/amnh/HackTheSolarSystem/blob/master/images/SC.jpg)
 _**The Stardust spacecraft (left) and comet Wild 2 (right)**_
 
-Stardust completed its primary mission and accomplished and discovered much more besides - it captured particles escaping from the comet [81P/Wild 2](https://stardust.jpl.nasa.gov/photo/wild2.html), and among them found the amino acid glycine (a pre-biotic molecule that would be a building block for life on Earth). It even caught pre-solar dust that formed around other stars, grains that are older that our own Sun.
+In 2006 Stardust returned its particles to Earth completing its primary mission and accomplishing and discovering much more besides - it captured particles escaping from the comet [Wild 2](https://stardust.jpl.nasa.gov/photo/wild2.html), and among them found the amino acid glycine (a pre-biotic molecule that would be a building block for life on Earth). It even caught pre-solar dust that formed around other stars on its way to the comet, dust grains that are older than our own Sun. The cometary dust particles were captured at the extremely high velocity of 6.1 kilometers per second (six times the speed of a rifle bullet) and became embedded in tiles made of a substance called aerogel. Upon impacting the aerogel, particles were heated, partially volatilized, and disaggregated, leaving behind tracks of melted and compressed aerogel and void space in their wake (stardust explosions!).
 
-The cometary dust particles were captured at the extremely high velocity of 6.1 kilometers per second (six times the speed of a rifle bullet) and became embedded in tiles made of a substance called aerogel. Upon impacting the aerogel, particles were heated, partially volatilized, and disaggregated, leaving behind tracks of melted and compressed aerogel and void space in their wake. Track morphology provides insight into the original properties of the impactor.
+Track morphology provides insight into the original properties of the impactor.
 
 silica aerogel tiles. 
 
@@ -19,14 +19,7 @@ We have imaged individual tracks and particles in 3D at high spatial resolution 
 
  involves the use of a confocal microscope and custom attached Raman spectrometer to analyze samples of Comet 81P/Wild 2 that were returned to Earth via the NASA Stardust mission. The objective is to locate grains embedded in silica aerogel (the capture medium) and characterize them in situ. These non-destructive methods are used to determine the mineralogy of Stardust grains and constrain their original properties (prior to collection) in order to identify those that warrant further investigation.
 
-In 2006, NASA’s Stardust mission returned a capsule to Earth with particles
-Cometary particles were collected by impact into low-density silica aerogel at a relative velocity of 6.1 km/s. 
-
  We have imaged tracks and particles in 3D at high spatial resolution using a laser scanning confocal microscope (LSCM). By measuring characteristics such as track volume, entry hole size, and cross-sectional profiles, we have been able to reconstruct the original impactor size and volume of volatilized material. These results, in conjunction with synchrotron-based X-ray fluorescence maps of the material within the track, allow us to estimate hypervelocity particle ablation rates as well. Ultimately, we would like to reverse model these hypervelocity impacts to uncover the size, shape, porosity, and chemical composition of whole Stardust impactors. 
-
-Looking at comet dust samples tells us about the nature of the comet from which it came
-early stages of solar system formation
-environmental conditions
 
 
 ![](https://github.com/amnh/HackTheDeep/blob/master/images/image.png)
@@ -58,7 +51,6 @@ Some possible solutions might be:
 
 Some are like "turnips" (volatile, explosive particles) and some are like "carrots"
 
-comets are composed of a mixture of high temperature minerals and ices of things - surprising, indicated on a large scale of materials or high temperature processes further out from the solar system than we've seen
 
 Mapping tracks 
 Particles are a product of the comet and a 6 kilometer per second impact with silica aerogel with isotropic fractal structure (check nasa for more info) understanding the process of impact is important for understanding material. Want to find grains that are interesting - map them in 3D in high resolution
