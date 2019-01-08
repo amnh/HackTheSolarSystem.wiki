@@ -4,7 +4,12 @@
 
 _**Please note: This is a RAM heavy challenge and may require hardware with 24GB or more RAM.**_
 
-[NASA's Stardust mission](https://stardust.jpl.nasa.gov/home/index.html) launched from the Earth twenty years ago on February 7th, 1999, with the primary goal of collecting samples of a comet and returning them to Earth for laboratory analysis. Comets are ancient bodies of frozen water ice and rocks that aggregate beyond the orbit of the most distant planets, and contain materials that existed before the formation of the solar system, preserved in their ice for billions of years. Stardust completed its primary mission and accomplished and discovered much more besides - it captured particles escaping from the comet [81P/Wild 2](https://stardust.jpl.nasa.gov/photo/wild2.html), and among them found the amino acid glycine (a pre-biotic molecule that would be a building block for life on Earth). It even caught pre-solar dust that formed around other stars, grains that are older that our own Sun.
+[NASA's Stardust mission](https://stardust.jpl.nasa.gov/home/index.html) launched from the Earth twenty years ago on February 7th, 1999, with the primary goal of collecting samples of a comet and returning them to Earth for laboratory analysis. Comets are ancient bodies of frozen water ice and rocks from the outermost reaches of the solar system, and contain materials that existed before the formation of the solar system, preserved in their ice for billions of years. 
+
+![](https://github.com/amnh/HackTheSolarSystem/blob/master/images/SC.png)
+_**The Stardust spacecraft (left) and comet Wild 2 (right)**_
+
+Stardust completed its primary mission and accomplished and discovered much more besides - it captured particles escaping from the comet [81P/Wild 2](https://stardust.jpl.nasa.gov/photo/wild2.html), and among them found the amino acid glycine (a pre-biotic molecule that would be a building block for life on Earth). It even caught pre-solar dust that formed around other stars, grains that are older that our own Sun.
 
 The cometary dust particles were captured at the extremely high velocity of 6.1 kilometers per second (six times the speed of a rifle bullet) and became embedded in tiles made of a substance called aerogel. Upon impacting the aerogel, particles were heated, partially volatilized, and disaggregated, leaving behind tracks of melted and compressed aerogel and void space in their wake. Track morphology provides insight into the original properties of the impactor.
 
