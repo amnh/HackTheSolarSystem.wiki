@@ -1,18 +1,8 @@
-> #### Use Computer Vision to Count the Segments of or Collect Other Data on Characteristics of Trilobites
-
-### Hackathon Findings
-
-## Hackathon Projects
-
-* **TrilobiteBits** [repo 1](https://github.com/HackTheDeep/trilobitebits_flask) [repo 2](https://github.com/HackTheDeep/trilobitebits_react) [repo 3](https://github.com/HackTheDeep/TrilobiteLines) [repo 4](https://github.com/HackTheDeep/TrilobiteScraper) [repo 5](https://github.com/HackTheDeep/trilobite_bits_keras) by [Crab People](https://github.com/orgs/HackTheDeep/teams/crab-people) and their [presentation](https://github.com/amnh/HackTheDeep/blob/master/presentations/13%20CrabPeople.pptx)
-
-* [Trilobits](https://github.com/HackTheDeep/TriloBits) by [Trilobytes](https://github.com/orgs/HackTheDeep/teams/trilobytes) and their [presentation](https://github.com/amnh/HackTheDeep/blob/master/presentations/14%20TriloBits.pptx)
+> #### Analyze Algorithms and Procedures to Reduce Time in Mars Surface Image Processing
 
 ## Background
 
-Trilobites are an extinct group of arthropods (whose living members include insects, crustaceans, and scorpions). Although their basic body plan follows a fundamentally similar three-lobed pattern (from side to side) and three-regioned patten (from front to back), they are in fact incredibly diverse in terms of the size and shape of those regions. Trilobite species ranged from very little (centimeter) to very large (3/4 of a meter). Some were smooth, some were bumpy or spiny, some had complex arrangements of furrows on the head or tail, some had stalked eyes, some had no eyes at all.
-
-All of this complexity makes working out how trilobites evolved--and who's related to whom--a difficult task. At the same time, their incredible diversity--plus the fact that they were abundant, lived in all different marine environments, and as a group were around for about 250 million years--makes them a great system for asking questions about evolution, diversification, biogeography, and past ecosystems.
+The Mars Reconnaissance Orbiter (MRO) collected tens of thousands of strips of high resolution images of the Mars surface. Solar illumination angle, frost, topography, etc all produce shading mismatches between strips. Algorithms for smooth, non-destructive stitching have been devised and applied at the 4 x 4 degree scale. Stitching all the 4x4 maps in a similarly seamless way is the challenge. The team expects this to take them about 2 years. Can that time be shortened?
 
 ![](https://github.com/amnh/HackTheDeep/blob/master/images/trilobites.jpg)
 _**Representatives of current orders of trilobites**_
