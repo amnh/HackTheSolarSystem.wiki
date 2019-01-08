@@ -4,9 +4,6 @@
 
 The Mars Reconnaissance Orbiter (MRO) collected tens of thousands of strips of high resolution images of the Mars surface. Solar illumination angle, frost, topography, etc all produce shading mismatches between strips. Algorithms for smooth, non-destructive stitching have been devised and applied at the 4 x 4 degree scale. Stitching all the 4x4 maps in a similarly seamless way is the challenge. The team expects this to take them about 2 years. Can that time be shortened?
 
-![](https://github.com/amnh/HackTheDeep/blob/master/images/trilobites.jpg)
-_**Representatives of current orders of trilobites**_
-
 Depending on which trilobite worker you ask, there are from nine to twelve trilobite orders, plus a bunch of sub-groups (families) that are particularly difficult to place. These orders are meant to represent large groups with shared ancestry (i.e., the groups also reflect evolutionary history), and currently include: **Proetida, Asaphida, Phacopida, Lichida, Ptychopariida, Harpida, Corynexochida, Redlichiida and Odontopleurida (shown above, left to right top to bottom)**. There is arguably another order, Agnostida (bottom right), whose diminutive species are contested as being "true" trilobites by some members of the fossil community--at least one subclade may in fact be more closely related to crustaceans.
 
 The trilobite body is divided up into the three regions: cephalon (blue), thorax (white), pygidium (pink)
