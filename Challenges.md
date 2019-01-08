@@ -14,15 +14,15 @@ Lastly, the **Resources** section contains links to relevant datasets, documenta
 
 * [**Bubbles In A Rock**](https://github.com/amnh/HackTheSolarSystem/wiki/Bubbles-In-A-Rock): Use Computer Vision and Machine Learning to Discover and Segment Chondrules in Meteorites. {_[**Denton Ebel**](https://github.com/amnh/HackTheSolarSystem/wiki/Denton-Ebel)_}
 
+* [**Martian Weather Service**](https://github.com/amnh/HackTheSolarSystem/wiki/Martian-Weather-Service): Build a Prototype of a Martian Weather Service That Delivers Daily Weather Reports to OpenSpace. {_[**Micah Acinapura**](https://github.com/amnh/HackTheSolarSystem/wiki/Micah-Acinapura)_}
+
+* [**Mapping Our Sun**](https://github.com/amnh/HackTheSolarSystem/wiki/Mapping-Our-Sun): Use Collected Image Data to Create Projection Maps of the Sun in OpenSpace. {_[**Micah Acinapura**](https://github.com/amnh/HackTheSolarSystem/wiki/Micah-Acinapura)_}
+
 * [**Skies And Seas Of Other Worlds**](https://github.com/amnh/HackTheSolarSystem/wiki/Skies-And-Seas-Of-Other-Worlds): Visualize Oceans Using Extraterrestrial Topography or Create Software to Help Understand Atmospheric Flow. {_[**David Lindo**](https://github.com/amnh/HackTheSolarSystem/wiki/David-Lindo)_}
 
 * [**The Hidden Face of Venus**](https://github.com/amnh/HackTheSolarSystem/wiki/The-Hidden-Face-of-Venus): Adapt the Open Source NASA Ames Stereo Pipeline for Radar Stereo Images {_[**Martha Gilmore**](https://github.com/amnh/HackTheSolarSystem/wiki/David-Lindo)_}
 
 * [**A Martian Quilt**](https://github.com/amnh/HackTheSolarSystem/wiki/A-Martian-Quilt): Analyze Algorithms and Procedures to Reduce Time in Mars Surface Image Processing {_[**Carter Emmart**](https://github.com/amnh/HackTheSolarSystem/wiki/David-Lindo)_}
-
-* [**Martian Weather Service**](https://github.com/amnh/HackTheSolarSystem/wiki/Martian-Weather-Service): Build a Prototype of a Martian Weather Service That Delivers Daily Weather Reports to OpenSpace. {_[**Micah Acinapura**](https://github.com/amnh/HackTheSolarSystem/wiki/Micah-Acinapura)_}
-
-* [**Mapping Our Sun**](https://github.com/amnh/HackTheSolarSystem/wiki/Mapping-Our-Sun): Use Collected Image Data to Create Projection Maps of the Sun in OpenSpace. {_[**Micah Acinapura**](https://github.com/amnh/HackTheSolarSystem/wiki/Micah-Acinapura)_}
 
 * [**The Women of Space Science**](https://github.com/amnh/HackTheSolarSystem/wiki/The-Women-of-Space-Science):
 Tell the Story of a Prominent Female Scientist, Explorer, or Researcher in Earth and Planetary Sciences. {_[**Gabrielle Rabinowitz**](https://github.com/amnh/HackTheSolarSystem/wiki/Gabrielle-Rabinowitz)_}
