@@ -6,7 +6,7 @@ _**Please note: This is a RAM heavy challenge and may require hardware with 24GB
 
 [NASA's Stardust mission](https://stardust.jpl.nasa.gov/home/index.html) launched from the Earth twenty years ago on February 7th, 1999, with the primary goal of collecting samples of a comet and returning them to Earth for laboratory analysis. Comets are ancient bodies of frozen water ice and rocks from the outermost reaches of the solar system, and contain materials that existed before the formation of the solar system, preserved in their ice for billions of years. 
 
-![](https://github.com/amnh/HackTheSolarSystem/blob/master/images/SC.png)
+![](https://github.com/amnh/HackTheSolarSystem/blob/master/images/SC.jpg)
 _**The Stardust spacecraft (left) and comet Wild 2 (right)**_
 
 Stardust completed its primary mission and accomplished and discovered much more besides - it captured particles escaping from the comet [81P/Wild 2](https://stardust.jpl.nasa.gov/photo/wild2.html), and among them found the amino acid glycine (a pre-biotic molecule that would be a building block for life on Earth). It even caught pre-solar dust that formed around other stars, grains that are older that our own Sun.
