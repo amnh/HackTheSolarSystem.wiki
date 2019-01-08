@@ -21,6 +21,9 @@ We have imaged individual tracks and particles in 3D at high spatial resolution 
 
  We have imaged tracks and particles in 3D at high spatial resolution using a laser scanning confocal microscope (LSCM). By measuring characteristics such as track volume, entry hole size, and cross-sectional profiles, we have been able to reconstruct the original impactor size and volume of volatilized material. These results, in conjunction with synchrotron-based X-ray fluorescence maps of the material within the track, allow us to estimate hypervelocity particle ablation rates as well. Ultimately, we would like to reverse model these hypervelocity impacts to uncover the size, shape, porosity, and chemical composition of whole Stardust impactors. 
 
+Confocal (laser) scan looks at light reflected back by the shape of the track
+
+Synchotron X-ray fluorescence (SXRF, 2 micron spot, can only do calcium and things heavier, rare earth, titanium) shows the "debris" left behind by the particle's impact and "scraping" along the track.
 
 ![](https://github.com/amnh/HackTheDeep/blob/master/images/image.png)
 _**This is the caption for the image linked above**_
@@ -30,6 +33,16 @@ _**This is the caption for the image linked above**_
 ## Solutions
 
 Previously, we have manually segmented tracks to measure their cross-sectional area with depth. However, this method is tedious and the contrast between aerogel (99% air) and the surrounding air is minimal, which is a grayscale image analysis problem. Ideally, there would be an automated method to segment tracks accurately, so the physical characteristics of the tracks may be measured.
+
+Track shape indicates "robustness" of particles
+
+10 microns is a "big" grain
+
+Some are like "turnips" (volatile, explosive particles) and some are like "carrots". Compare the track to the structure of the material.
+
+Mapping tracks - Particles are a product of the comet and a 6 kilometer per second impact with silica aerogel with isotropic fractal structure (check nasa for more info) understanding the process of impact is important for understanding material. Want to find grains that are interesting - map them in 3D in high resolution
+
+Our goal is to understand the geometry of the process of making tracks in aerogel in order to understand the properties of the comet material.
 
 Some possible solutions might be:
 
@@ -43,34 +56,11 @@ Some possible solutions might be:
 
 * [A Link To A Resource](https://www.amnh.org/): This is a valuable resource.
 
+* ISALE - impact modeling code, Denton knows the writers of the code
+* Brandon Johnson
+* Melting point of silica aerogel? (temperatures can be very different) Compression of silica aerogel?
+* Equation state of aerogel
+* SERVI?
 ---
 
 > #### Challenge owner: [**Kim Fendrich**](https://github.com/amnh/HackTheSolarSystem/wiki/Kim-Fendrich)
-
-
-
-Some are like "turnips" (volatile, explosive particles) and some are like "carrots"
-
-
-Mapping tracks 
-Particles are a product of the comet and a 6 kilometer per second impact with silica aerogel with isotropic fractal structure (check nasa for more info) understanding the process of impact is important for understanding material. Want to find grains that are interesting - map them in 3D in high resolution
-
-Compare the track to the structure of the material
-
-Confocal (laser) scan looks at light reflected back by the shape of the track
-
-Synchotron X-ray fluorescence (SXRF, 2 micron spot, can only do calcium and things heavier, rare earth, titanium) shows the "debris" left behind by the particle's impact and "scraping" along the track.
-
-ISALE - impact modeling code, Denton knows the writers of the code
-Equation state of aerogel
-Brandon Johnson
-
-
-Track shape indicates "robustness" of particles
-10 microns is a "big" grain
-
-Melting point of silica aerogel? (temperatures can be very different) Compression of silica aerogel?
-
-Goal: we want to know the geometry of the process in order to understand the properties of the comet material.
-
-SERVI?
