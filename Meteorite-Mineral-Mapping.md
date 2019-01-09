@@ -18,18 +18,24 @@ The electron microprobe laboratory at AMNH is a joint facility shared between th
 ![](https://www.amnh.org/var/ezflow_site/storage/images/empa-at-eps/2223104-1-eng-US/empa-at-eps_full_1220.jpg)
 _**The electron microprobe laboratory at AMNH with the Cameca SX-100 pictured on the far right.**_
 
-There is a limitation on this though: time. Samples are roughly 2 cubic centimeters in size (20,000 micrometers) but can contain features on the 10s of micrometers in size. This means that if we want to capture the full resolution of the sample, we have to have a very fine (1 micron) beam so we avoid overlapping analysis of these small features. At this resolution analysis of an entire sample becomes a task that could take weeks, thus only small areas are analyzed at a time.
+There is a limitation on this though: time. Samples are roughly 2 square centimeters in size (10,000 square micrometers) but can contain features on the 10s of micrometers in size. This means that if we want to capture the full resolution of the sample, we have to have a very fine (1 micron) beam so we avoid overlapping analysis of these small features. At this resolution analysis of an entire sample becomes a task that could take weeks, thus only small areas are analyzed at a time.
 
 Analyses can be done in two ways, each with their own advantages and drawbacks. Quantitative analyses give the exact composition of a single point in the sample but take minutes per analysis which, as discussed above, means only an extremely small portion of the sample can be analysed. Qualatative maps can also be made of whole areas of samples, but these only return 32 bit grayscale values that represent the intensity of x-rays reaching the detector for a single element. Since these maps are obviously scaled to the highest and lowest intensity values for an element, the values could be converted to a concentration of the element, if a known intensity were also mapped. This still only gives a qualatative result though, as there are some calibrations that can not be done outside the EMP software, however because it greatly increases the number of analyses (from hundreds of single points to hundreds of thousands in a full image) it is a very valuable tool where knowing the general composition of a sample is more important than the fine details.
 
 ![](https://github.com/amnh/HackTheSolarSystem/blob/master/images/10-element-sample.jpg)
-_**A sample of the 32 bit tiff files (rendered here as 8 bit) output by the probe for 10 elements in a 512 x 512 raster at 1 micron per pixel resolution.**_
+_**A sample of the 32 bit tiff files (rendered here as 8 bit) output by the probe for 10 elements in a 512 x 512 raster at 1 micron per pixel resolution. The intensity of any given pixel is related to the concentration of the given element at that pixel.**_
+
+---
+
+##Problem
+
+Mapping objects in samples can tell us the relative intensity of an element at a given point in that sample, but it does not tell us what mineral that position represents as represent combinations of the elements. Historically mineral identity, commonly referred to as the mineral's phase, has been identified by a combination of single point (quantative analysis)
 
 ---
 
 ## Solutions
 
-We map the abundances of 10 elements in each pixel of 2D polished slices of meteorite, producing registered stacks of element maps of those surfaces. Ebel at al. (GCA 2016, Fig 1) show R-G-B element map combinations where dark red are pyroxene MgSiO3, bright red are olivine Mg2SiO4, etc. This is like a multi-spectral analysis or multivariable discriminant (Principal Component Analysis) statistical problem of classifying pixels by element ratios. We want to determine the mineral identity of each pixel (from a set of maybe 8-10 minerals). Our existing algorithms are not very sophisticated. Can we do better without requiring deeper information than just the TIFF images of these maps?
+As shown above we map the abundances of elements in each pixel of 2D polished slices of meteorite, producing registered stacks of element maps of those surfaces. Ebel at al. (GCA 2016, Fig 1) show R-G-B element map combinations where dark red are pyroxene MgSiO3, bright red are olivine Mg2SiO4, etc. This is like a multi-spectral analysis or multivariable discriminant (Principal Component Analysis) statistical problem of classifying pixels by element ratios. We want to determine the mineral identity of each pixel (from a set of maybe 8-10 minerals). Our existing algorithms are not very sophisticated. Can we do better without requiring deeper information than just the TIFF images of these maps?
 
 Rasters 
 
