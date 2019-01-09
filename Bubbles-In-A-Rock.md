@@ -25,6 +25,8 @@ _**A 3D model showing nucleus (blue), mitochondrion (purple), and multicolored m
 
 Above is an example of the final product we hope to achieve (in this case, entirely adjusted manually). We would like to see solutions that automate some of the manual efforts and make it easier for us to produce a model like this. Streamlining any stages of the process, or in an ideal world, combining a number of these automations together into a single tool, would solve the challenge.
 
+Sub-challenge: Find the frame that maps to the mineral map
+
 Some needed solutions include:
 
 * **Selecting candidate cells**. As of now, the TIFF images captured by the TEM are first checked by human eye, then candidate specimens are selected for further adjustment. Is it possible to choose candidate specimens using computer vision?
