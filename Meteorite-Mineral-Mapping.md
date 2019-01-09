@@ -22,8 +22,6 @@ There is a limitation on this though: time. Samples are roughly 2 cubic centimet
 
 Analyses can be done in two ways, each with their own advantages and drawbacks. Quantitative analyses give the exact composition of a single point in the sample but take minutes per analysis which, as discussed above, means only an extremely small portion of the sample can be analysed. Qualatative maps can also be made of whole areas of samples, but these only return 32 bit grayscale values that represent the intensity of x-rays reaching the detector for a single element. Since these maps are obviously scaled to the highest and lowest intensity values for an element, the values could be converted to a concentration of the element, if a known intensity were also mapped. This still only gives a qualatative result though, as there are some calibrations that can not be done outside the EMP software, however because it greatly increases the number of analyses (from hundreds of single points to hundreds of thousands in a full image) it is a very valuable tool where knowing the general composition of a sample is more important than the fine details.
 
-
-
 ---
 
 ## Solutions
