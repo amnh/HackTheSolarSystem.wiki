@@ -2,7 +2,6 @@
 
 ## Background
 
-[Simulations of Planetary Climates with ROCKE-3D at NASA GISS](https://data.giss.nasa.gov/rocke3d/maps/)
 
 In today’s day and age, there are so many images available of Jupiter. Most recently, NASA's Space Probe Juno was able to take fascinating images of the the Gas Giant and its continuously changing gas features. These features are often times storms which take the form of an Eddy. Eddy’s on earth, which deal with water currents, have been continuously studied and much is known on their movements and qualities. However, the Eddy’s appearing on Jupiter are much more unfamiliar and mysterious. 
 
@@ -13,6 +12,8 @@ From what satellites and probes have been able to capture, Jupiter's storm-like-
 1. Eddy statistics tool measuring important data (e.g. translational speed, rotational speed, radius, lifetime, etc).
 2. Eddy prognosticator tool predicting/simulating the path of an eddy.
 ---
+[Simulations of Planetary Climates with ROCKE-3D at NASA GISS](https://data.giss.nasa.gov/rocke3d/maps/)
+
 We should find usable data, from the topography the planet (I do not know if that is available) 
 
 The topography of Mars is incredible, even though the planet is less than half the size of Earth. The north's topography has been shaped by lava flows that have made the surface smooth, and the south is mountainous with many impact craters, some enormous.
