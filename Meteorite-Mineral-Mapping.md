@@ -33,7 +33,7 @@ Mapping objects in samples can tell us the relative intensity of an element at a
 
 ![](https://github.com/amnh/HackTheSolarSystem/blob/master/MgCaAl-demo.jpg)
 ![](https://github.com/amnh/HackTheSolarSystem/blob/master/FeNiS-demo.jpg)
-_**RGB maps for Semarkona**_
+_**RGB maps for Semarkona, showing how different areas are brought out based on their elemental composition.**_
 
 ---
 
