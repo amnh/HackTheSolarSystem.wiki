@@ -4,9 +4,9 @@
 
 [Simulations of Planetary Climates with ROCKE-3D at NASA GISS](https://data.giss.nasa.gov/rocke3d/maps/)
 
-In today’s day and age, there are so many images available of Jupiter and its continuously changing gas features. These features are often times storms which take the form of an Eddy. Eddy’s on earth, dealing with water currents have been continuously studied and much is known on their movements and statistics. However, the Eddy’s appearing on Jupiter are much more unfamiliar and mysterious. 
+In today’s day and age, there are so many images available of Jupiter. Most recently, NASA's Space Probe Juno was able to take fascinating images of the the Gas Giant and its continuously changing gas features. These features are often times storms which take the form of an Eddy. Eddy’s on earth, which deal with water currents, have been continuously studied and much is known on their movements and qualities. However, the Eddy’s appearing on Jupiter are much more unfamiliar and mysterious. 
 
-From what satellites and probes have been able to capture, Jupiter's storm-like-eddy's are extremely violent, and have fast translational and rotational speeds. Additionally, the different eddys form close to each other and they are often times very long lasting. Studying the eddys have sometimes posed somewhat of an issue because the spacecrafts are not always able to send images of the same eddys over short intervals of time. However their are so many remote sensing images available of the various eddies and using some great new and innovative technologies we may be able to analyze the storms and determine their next moves.
+From what satellites and probes have been able to capture, Jupiter's storm-like-eddy's are extremely violent, and have very fast translational and rotational speeds. Additionally, the different eddys form close to each other and they are often times very long lasting. Studying the eddies have sometimes posed somewhat of an issue because spacecrafts and satellites are not always able to send images of the same eddies over short intervals of time. However their are so many remote sensing images available of the various eddies and using some great new and innovative technologies we may be able to analyze the storms and determine their next moves.
 
 ---
 ## Solutions
