@@ -29,7 +29,7 @@ _**A sample of the 32 bit tiff files (rendered here as 8 bit) output by the prob
 
 ## The Problem
 
-Mapping objects in samples can tell us the relative intensity of an element at a given point in that sample, but it does not tell us what mineral that position represents as represent combinations of the elements. Historically mineral identity, commonly referred to as the mineral's phase, has been identified by a combining single point (quantitative) analysis with a selection of maps which are combined on the red-green-blue (RGB) color channels to create a 
+Mapping objects in samples can tell us the relative intensity of an element at a given point in that sample, but it does not tell us what mineral that position represents as represent combinations of the elements. Historically mineral identity, commonly referred to as the mineral's phase, has been identified in larger areas of a sample by correlating single point (quantitative) analysis with an mineral grain in a larger map. Mineral grain boundaries that are too similar to see physically, can be identified chemically by taking three element maps which represent the primary components of the mineral's structure and combining them on the red, green, and blue (RGB) color channels as shown below.
 
 ---
 
