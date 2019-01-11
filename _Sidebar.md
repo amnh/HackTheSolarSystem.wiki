@@ -25,4 +25,4 @@
 
 ### [Home](https://github.com/amnh/HackTheSolarSystem/wiki)
 
-![](https://github.com/amnh/HackTheDeep/blob/master/images/whale.jpg)
+![](https://github.com/amnh/HackTheSolarSystem/blob/master/images/spacerock_wiki.png)
