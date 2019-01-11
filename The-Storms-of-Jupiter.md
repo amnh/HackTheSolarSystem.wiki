@@ -12,7 +12,7 @@ From what satellites and probes have been able to capture, Jupiter's storm-like-
 Solutions
 1. Eddy statistics tool measuring important data (e.g. translational speed, rotational speed, radius, lifetime, etc).
 2. Eddy prognosticator tool predicting/simulating the path of an eddy.
-
+---
 We should find usable data, from the topography the planet (I do not know if that is available) 
 
 The topography of Mars is incredible, even though the planet is less than half the size of Earth. The north's topography has been shaped by lava flows that have made the surface smooth, and the south is mountainous with many impact craters, some enormous.
