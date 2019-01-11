@@ -1,4 +1,4 @@
-> #### Visualize Oceans Using Extraterrestrial Topography or Create Software to Help Understand Atmospheric Flow
+> #### Create Software Tools That Help Us Understand Jupiter's Atmospheric Flow.
 
 ## Background
 
