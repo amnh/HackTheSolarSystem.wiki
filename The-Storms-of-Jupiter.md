@@ -8,6 +8,9 @@ In today’s day and age, there are so many images available of Jupiter and its 
 
 From what satellites and probes have been able to capture, Jupiter's storm-like-eddy's are extremely violent, and have fast translational and rotational speeds. Additionally, the different eddys form close to each other and they are often times very long lasting. Studying the eddys have sometimes posed somewhat of an issue because the spacecrafts are not always able to send images of the same eddys over short intervals of time. However their are so many images available of the different eddies and using some great new and innovative technologies we may be able to analyze the storms and determine their next moves.
 
+Solutions
+1. Eddy statistics tool measuring important data (e.g. translational speed, rotational speed, radius, lifetime, etc).
+2. Eddy prognosticator tool predicting/simulating the path of an eddy.
 
 We should find usable data, from the topography the planet (I do not know if that is available) 
 
