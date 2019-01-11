@@ -20,7 +20,7 @@ Lastly, the **Resources** section contains links to relevant datasets, documenta
 
 * [**A Martian Quilt**](https://github.com/amnh/HackTheSolarSystem/wiki/A-Martian-Quilt): Analyze Algorithms and Procedures to Reduce Time in Mars Surface Image Processing {_[**Carter Emmart**](https://github.com/amnh/HackTheSolarSystem/wiki/David-Lindo)_}
 
-* [**Skies And Seas Of Other Worlds**](https://github.com/amnh/HackTheSolarSystem/wiki/Skies-And-Seas-Of-Other-Worlds): Visualize Oceans Using Extraterrestrial Topography or Create Software to Help Understand Atmospheric Flow. {_[**David Lindo**](https://github.com/amnh/HackTheSolarSystem/wiki/David-Lindo)_}
+* [**The Storms of Jupiter**](https://github.com/amnh/HackTheSolarSystem/wiki/The-Storms-of-Jupiter): Create Software Tools That Help Us Understand Jupiter's Atmospheric Flow. {_[**David Lindo**](https://github.com/amnh/HackTheSolarSystem/wiki/David-Lindo)_}
 
 * [**The Hidden Face of Venus**](https://github.com/amnh/HackTheSolarSystem/wiki/The-Hidden-Face-of-Venus): Adapt the Open Source NASA Ames Stereo Pipeline for Radar Stereo Images {_[**Martha Gilmore**](https://github.com/amnh/HackTheSolarSystem/wiki/David-Lindo)_}
 
