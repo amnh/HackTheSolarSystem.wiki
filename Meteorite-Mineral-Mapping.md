@@ -65,7 +65,7 @@ Bruker Esprit v1.8 EDS acquisition software.
 
 * get tutorials from Denton for process
 
-* Denton has modules written in IDL that input the data of elements/minerals
+* IDL Help:
 [AstroBetter IDL Related Tips and Help](http://www.astrobetter.com/wiki/tiki-index.php?page=idl)
 ---
 
