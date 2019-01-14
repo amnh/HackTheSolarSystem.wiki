@@ -40,6 +40,8 @@ In cases where mineral grain boundaries that are too similar to see, we can iden
 ![](https://github.com/amnh/HackTheSolarSystem/blob/master/FeNiS-demo.jpg)
 _**RGB maps for Semarkona, showing how different areas are brought out based on their elemental composition. Now we are able to identify multiple different mineral phases which, if we were to conduct quantitative analysis could then be identified exactly.**_
 
+The issue is that, while this approach is good for a small area or a single mineral grain, it doesn't allow for precise analysis of large areas at a time. The need to conduct time-consuming quantitative analysis on each phase is also problematic. What would be ideal is if the maps themselves could be correlated to a quantitative analysis and then compared to mineral phase to use them as a direct method of identifying minerals on a pixel-by-pixel basis, changing the number of quantitative analysis from hundreds to hundreds of thousands.
+
 ---
 
 ## Solutions
