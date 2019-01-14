@@ -46,42 +46,11 @@ The issue is that, while this approach is good for a small area or a single mine
 
 ## Solutions
 
-As shown above we map the abundances of elements in each pixel of 2D polished slices of meteorite, producing registered stacks of element maps of those surfaces. Ebel at al. (GCA 2016, Fig 1) show R-G-B element map combinations where dark red are pyroxene MgSiO3, bright red are olivine Mg2SiO4, etc. This is like a multi-spectral analysis or multivariable discriminant (Principal Component Analysis) statistical problem of classifying pixels by element ratios. We want to determine the mineral identity of each pixel (from a set of maybe 8-10 minerals). Our existing algorithms are not very sophisticated. Can we do better without requiring deeper information than just the TIFF images of these maps?
+As shown above we map the abundances of elements in each pixel of 2D polished slices of meteorite, producing stacks of element maps of those surfaces. Presently we use home-made software programmed in IDL that uses a decision tree to assign each pixel in the stack of maps a mineral phase based on user-defined thresholds (or combinations of thresholds) for the intensity values of elements for that phase. So for example a simple phase like pure Fe metal is easy to identify as it would have the highest gray scale intensity values of any phase in the map, and should have intensities of essentially zero for all other elemnents.
 
-Rasters 
+Where this software fails is in distinguishing phases with high complexity, or overlapping mineral compositions, as it only uses the decision tree to bin pixels, and so may misidentify a pixel if it could overlap with another (previously identified) phase. A good example of this is are the minerals olivine and pyroxene which have chemical formula (Mg,Fe)2SiO4 and (Mg,Fe)SiO3 respectively. Since the amount of Mg and Fe is variable in each a low-Mg olivine could look like a high-Mg pyroxene, if the corresponding Fe percentage is not taken into account correctly. And this is only the most simplistic example.
 
-Hyperspectral Raster Stack - 8 to 10 element maps, trying to look at each pixel in the stack to determine the minerality of that pixel
-Amount of time pointing the beam at that spot
-Energy of the beam
-
-Metadata of the conditions needs to be part of the input
-
-Proprietary microprobe software outputs 8-bit or 32-bit in grayscale and it also 
-Mosaics of maps that need to be stitched together when it's a larger object - with code written in IDL (interactive data language, used a lot in astro, lots of legacy code written in it for astro stuff from spacecraft)
-use illustrator to 
-
-Combinations of maps, combine the pixels - does it fall in this range? - then it's this mineral
-"What pixel is this mineral"?
-image processing pixel by pixel
-Give the software maps of the standards
-Pick the ranges of intensities for each standard
-Do calculations to convert stoichiometry to masses
-
-element to mineral "matrix"?
-
-User defined parameters to "filter" minerals / elements out of or into an image
-Fe Ni S
-
-32-bit grayscale TIFF map is created
-intensities don't necessarily "translate" to conditions of the electron microprobe
-
-Conditions can change the results of the map creation
-
-Some possible solutions might be:
-
-* _**A solution involving a thing.**_ What's the best way to make this thing?
-
-* _**Anything else you can think of!**_
+We would like software to be able to interdependently identify mineral phase, given a set list of potential minerals with ranges of their ideal compositions. We would also like to incorporate noise (background) removal which is not currently being accounted for in our software. Ideally the end product would take a set of standards with known exact compositions, and use them to create a calibration that can convert element gray scale intensity to weight percentage of that element so that mineral phase can be identified by matching ratios, allowing the software to be independent of the data collection settings (so long as the data settings match those of the provided standards). The output of this software would be an array of mixels and their phase identity, along with a confidence interval for how well it matched with the ideal composition of that phase.
 
 ---
 
