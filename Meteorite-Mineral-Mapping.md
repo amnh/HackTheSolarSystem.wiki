@@ -64,8 +64,6 @@ Bruker Esprit v1.8 EDS acquisition software.
 
 * ENVI GIS - good lead of software to emulate (tries to figure out which pixel is a tree, which is a house - CIA uses it)
 
-* get tutorials from Denton for process
-
 * IDL Help:
 [AstroBetter IDL Related Tips and Help](http://www.astrobetter.com/wiki/tiki-index.php?page=idl)
 ---
