@@ -20,7 +20,7 @@ Lastly, the **Resources** section contains links to relevant datasets, documenta
 
 * [**Mapping Our Sun**](https://github.com/amnh/HackTheSolarSystem/wiki/Mapping-Our-Sun): Use Collected Image Data to Create Projection Maps of the Sun in OpenSpace. {_[**Micah Acinapura**](https://github.com/amnh/HackTheSolarSystem/wiki/Micah-Acinapura)_}
 
-* [**A Mixed Reality Solar System**](https://github.com/amnh/HackTheSolarSystem/wiki/A-Mixed-Reality-Solar-System)
+* [**A Mixed Reality Solar System**](https://github.com/amnh/HackTheSolarSystem/wiki/A-Mixed-Reality-Solar-System) {_[**Nick Bartzokas**](https://github.com/amnh/HackTheSolarSystem/wiki/David-Lindo)_} and 
 
 * [**The Storms of Jupiter**](https://github.com/amnh/HackTheSolarSystem/wiki/The-Storms-of-Jupiter): Create Software Tools That Help Us Understand Jupiter's Atmospheric Flow. {_[**David Lindo**](https://github.com/amnh/HackTheSolarSystem/wiki/David-Lindo)_}
 
