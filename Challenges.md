@@ -14,7 +14,7 @@ Lastly, the **Resources** section contains links to relevant datasets, documenta
 
 * [**Bubbles In A Rock**](https://github.com/amnh/HackTheSolarSystem/wiki/Bubbles-In-A-Rock): Use Computer Vision and Machine Learning to Discover and Segment Chondrules in Meteorites. {_[**Denton Ebel**](https://github.com/amnh/HackTheSolarSystem/wiki/Denton-Ebel)_}
 
-* [**Drilling Into Earth's Past**](https://github.com/amnh/HackTheSolarSystem/wiki/Drilling-Into-Earth's-Past): Experiment With Technologies to Identify the Mineral Composition of Earth's Crust and Mantle Pixel by Pixel.
+* [**Drilling Into Earth's Past**](https://github.com/amnh/HackTheSolarSystem/wiki/Drilling-Into-Earth's-Past): Experiment With Technologies to Identify the Mineral Composition of Earth's Crust and Mantle Pixel by Pixel. {_[**Peter Kelemen**](https://github.com/amnh/HackTheSolarSystem/wiki/David-Lindo)_} and {_[**Saebyul Choe**](https://github.com/amnh/HackTheSolarSystem/wiki/David-Lindo)_}
 
 * [**Martian Weather Service**](https://github.com/amnh/HackTheSolarSystem/wiki/Martian-Weather-Service): Build a Prototype of a Martian Weather Service That Delivers Daily Weather Reports to OpenSpace. {_[**Micah Acinapura**](https://github.com/amnh/HackTheSolarSystem/wiki/Micah-Acinapura)_}
 
