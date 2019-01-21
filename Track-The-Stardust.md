@@ -54,8 +54,7 @@ Some possible solutions might be:
 
 ## Resources
 
-* [A Link To A Resource](https://www.amnh.org/): This is a valuable resource.
-
+* [Google Drive link for large files](https://drive.google.com/drive/folders/1VHj5-7HeE_KKhFGNFokNULOM3kMGPej7?usp=sharing): This link contains all files too large for GitHub.
 * ISALE - impact modeling code, Denton knows the writers of the code
 * Brandon Johnson
 * Melting point of silica aerogel? (temperatures can be very different) Compression of silica aerogel?
