@@ -2,9 +2,8 @@
 
 ## Background
 
-The Mars Reconnaissance Orbiter (MRO) collected tens of thousands of strips of high resolution images of the Mars surface. Solar illumination angle, frost, topography, etc all produce shading mismatches between strips. Algorithms for smooth, non-destructive stitching have been devised and applied at the 4 x 4 degree scale. Stitching all the 4x4 maps in a similarly seamless way is the challenge. The team expects this to take them about 2 years. Can that time be shortened?
-
-Depending on which trilobite worker you ask, there are from nine to twelve trilobite orders, plus a bunch of sub-groups (families) that are particularly difficult to place. These orders are meant to represent large groups with shared ancestry (i.e., the groups also reflect evolutionary history), and currently include: **Proetida, Asaphida, Phacopida, Lichida, Ptychopariida, Harpida, Corynexochida, Redlichiida and Odontopleurida (shown above, left to right top to bottom)**. There is arguably another order, Agnostida (bottom right), whose diminutive species are contested as being "true" trilobites by some members of the fossil community--at least one subclade may in fact be more closely related to crustaceans.
+Core from the Oman ophiolite were split longitudinally, and the entire 3.2 km length by XX cm width of core surface-scanned for infrared spectra on every pixel (a big IR map). Standard spectra on known minerals exist. It is desired to identify each pixel with a mineral identity. Some minerals cannot occur with other minerals. Groups of minerals will likely appear in the same small region of core, to the exclusion of other minerals. Small regions of IR maps have been analyzed manually. Can machine learning be applied to the entire 3.2 km of core? 
+Terrestrial geology
 
 ![](image)
 
