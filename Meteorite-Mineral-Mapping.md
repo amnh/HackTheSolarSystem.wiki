@@ -2,7 +2,7 @@
 
 ## Background
 
-Meteorites are rocks from objects in the solar system that have been ejected from their parent body and landed on Earth. They can come from asteroids, comets, other planets, or their moons. Meteorites striking the Earth is actually a common event, with some hundreds of them landing every year. Usually these are small, softball-sized objects. Rarely the Earth is struck by larger meteorites, such as the one that is believed to have caused the extinction event that killed the dinosaurs.
+Meteorites are rocks broken off from objects in the solar system that have been ejected from their parent body and landed on Earth. They can come from asteroids, comets, other planets, or their moons. Meteorites striking the Earth is actually a common event, with some hundreds of them landing every year. Usually these are small, softball-sized objects. Rarely the Earth is struck by larger meteorites, such as the one that is believed to have caused the extinction event that killed the dinosaurs.
 
 ![](https://www.amnh.org/var/ezflow_site/storage/images/media/amnh/images/exhibitions/permanent-exhibitions/earth-and-planetary-sciences-halls/hall-of-meteorites2/ross-hall-of-meteorites.-calder-images/a.6.-thirty-four-tons-of-iron-c-hero/1320554-2-eng-US/a.6.-thirty-four-tons-of-iron-c-hero_wideexact_2460.jpg)
 _**The 30,900 kg Ahnighito meteorite in the AMNH Arthur Ross Hall of Meteorites is the largest on display in any museum.**_
