@@ -2,7 +2,6 @@
 
 ## Background
 
-
 In today’s day and age, there are so many images available of Jupiter. Most recently, NASA's Space Probe Juno was able to take fascinating images of the the Gas Giant and its continuously changing gas features. These features are often times storms which take the form of an Eddy. Eddy’s on earth, which deal with water currents, have been continuously studied and much is known on their movements and qualities. However, the Eddy’s appearing on Jupiter are much more unfamiliar and mysterious. 
 
 From what satellites and probes have been able to capture, Jupiter's storm-like-eddy's are extremely violent, and have very fast translational and rotational speeds. Additionally, the different eddys form close to each other and they are often times very long lasting. Studying the eddies have sometimes posed somewhat of an issue because spacecrafts and satellites are not always able to send images of the same eddies over short intervals of time. However their are so many remote sensing images available of the various eddies and using some great new and innovative technologies we may be able to analyze the storms and determine their next moves.
@@ -67,7 +66,6 @@ One of the fundamental and unresolved questions in surfzone dynamics is how to p
 
 ## Solutions
 
-
 1. * _**A "deep dream" oil spill generator.**_ Can we train a deep learning neural network using drone imagery to predict transport of oil spills? 
 
 * _**Anything else you can think of!**_
@@ -77,64 +75,6 @@ One of the fundamental and unresolved questions in surfzone dynamics is how to p
 ## Resources
 
 * [Resource link](http://hackthedinos.github.io/RC-pangea3/public/): A resource
-
----
-
-> #### Challenge owner: [David Lindo](https://github.com/amnh/HackTheSolarSystem/wiki/David-Lindo)
-> #### Create Animations and Interactive Tools to Understand the Motion of Sailing Objects in the Vicinity of a Hurricane
-
-* [Deep Bloo](https://github.com/HackTheDeep/eye-of-maria-DeepBlue) by [Bluecadet](https://github.com/orgs/HackTheDeep/teams/bluecadet) and their [presentation](https://github.com/amnh/HackTheDeep/blob/master/presentations/2%20DeepBloo.key)
-
-* [Hurricane Cousteau](https://github.com/HackTheDeep/Hurricane-Cousteau) by [Cousteau](https://github.com/orgs/HackTheDeep/teams/cousteau) and their [presentation](https://github.com/amnh/HackTheDeep/blob/master/presentations/3%20HurricaneCousteau.key)
-
-* [Team C Eye of Maria](https://github.com/HackTheDeep/the-eye-of-maria) by [Team C](https://github.com/orgs/HackTheDeep/teams/team-c) and their [presentation](https://github.com/amnh/HackTheDeep/blob/master/presentations/1%20TheEyeOfMaria.key)
-
-## Background
-
-There is no meteorological event that exposes the power of nature to unleash more devastation than a hurricane. This has been evident this year as hurricane Maria have battered, from east to west, Dominica, Guadeloupe, the United States Virgin Islands, Puerto Rico, the Dominican Republic, and Haiti. A question that has not received particular attention in the aftermath of Maria is what is the damage of the hurricane as it crosses the ocean? For example, what is the fate of sailing, drifting and floating objects that came across the track of Hurricane Maria?
-
-![](https://github.com/amnh/HackTheDeep/blob/master/images/GOES_satellite_fast_lighter.gif)
-
-_**Animation of NOAA's GOES satellite imagery showing Hurricane Maria. Video credit to NASA.**_
-
-It is scientifically and computationally challenging to generate understanding of the potential effects of Hurricanes on land. These endeavors are even more challenging because of the scarcity of observations in the ocean. Nevertheless, considerable opportunities for making progress is provided by advances in computational visualization techniques (participant's expertise) together with an explosion in ocean observational data available from drifters and floats. We will use two datasets: 
-
-1) Data collected by ocean drifters during the period 2017/08/27-2017/10/16 - 20 days before, during, and 20 days after Hurricane Maria - for the region 10-37N and 50-90W. Ocean drifters are the high-tech version of the "message in a bottle". They consist of a surface buoy and a subsurface drogue (anchor), attached by a long, thin tether. The buoy measures sea surface temperature and location (longitude and latitude) data of the drifter, and has a transmitter to send the data to passing satellites. 
-
-![](https://github.com/amnh/HackTheDeep/blob/master/images/drifter_lower.gif)
-
-_**Surface and subsea deployment of a drifter. Video credit to Dr. Buston and Dr. Lindo-Atichati.**_
-
-2) Data collected by ocean floats during the period 2017/08/27-2017/10/16 - 20 days before, during, and 20 days after Hurricane Maria - for the region 10-37N and 50-90W. Ocean floats are, counter intuitively, devices that sink. They are free-drifting profiling devices that measure the temperature and salinity of the upper 2000 m of the ocean, and also record their positions. They spend most of their life drifting at depth where they are stabilised by being neutrally buoyant at the "parking depth". At typically 10-day intervals, the floats pump fluid into an external bladder and rise to the surface over about 6 hours while measuring temperature and salinity. Satellites or GPS determine the position of the floats when they surface, and the floats transmit their data to passing satellites
-
-![](https://github.com/amnh/HackTheDeep/blob/master/images/argo.gif)
-
-_**Surface and subsea deployment of an Argo float. Video credit to Dr. Lindo-Atichati, NOAA/AOML, and the Argo Project.**_
-
-The rapid mobilization of scientific and computing capacity will enable this untested but potentially transformative work on the motion of sailing objects in the vicinity of hurricanes. It is expected that the computing skills of participants will significantly contribute to advance this exploratory work.
-
----
-
-## Solutions
-
-Hurricane simulators. For example:
- 
-1. Recreate dispersion of real sailing objects during Hurricane Maria
-2. Simulate dispersion of thousands of virtual sailing objects on the track of a hurricane. That would enable different hurricane categories and hurricane tracks.
-
-Anything you can think of!
-
----
-
-## Resources
-* [Processed JunoCam imagery](https://www.missionjuno.swri.edu/junocam/processing?source=junocam&perpage=100): Available from NASA/SWRI's Mission Juno website.
-* [MSSS MARCI Mars latest weather](http://www.msss.com/msss_images/latest_weather.html): A "movie" of the latest Mars weather.
-* [Earlier MSSS weather reports](http://www.msss.com/msss_images/subject/weather_reports.html): An archive of Martian weather reports.
-* [Kevin M. Gill's Jupiter Photo Album](https://www.flickr.com/photos/kevinmgill/albums/72157683293069824): An album of processed imagery on Flickr.
-* [Kevin M. Gill's JunoCam Photo Album](https://www.flickr.com/photos/kevinmgill/albums/72157672426118932): An album of processed imagery on Flickr. (may overlap with previous?)
-
-* [Scripts for Imagery Processing ](https://github.com/kmgill/cassini_processing): NASA-JPL software engineer, data wrangler and image processor Kevin M. Gill has provided these scripts on Github which can be used for JunoCam image processing.
-* 
 
 ---
 
