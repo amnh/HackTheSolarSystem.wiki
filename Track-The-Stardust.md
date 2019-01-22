@@ -13,8 +13,8 @@ In 2006 Stardust returned its particles to Earth completing its primary mission 
 
 Aerogel was first created in 1931 by Samuel Stephens Kistler, made by high temperature and pressure-critical-point drying of a gel composed of colloidal silica structural units filled with solvents. Aerogel is an extraordinary substance; it is a silicon-based solid with a porous, sponge-like foam structure in which 99.8 percent of its volume is empty space. By comparison, aerogel is 1,000 times less dense than glass, which is another silicon-based solid. It is not like conventional foams, as it has extreme microporosity on a micron scale (pores with 1/10,000th the diameter of a human hair) and individual features only a few nanometers in size, linked in a dendritic-like structure. This exotic substance has many unusual properties, such as low thermal conductivity, refractive index and sound speed.
 
-![](https://github.com/amnh/HackTheSolarSystem/blob/master/images/SC.jpg)
-_**Crayons protected by a layer of Aerogel over a **_
+![](https://github.com/amnh/HackTheSolarSystem/blob/master/images/d091898_13.jpg)
+_**Left, crayons protected by Aerogel over a Bunsen burner; Right, the tennis racket shaped Aerogel collector for Stardust.**_
 
 ### The Challenge
 
