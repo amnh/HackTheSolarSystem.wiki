@@ -20,15 +20,13 @@ Just as a forensic pathologist would study a bullet track made inside a human bo
 
 ### The Challenge
 
-The process of analyzing tracks involves the use of a laser scanning confocal microscope (LSCM) and Synchotron X-ray fluorescence (SXRF). The objective is to locate grains from of Comet 81P/Wild 2 embedded in the silica aerogel and characterize them in situ. These non-destructive methods are used to determine the mineralogy of Stardust grains and constrain their original properties (prior to collection) in order to identify those that warrant further investigation.
+The process of analyzing tracks involves the use of a laser scanning confocal microscope (LSCM) and synchotron X-ray fluorescence (SXRF). The objective is to locate grains from of Comet 81P/Wild 2 embedded in the silica aerogel and characterize them in situ. These non-destructive methods are used to determine the mineralogy of Stardust grains and constrain their original properties (prior to collection) in order to identify those that warrant further investigation.
 
-The LSCM images tracks and particles in 3D at high spatial resolution, looking at light reflected back by the shape of the track. By measuring characteristics such as track volume, entry hole size, and cross-sectional profiles, we reconstruct the original impactor size and volume of volatilized material.
+The LSCM images tracks and particles in 3D at high spatial resolution, looking at light reflected back by the shape of the track. By measuring characteristics such as track volume, entry hole size, and cross-sectional profiles, we reconstruct the original impactor size and volume of volatilized material. The SXRF has a 2 micron spot and shows the "debris" left behind by the particle's impact and its "scraping" along the track. It primarily shows calcium and heavier elements, like rare earths and titanium. The laser scans, in conjunction with synchrotron-based X-ray fluorescence maps of the material within the track, allow us to estimate hypervelocity particle ablation rates. 
 
-These results, in conjunction with synchrotron-based X-ray fluorescence maps of the material within the track, allow us to estimate hypervelocity particle ablation rates as well. Ultimately, we would like to reverse model these hypervelocity impacts to uncover the size, shape, porosity, and chemical composition of whole Stardust impactors. 
+Ultimately, we want to reverse model these hypervelocity impacts to uncover the size, shape, porosity, and chemical composition of the stardust impactors when they were whole. Our goal is to understand the geometry of the process of making tracks in aerogel in order to understand the properties of the comet material.
 
-Synchotron X-ray fluorescence (SXRF, 2 micron spot, can only do calcium and things heavier, rare earth, titanium) shows the "debris" left behind by the particle's impact and "scraping" along the track.
-
-We want to segment the tracks so we can know their cross-sectional area with depth in aerogel. With chemical maps of particle distribution (from the SXRF), we could use this data to reconstruct the original properties of the impacting grains, by reverse modeling the hypervelocity impacts. Greenberg et al. (MaPS 2012, Fig 1) did segmentation by hand. The contrast between aerogel (99% air) and air is small! This is a grayscale image analysis problem. Can we segment a track? Twenty tracks?
+We want to segment the tracks so we can determine their cross-sectional area with depth in aerogel. Greenberg et al. (MaPS 2012, Fig 1) did segmentation by hand. Can we use machine learning and/or computer vision to automate segmenting a track? Twenty tracks? Are there other tools or algorithms for 3D graphics processing that we aren't aware of that could help determine these volumes?
 
 ![](https://github.com/amnh/HackTheDeep/blob/master/images/image.png)
 _**This is the caption for the image linked above**_
@@ -37,11 +35,9 @@ _**This is the caption for the image linked above**_
 
 ## Solutions
 
-Previously, we have manually segmented tracks to measure their cross-sectional area with depth. However, this method is tedious and the contrast between Aerogel (99% air) and the surrounding air is minimal, which is a grayscale image analysis problem. Ideally, there would be an automated method to segment tracks accurately, so the physical characteristics of the tracks may be measured.
+Previously, we have manually segmented tracks to measure their cross-sectional area with depth. However, this method is tedious and the contrast between aerogel (99% air) and the surrounding air is minimal, which is a bit of a grayscale image analysis problem. Ideally, there would be an automated method to segment tracks accurately, so the physical characteristics of the tracks may be measured.
 
-Mapping tracks - Particles are a product of the comet and a 6 kilometer per second impact with silica aerogel with isotropic fractal structure (check nasa for more info) understanding the process of impact is important for understanding material. Want to find grains that are interesting - map them in 3D in high resolution
-
-Our goal is to understand the geometry of the process of making tracks in aerogel in order to understand the properties of the comet material.
+Mapping tracks - Particles are a product of the comet and a 6 kilometer per second impact with silica aerogel with isotropic fractal structure (check nasa for more info) understanding the process of impact is important for understanding material. Want to find grains that are interesting - map them in 3D in high resolution.
 
 Some possible solutions might be:
 
