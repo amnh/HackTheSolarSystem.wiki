@@ -2,7 +2,7 @@
 
 ## Background
 
-https://github.com/amnh/HackTheSolarSystem/wiki/Drilling-Into-Earth%27s-Past
+_**Please note: Aspects of this challenge overlap with the [Drilling Into Earth's Past](https://github.com/amnh/HackTheSolarSystem/wiki/Drilling-Into-Earth%27s-Past) challenge. Teams working on either challenge may wish to collaborate or share ideas with one another as they pursue their solutions.**_
 
 Meteorites are rocks broken off from objects in the solar system that have been ejected from their parent body and landed on Earth. They can come from asteroids, comets, other planets or their moons, or any small solar system body. Meteorite strikes on the Earth are a common event, with some hundreds of them landing every year. Usually these are small, softball-sized objects. Rarely the Earth is struck by larger meteorites, such as the one that is believed to have caused an extinction event that killed the dinosaurs.
 
