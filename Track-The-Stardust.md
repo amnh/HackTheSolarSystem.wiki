@@ -53,6 +53,8 @@ Some possible solutions might be:
 
 ## Resources
 
+All files that are not too large for GitHub can be found in [this challenge's challenge directory](https://github.com/amnh/HackTheSolarSystem/tree/master/challenges/track_the_stardust). See below for links to larger files and other external resources.
+
 * [Google Drive link for large files](https://drive.google.com/drive/folders/1VHj5-7HeE_KKhFGNFokNULOM3kMGPej7?usp=sharing): This link contains all files too large for GitHub.
 * ISALE - impact modeling code, Denton knows the writers of the code
 * Brandon Johnson
