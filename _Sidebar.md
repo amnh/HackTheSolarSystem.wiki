@@ -10,7 +10,7 @@
 * [**The Storms of Jupiter**](https://github.com/amnh/HackTheSolarSystem/wiki/The-Storms-of-Jupiter)
 * [**The Hidden Face of Venus**](https://github.com/amnh/HackTheSolarSystem/wiki/The-Hidden-Face-of-Venus)
 * [**The Women of Space Science**](https://github.com/amnh/HackTheSolarSystem/wiki/The-Women-of-Space-Science)
-* [**Teacher Challenge**](https://github.com/amnh/HackTheSolarSystem/wiki/Teacher-Challenge)
+* [**Teach the Solar System**](https://github.com/amnh/HackTheSolarSystem/wiki/Teacher-Challenge)
 
 ### [Online Resources And Data Sets](https://github.com/amnh/HackTheSolarSystem/wiki/Online-Resources-And-Data-Sets)
 
