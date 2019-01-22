@@ -2,6 +2,8 @@
 
 ## Background
 
+_**Please note: Aspects of this challenge overlap with the [Meteorite Mineral Mapping](https://github.com/amnh/HackTheSolarSystem/wiki/Meteorite-Mineral-Mapping) challenge. Teams working on either challenge may wish to collaborate or share ideas with one another as they pursue their solutions.**_
+
 Core from the Oman ophiolite were split longitudinally, and the entire 3.2 km length by XX cm width of core surface-scanned for infrared spectra on every pixel (a big IR map). Standard spectra on known minerals exist. It is desired to identify each pixel with a mineral identity. Some minerals cannot occur with other minerals. Groups of minerals will likely appear in the same small region of core, to the exclusion of other minerals. Small regions of IR maps have been analyzed manually. Can machine learning be applied to the entire 3.2 km of core? 
 Terrestrial geology
 
