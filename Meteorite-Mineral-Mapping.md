@@ -27,7 +27,7 @@ Analyses can be done in two ways, each with their own advantages and drawbacks. 
 ![](https://github.com/amnh/HackTheSolarSystem/blob/master/images/10-element-sample.jpg)
 _**A sample of the 32 bit tiff files (rendered here as 8 bit) output by the probe for 10 elements in a 512 x 512 raster at 1 micron per pixel resolution. The intensity of any given pixel is related to the concentration of the given element at that pixel.**_
 
-### The Problem
+### The Challenge
 
 Making maps of objects using the EMP can tell us the relative intensity of an element at a given point in that sample, but it does not tell us what the actual mineral of that point is. Historically mineral identity, commonly referred to as the mineral's phase, has been identified in larger areas of a sample by correlating single point (quantitative) analysis, which gives the exact phase, with identifiable mineral grains in a the whole map. So for example a quantitative analysis could be done on any of the bright pixels in the image below and would give a composition of roughly 35% by weight Mg, 20% Si and nothing else. In cases like this where the percentages do not add up to 100 the remainder is assumed to be O, which is often too complex to analyze for individually and is therefore done by remained. This would correlate to the mineral forsterite, and we could then assume that any of the bright pixels are forsterite. 
 
