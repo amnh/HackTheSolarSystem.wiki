@@ -50,7 +50,7 @@ Some possible solutions might be:
 All files that are not too large for GitHub can be found in [this challenge's challenge directory](https://github.com/amnh/HackTheSolarSystem/tree/master/challenges/track_the_stardust). See below for links to larger files and other external resources.
 
 * [Google Drive link for large files](https://drive.google.com/drive/folders/1VHj5-7HeE_KKhFGNFokNULOM3kMGPej7?usp=sharing): This link contains all files too large for GitHub.
-* ISALE - impact modeling code, Denton knows the writers of the code
+* [ISALE](https://isale-code.github.io/) - physics simulation code for modeling impacts
 * Brandon Johnson
 * Melting point of silica aerogel? (temperatures can be very different) Compression of silica aerogel?
 * Equation state of aerogel
