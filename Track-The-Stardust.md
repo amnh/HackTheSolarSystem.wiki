@@ -51,10 +51,7 @@ All files that are not too large for GitHub can be found in [this challenge's ch
 
 * [Google Drive link for large files](https://drive.google.com/drive/folders/1VHj5-7HeE_KKhFGNFokNULOM3kMGPej7?usp=sharing): This link contains all files related to this challenge that are too large for GitHub.
 * [ISALE](https://isale-code.github.io/) - physics simulation code for modeling impacts
-* Brandon Johnson
-* Melting point of silica aerogel? (temperatures can be very different) Compression of silica aerogel?
-* Equation state of aerogel
-* SERVI?
+
 ---
 
 > #### Challenge owner: [**Kim Fendrich**](https://github.com/amnh/HackTheSolarSystem/wiki/Kim-Fendrich)
