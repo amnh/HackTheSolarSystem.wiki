@@ -59,6 +59,12 @@ We would like software to be able to interdependently identify mineral phase, gi
 
 ## Resources
 
+Data files for this challenge can be found in this repository's challenge directory - the naming convention for the image files is as follows:
+
+    [first three letters of meteorite name]-[collection number]-[section number]-[object/subobject]-[date(sometimes)]-[bit depth]_[data set marker from probe]_[element Ka]_[spectrometer number].tif
+
+Here are more external links you may find useful:
+
 * ProbeForEPMA, ProbeImage, and Cameca PeakSight software for automated data acquisition and processing.
 Bruker Esprit v1.8 EDS acquisition software.
 
