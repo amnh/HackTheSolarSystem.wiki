@@ -30,7 +30,7 @@ Ultimately we would like to understand more of the historical or contemporary in
 ![](https://github.com/amnh/HackTheSolarSystem/blob/master/images/Lockwood_Planetarium.jpg)
 _**[Assistant Curator Marian Lockwood with group of children in the Copernican Planetarium, Hayden Planetarium, 1940,](http://lbry-web-007.amnh.org/digital/index.php/items/show/45949)**_
 
-Try to think about these topics while you explore the context of the lives of these female scientists and researchers. You can start with the questions below, and by downloading and using the biographical template document in the [challenge repository](https://github.com/amnh/HackTheSolarSystem/tree/master/challenges/Untold_Stories_of_Women_in_Science):
+Try to think about these topics while you explore the context of the lives of these female scientists and researchers. You can start with the questions below, and by downloading and using the biographical template document in the [challenge repository](https://github.com/amnh/HackTheSolarSystem/tree/master/challenges/The_Women_Of_Space_Science):
 
 * AMNH expeditions - Can you gather a historical overview of your chosen scientist's explorations or investigations - where did her specimens come from and are they now on display? What were the goals of her expedition(s)?
 * AMNH exhibitions - Is the work of your chosen scientist part of an earlier exhibition, are her specimens still being displayed? 
