@@ -22,7 +22,7 @@ Below is a list, which is by no means exhaustive, of some of the key solar syste
 * There are only 4 objects in our solar system confirmed to have active volcanism: Earth, Io, Enceladus, & Triton.
 * The orbits of the planets are elliptical, and one focus of the ellipse is located at the center of mass between the Sun and each planet.
 * The solar system is approximately 4.57 billion years old.
-* The Sun is about halfway through its life cycle, and its ultimate fate is to become a white dwarf.
+* The Sun is about halfway through its life cycle, and it will eventually become a white dwarf.
 
 ---
 
