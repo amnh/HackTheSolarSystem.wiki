@@ -1,4 +1,4 @@
-> #### Analyze Algorithms and Procedures to Reduce Time in Mars Surface Image Processing
+> #### Experiment With Technologies to Identify the Mineral Composition of Earth's Crust and Mantle Pixel by Pixel.
 
 ## Background
 
