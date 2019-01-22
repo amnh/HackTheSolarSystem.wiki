@@ -31,7 +31,7 @@ _**This is the caption for the image linked above**_
 SVG has a model of the solar system in Unity that could be used in your solution. You are free to work with whatever libraries or technologies you like to create your prototype experience.
 Depending on the type of solutions you would like to try to implement, SVG may also make other platforms available to you to integrate with - specifically a touchtable device, or a HoloPlayer One display.
 
-You may find some resources or projects from the first AMNH hackathon, [Hack The Universe](https://github.com/amnh/HackTheUniverse/wiki), to be useful. Here are a few challenges of interest - you can find past projects linked at each page:
+You may find some resources or projects from the first AMNH hackathon, [Hack The Universe](https://github.com/amnh/HackTheUniverse/wiki), to be useful. Here are a few challenges of interest - you can find past projects linked at each page below:
 * [Solar System Scale](https://github.com/amnh/HackTheUniverse/wiki/Solar-System-Scale)
 * [Cosmic Weight Loss](https://github.com/amnh/HackTheUniverse/wiki/Cosmic-Weight-Loss)
 * [Build a Working Solar System](https://github.com/amnh/HackTheUniverse/wiki/Build-a-Working-Solar-System)
