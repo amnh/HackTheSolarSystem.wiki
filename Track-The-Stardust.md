@@ -20,15 +20,15 @@ Just as a forensic pathologist would study a bullet track made inside a human bo
 
 ### The Challenge
 
-We have imaged individual tracks and particles in 3D at high spatial resolution using a laser scanning confocal microscope (LSCM). We want to segment the tracks so we can know their cross-sectional area with depth in aerogel. With chemical maps of particle distribution (synchrotron XRF), we could use this data to reconstruct the original properties of the impacting grains, by reverse modeling the hypervelocity impacts. Greenberg et al. (MaPS 2012, Fig 1) did segmentation by hand. The contrast between aerogel (99% air) and air is small! This is a grayscale image analysis problem. Can we segment a track? Twenty tracks?
+The process of analyzing tracks involves the use of a laser scanning confocal microscope (LSCM) and Synchotron X-ray fluorescence (SXRF). The objective is to locate grains from of Comet 81P/Wild 2 embedded in the silica aerogel and characterize them in situ. These non-destructive methods are used to determine the mineralogy of Stardust grains and constrain their original properties (prior to collection) in order to identify those that warrant further investigation.
 
- We have imaged tracks and particles in 3D at high spatial resolution using a laser scanning confocal microscope (LSCM). By measuring characteristics such as track volume, entry hole size, and cross-sectional profiles, we have been able to reconstruct the original impactor size and volume of volatilized material. These results, in conjunction with synchrotron-based X-ray fluorescence maps of the material within the track, allow us to estimate hypervelocity particle ablation rates as well. Ultimately, we would like to reverse model these hypervelocity impacts to uncover the size, shape, porosity, and chemical composition of whole Stardust impactors. 
+The LSCM images tracks and particles in 3D at high spatial resolution, looking at light reflected back by the shape of the track. By measuring characteristics such as track volume, entry hole size, and cross-sectional profiles, we reconstruct the original impactor size and volume of volatilized material.
 
- involves the use of a confocal microscope and custom attached Raman spectrometer to analyze samples of Comet 81P/Wild 2 that were returned to Earth via the NASA Stardust mission. The objective is to locate grains embedded in silica aerogel (the capture medium) and characterize them in situ. These non-destructive methods are used to determine the mineralogy of Stardust grains and constrain their original properties (prior to collection) in order to identify those that warrant further investigation.
-
-Confocal (laser) scan looks at light reflected back by the shape of the track
+These results, in conjunction with synchrotron-based X-ray fluorescence maps of the material within the track, allow us to estimate hypervelocity particle ablation rates as well. Ultimately, we would like to reverse model these hypervelocity impacts to uncover the size, shape, porosity, and chemical composition of whole Stardust impactors. 
 
 Synchotron X-ray fluorescence (SXRF, 2 micron spot, can only do calcium and things heavier, rare earth, titanium) shows the "debris" left behind by the particle's impact and "scraping" along the track.
+
+We want to segment the tracks so we can know their cross-sectional area with depth in aerogel. With chemical maps of particle distribution (from the SXRF), we could use this data to reconstruct the original properties of the impacting grains, by reverse modeling the hypervelocity impacts. Greenberg et al. (MaPS 2012, Fig 1) did segmentation by hand. The contrast between aerogel (99% air) and air is small! This is a grayscale image analysis problem. Can we segment a track? Twenty tracks?
 
 ![](https://github.com/amnh/HackTheDeep/blob/master/images/image.png)
 _**This is the caption for the image linked above**_
