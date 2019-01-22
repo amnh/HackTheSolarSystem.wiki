@@ -14,19 +14,17 @@ In 2006 Stardust returned its particles to Earth completing its primary mission 
 Aerogel was first created in 1931 by Samuel Stephens Kistler, made by high temperature and pressure-critical-point drying of a gel composed of colloidal silica structural units filled with solvents. Aerogel is an extraordinary substance; it is a silicon-based solid with a porous, sponge-like foam structure in which 99.8 percent of its volume is empty space. By comparison, aerogel is 1,000 times less dense than glass, which is another silicon-based solid. It is not like conventional foams, as it has extreme microporosity on a micron scale (pores with 1/10,000th the diameter of a human hair) and individual features only a few nanometers in size, linked in a dendritic-like structure. This exotic substance has many unusual properties, such as low thermal conductivity, refractive index and sound speed.
 
 ![](https://github.com/amnh/HackTheSolarSystem/blob/master/images/d091898_13.jpg)
-_**Left, crayons protected by Aerogel over a Bunsen burner; Right, the tennis racket shaped Aerogel collector for Stardust.**_
+_**Left, crayons protected by Aerogel over a Bunsen burner; Right, the tennis racket shaped Aerogel collector for Stardust with its rows of silica gel tiles.**_
+
+Just as a forensic pathologist would study a bullet track made inside a human body to understand what type of projectile hit it, we study the shape of the tracks made by dust particles impacting in aerogel to understand the size, composition, and "robustness" of the particles. 10 microns (a.k.a. micrometers) is considered a "big" grain, and large non-volatile grains will make "carrot" shapes; whereas volatile, explosive particles will leave tracks shaped like "turnips".
 
 ### The Challenge
 
-Track morphology provides insight into the original properties of the impactor.
-
-silica aerogel tiles. 
-
 We have imaged individual tracks and particles in 3D at high spatial resolution using a laser scanning confocal microscope (LSCM). We want to segment the tracks so we can know their cross-sectional area with depth in aerogel. With chemical maps of particle distribution (synchrotron XRF), we could use this data to reconstruct the original properties of the impacting grains, by reverse modeling the hypervelocity impacts. Greenberg et al. (MaPS 2012, Fig 1) did segmentation by hand. The contrast between aerogel (99% air) and air is small! This is a grayscale image analysis problem. Can we segment a track? Twenty tracks?
 
- involves the use of a confocal microscope and custom attached Raman spectrometer to analyze samples of Comet 81P/Wild 2 that were returned to Earth via the NASA Stardust mission. The objective is to locate grains embedded in silica aerogel (the capture medium) and characterize them in situ. These non-destructive methods are used to determine the mineralogy of Stardust grains and constrain their original properties (prior to collection) in order to identify those that warrant further investigation.
-
  We have imaged tracks and particles in 3D at high spatial resolution using a laser scanning confocal microscope (LSCM). By measuring characteristics such as track volume, entry hole size, and cross-sectional profiles, we have been able to reconstruct the original impactor size and volume of volatilized material. These results, in conjunction with synchrotron-based X-ray fluorescence maps of the material within the track, allow us to estimate hypervelocity particle ablation rates as well. Ultimately, we would like to reverse model these hypervelocity impacts to uncover the size, shape, porosity, and chemical composition of whole Stardust impactors. 
+
+ involves the use of a confocal microscope and custom attached Raman spectrometer to analyze samples of Comet 81P/Wild 2 that were returned to Earth via the NASA Stardust mission. The objective is to locate grains embedded in silica aerogel (the capture medium) and characterize them in situ. These non-destructive methods are used to determine the mineralogy of Stardust grains and constrain their original properties (prior to collection) in order to identify those that warrant further investigation.
 
 Confocal (laser) scan looks at light reflected back by the shape of the track
 
@@ -40,12 +38,6 @@ _**This is the caption for the image linked above**_
 ## Solutions
 
 Previously, we have manually segmented tracks to measure their cross-sectional area with depth. However, this method is tedious and the contrast between Aerogel (99% air) and the surrounding air is minimal, which is a grayscale image analysis problem. Ideally, there would be an automated method to segment tracks accurately, so the physical characteristics of the tracks may be measured.
-
-Track shape indicates "robustness" of particles
-
-10 microns is a "big" grain
-
-Some are like "turnips" (volatile, explosive particles) and some are like "carrots". Compare the track to the structure of the material.
 
 Mapping tracks - Particles are a product of the comet and a 6 kilometer per second impact with silica aerogel with isotropic fractal structure (check nasa for more info) understanding the process of impact is important for understanding material. Want to find grains that are interesting - map them in 3D in high resolution
 
