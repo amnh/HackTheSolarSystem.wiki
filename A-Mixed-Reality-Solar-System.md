@@ -1,4 +1,4 @@
-> #### This is the description of the challenge
+> #### Experiment with Multi-User Mixed Reality Experiences to Educate Others About the Solar System
 
 ## Background
 
