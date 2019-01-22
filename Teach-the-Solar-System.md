@@ -18,7 +18,7 @@ Below is a list, which is by no means exhaustive, of some of the key solar syste
 * Our definition of a “planet” has changed over time and is still debated by the scientific community.
 * All of the gas giants have rings - not just Saturn.
 * The next closest star system to us is Proxima Centauri, which has at least 1 confirmed planet and is located 4.24 lightyears away.
-* There are only 2 objects in our solar system confirmed to have liquid at the surface: water on Earth & ethane/methane on Titan.
+* The only 2 objects in our solar system confirmed to have liquid at the surface are Earth (water) & Titan (ethane/methane).
 * There are only 4 objects in our solar system confirmed to have active volcanism: Earth, Io, Enceladus, & Triton.
 * The orbits of the planets are elliptical, and one focus of the ellipse is located at the center of mass between the Sun and each planet.
 * The solar system is approximately 4.57 billion years old.
