@@ -1,4 +1,4 @@
-> ####  Help high school students explore the solar system while developing their computational thinking skills
+> ####  Help High School Students Explore the Solar System While Developing Their Computational Thinking Skills
 
 You will create an online learning resource (such as an app or web page) at the high school level that teaches computational thinking in the context of solar system science. 
 
