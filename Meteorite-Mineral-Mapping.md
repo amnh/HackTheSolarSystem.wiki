@@ -11,6 +11,8 @@ Studying the composition of meteorites tells us a great deal about the solar sys
 
 Understanding the composition and distribution of minerals in meteorites tells us about the composition of all solar system bodies, and allows us to predict the overall distribution of elements in our solar system. Additionally some meteorites (those that come from other planets) teach us about planetary geology too; we get the "ground truth" from meteorites as they're our primary access to actual samples from other bodies like Mars or minor planets such as 4 Vesta.
 
+### How We Study Meteorites
+
 To analyze meteorites, we first cut a chunk the size of a shirt button from a main sample, embed it in epoxy, and polish it. The samples are then placed in an instrument called an electron microprobe (EMP). The electron microprobe laboratory at AMNH is a joint facility shared between the Museum and Columbia University's Lamont-Doherty Earth Observatory; it houses a 5-spectrometer Cameca SX-100 that was installed in July 1996. This probe can detect and analyze elements from Beryllium to Uranium at concentrations as low as 0.01 weight percent and its stage movement has a resolution of 0.5 µm (micrometers, a.k.a. microns).
 
 ![](https://www.amnh.org/var/ezflow_site/storage/images/empa-at-eps/2223104-1-eng-US/empa-at-eps_full_1220.jpg)
