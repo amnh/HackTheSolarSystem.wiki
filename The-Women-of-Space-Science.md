@@ -1,4 +1,4 @@
-> #### Tell the Story of a Prominent Female Scientist, Explorer, or Researcher in Earth and Planetary Sciences
+> #### Tell the Story of a Prominent Female Scientist, Explorer, or Researcher in Earth and Planetary Sciences or Astronomy at AMNH
 
 Help us tell the world about the prominent female scientists who have chronicled natural history for the museum by creating compelling interactive narratives and visualizations of stories, imagery, and data from AMNH.
 
