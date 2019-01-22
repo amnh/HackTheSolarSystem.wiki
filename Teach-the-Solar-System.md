@@ -14,9 +14,8 @@ When you hear "computational thinking" you may imagine students learning how to 
 
 Below is a list, which is by no means exhaustive, of some of the key solar system concepts that high school students should be familiar with.
 
-* The physical parameters (mass, size, temp, luminosity) of the Sun are average when compared with other stars in our galaxy.
+* The physical parameters of the Sun are average when compared with other stars in our galaxy.
 * Our definition of a “planet” has changed over time and is still debated by the scientific community.
-* The asteroids that make up the asteroid belt between the orbits of Mars and Jupiter are not densely concentrated.
 * All of the gas giants have rings - not just Saturn.
 * The next closest star system to us is Proxima Centauri, which has at least 1 confirmed planet and is located 4.24 lightyears away.
 * There are only 2 objects in our solar system confirmed to have liquid at the surface: water on Earth & ethane/methane on Titan.
