@@ -4,12 +4,19 @@
 
 _**Please note: This is a RAM heavy challenge and may require hardware with 24GB or more RAM.**_
 
-[NASA's Stardust mission](https://stardust.jpl.nasa.gov/home/index.html) launched from the Earth twenty years ago on February 7th, 1999, with the primary goal of collecting dust samples from a comet and returning them to Earth for laboratory analysis. Comets are ancient bodies composed of various ices and high temperature mineral rocks from the outermost reaches of the solar system, and contain materials that existed before the formation of the solar system, preserved in their ice for billions of years. Studying comet dust samples tells us about the nature of the comet from which it came, and the early stages of solar system formation and its early environmental conditions.
+[NASA's Stardust mission](https://stardust.jpl.nasa.gov/home/index.html) launched from the Earth twenty years ago on February 7th, 1999, with the primary goal of collecting dust samples from a comet and returning them to Earth for laboratory analysis. Comets are ancient bodies composed of various ices and high temperature mineral rocks from the outermost reaches of the solar system, and contain materials that existed before the formation of the solar system, preserved in their ice for billions of years. Studying comet dust samples tells us about the nature of the comet from which it came, and the early stages of solar system formation and its initial environmental conditions.
 
 ![](https://github.com/amnh/HackTheSolarSystem/blob/master/images/SC.jpg)
 _**The Stardust spacecraft (left) and comet Wild 2 (right)**_
 
-In 2006 Stardust returned its particles to Earth completing its primary mission and accomplishing and discovering much more besides - it captured particles escaping from the comet [Wild 2](https://stardust.jpl.nasa.gov/photo/wild2.html), and among them found the amino acid glycine (a pre-biotic molecule that would be a building block for life on Earth). It even caught pre-solar dust that formed around other stars on its way to the comet, dust grains that are older than our own Sun. The cometary dust particles were captured at the extremely high velocity of 6.1 kilometers per second (six times the speed of a rifle bullet) and became embedded in tiles made of a substance called aerogel. Upon impacting the aerogel, particles were heated, partially volatilized, and disaggregated, leaving behind tracks of melted and compressed aerogel and void space in their wake (stardust explosions!).
+In 2006 Stardust returned its particles to Earth completing its primary mission and accomplishing and discovering much more besides - it captured particles escaping from the comet [Wild 2](https://stardust.jpl.nasa.gov/photo/wild2.html), and among them found the amino acid glycine (a pre-biotic molecule that would be a building block for life on Earth). It even caught pre-solar interstellar dust on its way to the comet, dust grains that are older than our own Sun. The cometary dust particles were captured at the extremely high velocity of 6.1 kilometers per second (six times the speed of a rifle bullet) and became embedded in tiles made of a substance called aerogel. Upon impacting the aerogel, particles were heated, partially volatilized, and disaggregated, leaving behind tracks of melted and compressed aerogel and void space in their wake (stardust explosions!).
+
+Aerogel was first created in 1931 by Samuel Stephens Kistler, made by high temperature and pressure-critical-point drying of a gel composed of colloidal silica structural units filled with solvents. Aerogel is an extraordinary substance; it is a silicon-based solid with a porous, sponge-like foam structure in which 99.8 percent of its volume is empty space. By comparison, aerogel is 1,000 times less dense than glass, which is another silicon-based solid. It is not like conventional foams, as it has extreme microporosity on a micron scale (pores with 1/10,000th the diameter of a human hair) and individual features only a few nanometers in size, linked in a dendritic-like structure. This exotic substance has many unusual properties, such as low thermal conductivity, refractive index and sound speed.
+
+![](https://github.com/amnh/HackTheSolarSystem/blob/master/images/SC.jpg)
+_**Crayons protected by a layer of Aerogel over a **_
+
+### The Challenge
 
 Track morphology provides insight into the original properties of the impactor.
 
@@ -32,7 +39,7 @@ _**This is the caption for the image linked above**_
 
 ## Solutions
 
-Previously, we have manually segmented tracks to measure their cross-sectional area with depth. However, this method is tedious and the contrast between aerogel (99% air) and the surrounding air is minimal, which is a grayscale image analysis problem. Ideally, there would be an automated method to segment tracks accurately, so the physical characteristics of the tracks may be measured.
+Previously, we have manually segmented tracks to measure their cross-sectional area with depth. However, this method is tedious and the contrast between Aerogel (99% air) and the surrounding air is minimal, which is a grayscale image analysis problem. Ideally, there would be an automated method to segment tracks accurately, so the physical characteristics of the tracks may be measured.
 
 Track shape indicates "robustness" of particles
 
