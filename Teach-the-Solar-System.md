@@ -22,7 +22,7 @@ Below is a list, which is by no means exhaustive, of some of the key solar syste
 * There are only 4 objects in our solar system confirmed to have active volcanism: Earth, Io, Enceladus, & Triton.
 * The orbits of the planets are elliptical, and one focus of the ellipse is located at the center of mass between the Sun and each planet.
 * The solar system is approximately 4.57 billion years old.
-* The Sun is about halfway through its life cycle, and its ultimate fate is to become a white dwarf. The Sun is not massive enough to explode as a supernova!
+* The Sun is about halfway through its life cycle, and its ultimate fate is to become a white dwarf.
 
 ---
 
@@ -44,6 +44,8 @@ Some possible solutions might be:
 * [Code.org computational thinking curriculum](https://code.org/curriculum/course3/1/Teacher): A sample 25 minute unplugged lesson plan that introduces CT concepts.
 
 * [Collected K12 computational thinking resources](https://www.gettingsmart.com/2018/05/10-classroom-ready-computational-thinking-resources-for-k-12/): Links to a variety of CT related resources for the K12 audience.
+
+* [NGSS HS Space Systems standards](https://www.nextgenscience.org/topic-arrangement/hsspace-systems): NGSS practices, core ideas, and crosscutting concepts for space systems.
 
 * [NASA Solar System Exploration site](https://solarsystem.nasa.gov/): Information about current and past investigations of our solar system.
 
