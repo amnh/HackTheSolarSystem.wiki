@@ -1,4 +1,4 @@
-> #### Build a Prototype of a Martian Weather Service That Delivers Daily Weather Reports to OpenSpace
+> #### Build a Prototype that Gathers Satellite Data and Incorporates Daily Planetary Weather into OpenSpace
 
 ## Background
 
