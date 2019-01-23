@@ -20,18 +20,21 @@ Just as a forensic pathologist would study a bullet track made inside a human bo
 
 The process of analyzing tracks involves the use of a laser scanning confocal microscope (LSCM) and synchotron X-ray fluorescence (SXRF). The objective is to locate grains from of Comet 81P/Wild 2 embedded in the silica aerogel and characterize them in situ. These non-destructive methods are used to determine the mineralogy of Stardust grains and constrain their original properties (prior to collection) in order to identify those that warrant further investigation.
 
+![](https://github.com/amnh/HackTheSolarSystem/blob/master/images/imaging.png)
+_**Above, a laser scan of a track; Below, the synchotron X-ray fluorescence of the track, showing Iron "debris".**_
+
 The LSCM images tracks and particles in 3D at high spatial resolution, looking at light reflected back by the shape of the track. By measuring characteristics such as track volume, entry hole size, and cross-sectional profiles, we reconstruct the original impactor size and volume of volatilized material. The SXRF has a 2 micron spot and shows the "debris" left behind by the particle's impact and its "scraping" along the track. It primarily shows calcium and heavier elements, like rare earths and titanium. The laser scans, in conjunction with synchrotron-based X-ray fluorescence maps of the material within the track, allow us to estimate hypervelocity particle ablation rates. 
 
 Ultimately, we want to reverse model these hypervelocity impacts to uncover the size, shape, porosity, and chemical composition of the stardust impactors when they were whole. Our goal is to understand the geometry of the process of making tracks in aerogel in order to understand the properties of the comet material.
 
 We want to segment the tracks so we can determine their cross-sectional area with depth in aerogel. Greenberg et al. (MaPS 2012, Fig 1) did segmentation by hand. Can we use machine learning and/or computer vision to automate segmenting a track? Twenty tracks? Are there other tools or algorithms for 3D graphics processing that we aren't aware of that could help determine these volumes?
 
-![](https://github.com/amnh/HackTheDeep/blob/master/images/image.png)
-_**This is the caption for the image linked above**_
-
 ---
 
 ## Solutions
+
+![](https://github.com/amnh/HackTheSolarSystem/blob/master/images/manual.png)
+_**An example of manual segmentation of a track.**_
 
 Previously, we have manually segmented tracks to measure their cross-sectional area with depth. However, this method is tedious and the contrast between aerogel (99% air) and the surrounding air is minimal, which is a bit of a grayscale image analysis problem. Ideally, there would be an automated method to segment tracks accurately, so the physical characteristics of the tracks may be measured.
 
