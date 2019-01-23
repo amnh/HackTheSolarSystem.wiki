@@ -27,7 +27,6 @@ The LSCM images tracks and particles in 3D at high spatial resolution, looking a
 
 Ultimately, we want to reverse model these hypervelocity impacts to uncover the size, shape, porosity, and chemical composition of the stardust impactors when they were whole. Our goal is to understand the geometry of the process of making tracks in aerogel in order to understand the properties of the comet material. We want to segment the tracks so we can determine their cross-sectional area with depth in aerogel. Greenberg et al. (MaPS 2012, Fig 1) did segmentation by hand. 
 
-Can we use machine learning and/or computer vision to automate segmenting a track? Twenty tracks? Are there other tools or algorithms for 3D graphics processing that we aren't aware of that could help determine these volumes?
 
 ---
 
@@ -36,15 +35,15 @@ Can we use machine learning and/or computer vision to automate segmenting a trac
 ![](https://github.com/amnh/HackTheSolarSystem/blob/master/images/manual.png)
 _**An example of manual segmentation of a track.**_
 
-Previously, we have manually segmented tracks to measure their cross-sectional area with depth. However, this method is tedious and the contrast between aerogel (99% air) and the surrounding air is minimal, which is a bit of a grayscale image analysis problem. Ideally, there would be an automated method to segment tracks accurately, so the physical characteristics of the tracks may be measured.
-
-Mapping tracks - Particles are a product of the comet and a 6 kilometer per second impact with silica aerogel with isotropic fractal structure (check nasa for more info) understanding the process of impact is important for understanding material. Want to find grains that are interesting - map them in 3D in high resolution.
+Previously, we have manually segmented tracks to measure their cross-sectional area with depth. However, this method is tedious and the contrast between aerogel (99% air) and the surrounding air is minimal, which is a bit of a grayscale image analysis problem. Ideally, there would be an automated method to segment tracks accurately, so the physical characteristics of the tracks may be measured. Silica aerogel has an isotropic fractal structure; if we can better understand the process of impact in aerogel, it could improve our chances of understanding the stardust material. We want to find all the grains that are interesting, so automating the measurement process and isolating and analyzing interesting features among the measurements could benefit us greatly.
 
 Some possible solutions might be:
 
-* _**A solution involving a thing.**_ What's the best way to make this thing?
+* _**Automated segmentation.**_ Can we use machine learning and/or computer vision to automate segmenting a track? Automating one track of course will allow us to automate all of them.
 
-* _**Anything else you can think of!**_
+* _**A segmentation tool.**_ Maybe an Adobe illustrator like tool that could "auto-detect" curves and then allow us to fit them and annotate them more quickly?
+
+* _**Anything else you can think of!**_ Are there other tools or algorithms for edge detection, curve fitting, or other 3D graphics processing that we aren't aware of that could help determine these volumes?
 
 ---
 
