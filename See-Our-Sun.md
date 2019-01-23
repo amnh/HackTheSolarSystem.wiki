@@ -2,7 +2,15 @@
 
 ## Background
 
-_**Please note: this is an important note regarding this challenge.**_
+Don't look directly at the Sun! Now thanks to imagery from NASA's SOHO, STEREO and SDO sattelites we can do just that. The Solar Dynamics Observatory (SDO) in particular is taking imagery of the sun in multiple wavelengths all day long. This beautiful imagery is even more amazing when viewed over time (as can be seen in their daily movies https://sdo.gsfc.nasa.gov/data/dailymov/movie.php?q=20160713_1024_0171). 
+
+Using OpenSpace's SolarBrowsing module your challenge is to develop an interface and/or pipeline for bring solar imagery into OpenSpace. Your tasks will include obtaining data from the Helioview api, creating assocaiated meta data for openspace to read it, and triggering openspace to show the data. 
+
+SDO Imagery browser - https://sdo.gsfc.nasa.gov/data/aiahmi/
+Helioviewer Imagery API - https://api.helioviewer.org/docs/v2/
+OpenSpace interaction example: https://www.youtube.com/watch?v=VM_6XpLR3gw&feature=youtu.be&t=470
+OpenSpace wiki for existing SunEarth build - http://wiki.openspaceproject.com/special/sun-earth-build
+Example OpenSpace data folder for SOHO - https://drive.google.com/file/d/1L0qOMCHcft-Q64aXKQr7eounJst_gqzx/view
 
 Email Micah the text of the Martian challenge
 * How to prep it to be loadable into OpenSpace
