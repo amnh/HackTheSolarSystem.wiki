@@ -35,12 +35,6 @@ Some needed solutions include:
 
 * **Correcting distortions**. Specimens from the Museum's transmission electron microscope (TEM) are cut very thinly, and distort in the process. Once slices are aligned with one another, they may need to be adjusted to compensate for nonlinear compression, skew, and other distortions. This could also include image adjustment of contrast and brightness; slices can also have oil spots, staining artifacts, dust, oil, or other image artifacts to clean up.
 
-* **An Illustrator 3 replacement**. Build a tool that will allow the user to create a layer that contains each image and trace the contours and positions of microtubules and membranes as vector shapes. Using known dimensions of depth of layer and length and width of specimen, we can create 3D "building blocks" of tubule structures. We would then want an export of the reconstruction of tubules and membranes as a Maya ASCII file.
-
-* **Create a "save file"**. If it is possible to create a unified tool that contains automations for the process, we also want a save file for the entire process. This would be a new file format that contains the layers, vectors, and other metadata (like a PSD file) so that the process can be returned to later to add additional missing tubes or make other fixes.
-
-* **Maya automation**. Once the vector drawings from the 2D images are combined into a model, the outlines of smooth structures are invariably highly erratic, and need to be "cleaned up" - imagine it as a bunch of kinks in a long cord. We need an automated way to smooth out the cord and iron out the kinks without making it completely straight.
-
 ![](https://github.com/amnh/HackTheDeep/blob/master/images/protist_anim.gif)
 _**Animation made from six cross-section TIFF images. The images have been rotated to match one another, but the different distortions in each image are apparent.**_
 
