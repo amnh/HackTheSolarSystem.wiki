@@ -5,7 +5,7 @@
 * [**Bubbles In A Rock**](https://github.com/amnh/HackTheSolarSystem/wiki/Bubbles-In-A-Rock)
 * [**Drilling Into Earth's Past**](https://github.com/amnh/HackTheSolarSystem/wiki/Drilling-Into-Earth's-Past)
 * [**Partly Cloudy Skies on Earth and Mars**](https://github.com/amnh/HackTheSolarSystem/wiki/Partly-Cloudy-Skies-on-Earth-and-Mars)
-* [**Mapping Our Sun**](https://github.com/amnh/HackTheSolarSystem/wiki/Mapping-Our-Sun)
+* [**See Our Sun**](https://github.com/amnh/HackTheSolarSystem/wiki/See-Our-Sun)
 * [**A Mixed Reality Solar System**](https://github.com/amnh/HackTheSolarSystem/wiki/A-Mixed-Reality-Solar-System)
 * [**The Storms of Jupiter**](https://github.com/amnh/HackTheSolarSystem/wiki/The-Storms-of-Jupiter)
 * [**The Hidden Face of Venus**](https://github.com/amnh/HackTheSolarSystem/wiki/The-Hidden-Face-of-Venus)
