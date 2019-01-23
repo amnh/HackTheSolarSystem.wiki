@@ -1,13 +1,8 @@
-> #### Build a Prototype that Gathers Satellite Data and Incorporates Daily Planetary Weather into OpenSpace
+> #### Build a Prototype Server System that Gathers Satellite Data and Incorporates Daily Planetary Weather into OpenSpace
 
 ## Background
 
-
-High Cadence Earth / Dynamic Mars
-
-No planet in  the Solar System is more important then Earth, and we've learned so much about our planet since reaching space.
-Earth orbiting sattelites are capturing data all day long, every day. Viewing this data  allows everything visualizing our planet
-to predicting the weather. NASA and NOAA's GEOS sattelites offer high cadenede global imagery available as raw imagery. While looking at individual imagery is interesting, the real power of the dat ais unlocked when viewing the imagery in sequence preojected onto an earth viewers are familiar with.  
+No planet in the Solar System is more important then Earth, and we've learned so much about our planet since reaching space. Earth orbiting satellites are capturing data all day long, every day. Viewing this data allows everything from visualizing our planet to predicting the weather. NASA and NOAA's GEOS satellites offer high cadence global imagery available as raw imagery. While looking at individual imagery is interesting, the real power of the data is unlocked when viewing the imagery in sequence projected onto an earth viewers are familiar with.
 
 Like Earth,	Mars also experiences atmospheric and geological processes.	We’ve come to	
 understand these processes by onducting long-term observations using imaging cameras like	
