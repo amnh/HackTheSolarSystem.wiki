@@ -16,7 +16,7 @@ Lastly, the **Resources** section contains links to relevant datasets, documenta
 
 * [**Drilling Into Earth's Past**](https://github.com/amnh/HackTheSolarSystem/wiki/Drilling-Into-Earth's-Past): Experiment With Technologies to Identify the Mineral Composition of Earth's Crust and Mantle Pixel by Pixel. {_[**Peter Kelemen**](https://github.com/amnh/HackTheSolarSystem/wiki/David-Lindo)_} and {_[**Saebyul Choe**](https://github.com/amnh/HackTheSolarSystem/wiki/David-Lindo)_}
 
-* [**Partly Cloudy Skies on Earth and Mars**](https://github.com/amnh/HackTheSolarSystem/wiki/Partly-Cloudy-Skies-on-Earth-and-Mars): Build a Prototype that Gathers Satellite Data and Incorporates Daily Planetary Weather to OpenSpace. {_[**Micah Acinapura**](https://github.com/amnh/HackTheSolarSystem/wiki/Micah-Acinapura)_}
+* [**Partly Cloudy Skies on Earth and Mars**](https://github.com/amnh/HackTheSolarSystem/wiki/Partly-Cloudy-Skies-on-Earth-and-Mars): Build a Prototype that Gathers Satellite Data and Incorporates Daily Planetary Weather into OpenSpace. {_[**Micah Acinapura**](https://github.com/amnh/HackTheSolarSystem/wiki/Micah-Acinapura)_}
 
 * [**Mapping Our Sun**](https://github.com/amnh/HackTheSolarSystem/wiki/Mapping-Our-Sun): Use Collected Image Data to Create Projection Maps of the Sun in OpenSpace. {_[**Micah Acinapura**](https://github.com/amnh/HackTheSolarSystem/wiki/Micah-Acinapura)_}
 
