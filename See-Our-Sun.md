@@ -17,12 +17,6 @@ As noted above and below, we HIGHLY recommend that you download, install, and pl
 ![](https://github.com/amnh/HackTheDeep/blob/master/images/image.png)
 _**This is the caption for the image linked above**_
 
-SDO Imagery browser - https://sdo.gsfc.nasa.gov/data/aiahmi/
-Helioviewer Imagery API - https://api.helioviewer.org/docs/v2/
-OpenSpace interaction example: https://www.youtube.com/watch?v=VM_6XpLR3gw&feature=youtu.be&t=470
-OpenSpace wiki for existing SunEarth build - http://wiki.openspaceproject.com/special/sun-earth-build
-Example OpenSpace data folder for SOHO - https://drive.google.com/file/d/1L0qOMCHcft-Q64aXKQr7eounJst_gqzx/view
-
 Email Micah the text of the Martian challenge
 * How to prep it to be loadable into OpenSpace
 
@@ -71,13 +65,17 @@ Additionally, you could potentially build off of work done by Brian Foo at the S
 
 * [OpenSpace wiki documentation](http://wiki.openspaceproject.com/): All of OpenSpace's documentation.
 
+* [OpenSpace Sun-Earth interaction example](https://www.youtube.com/watch?v=VM_6XpLR3gw&feature=youtu.be&t=470)
+
+* [OpenSpace wiki for existing SunEarth build](http://wiki.openspaceproject.com/special/sun-earth-build)
+
+* [Helioviewer Imagery API](https://api.helioviewer.org/docs/v2/)
+
 ### Datasets
 
-[Malin Space Science Systems MRO MARCI Weekly Weather Reports](http://www.msss.com/msss_images/subject/weather_reports.html)
+[SDO Imagery browser](https://sdo.gsfc.nasa.gov/data/aiahmi/)
 
-[Raw GEOS16 imagery](ftp://ftp.nnvl.noaa.gov/GOES/ABI_TrueColor/)
-
-[Raw MARCI imagery](https://pdsimage2.wr.usgs.gov/downloads/MARCI/data_B20/data_resx2/color/)
+[Example OpenSpace data folder for SOHO](https://drive.google.com/file/d/1L0qOMCHcft-Q64aXKQr7eounJst_gqzx/view)
 
 ---
 
