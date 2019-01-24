@@ -8,7 +8,7 @@ No planet in the Solar System is more important than our home planet of Earth, a
 
 Like Earth, our neighbor Mars also experiences atmospheric and geological processes. Here's a quick PBS NOVA video primer on [Martian weather](https://www.pbs.org/wgbh/nova/video/martian-weather) and some facts and figures from Space.com about [Martian meteorology](https://www.space.com/16903-mars-atmosphere-climate-weather.html)!
 
-We've come to understand these processes by conducting long-term observations using imaging cameras like the Mars Color Imager (MARCI) onboard of NASA’s Mars Reconnaissance Orbiter (MRO). Over the course of its operation, MARCI has taken daily, kilometer-scale maps of the Martian	atmosphere with the goal of uncovering new insights about the meteorology of Mars. Specific areas of interest to scientists include Martian atmospheric dust, clouds, and polar processes. MARCI also collects images in several spectral wavelengths, which could translate into multiple views on layers in OpenSpace.
+We've come to understand these processes by conducting long-term observations using imaging cameras like the [Mars Color Imager (MARCI)](https://mars.nasa.gov/mro/mission/instruments/marci/) onboard of [NASA’s Mars Reconnaissance Orbiter (MRO)](https://mars.nasa.gov/mro). Over the course of its operation, MARCI has taken daily, kilometer-scale maps of the Martian	atmosphere with the goal of uncovering new insights about the meteorology of Mars. Specific areas of interest to scientists include Martian atmospheric dust, clouds, and polar processes. MARCI also collects images in several spectral wavelengths, which could translate into multiple views on layers in OpenSpace.
 
 ### What Is OpenSpace?
 
