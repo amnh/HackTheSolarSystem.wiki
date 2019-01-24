@@ -54,15 +54,15 @@ _**This is the caption for the image linked above**_
 
 ## Solutions
 
-Using OpenSpace's globebrowsing module to visualze these data sets, your challenge is to develop an interface and/or pipeline for getting this data from NASA into openspace. Currently using the GDAL library, three methods of varying complexity and usability could be implemented to importing this imagery.
+Using OpenSpace's globebrowsing module to visualize these data sets, your challenge is to develop an interface and/or pipeline for getting this data from NASA into openspace. Currently using the GDAL library, three methods of varying complexity and usability could be implemented to importing this imagery.
 
 Some possible solutions might be:
 
-* _**A solution involving a thing.**_ A png/jpg image on the local disk could be projected onto a globe if it is already prepared in the correct format by specifying the image file at program startup.
+* _**Basic local projection mapping.**_ A png/jpg image on the local disk could be projected onto a globe if it is already prepared in the correct format by specifying the image file at program startup.
 
-* _**Anything else you can think of!**_ A georeferenced tiff on the local disk could be added to the globe through a VRT at startup or in real-time, using GDAL tools to prepare the raw image into a georeference tiff.
+* _**Local GDAL virtual dataset mapping**_ A georeferenced tiff on the local disk could be added to the globe through a VRT at startup or in real-time, using GDAL tools to prepare the raw image into a georeference tiff.
 
-* _**Anything else you can think of!**_ A WebMapService (wms) could be created to load the data in real-time on-demand over http. Using GDAL tools to prepare the raw data then convert it into a streamable format and serve the data through a WMS using Apache. 
+* _**Real-time HTTP streaming mapping**_ A WebMapService (wms) could be created to load the data in real-time on-demand over http. Using GDAL tools to prepare the raw data then convert it into a streamable format and serve the data through a WMS using Apache. 
 
 ---
 
