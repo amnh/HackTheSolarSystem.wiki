@@ -23,9 +23,7 @@ _**This is the caption for the image linked above**_
 
 ## Solutions
 
-Using OpenSpace's SolarBrowsing module your challenge is to develop an interface and/or pipeline for bring solar imagery into OpenSpace. Your tasks will include obtaining data from the Helioview API, creating associated metadata for OpenSpace to read it, and triggering OpenSpace to show the data. 
-
-World Wide Telescope - 2D version of OpenSpace
+Using OpenSpace's SolarBrowsing module your challenge is to develop an interface and/or pipeline for bringing solar imagery into OpenSpace. Your tasks will include obtaining data from the Helioview API, creating associated metadata for OpenSpace to read it, and triggering OpenSpace to show the data.
 
 Sun data from the SDO for solar flares; 
 * Scripting for collecting images
@@ -39,12 +37,6 @@ Some possible solutions might be:
 * _**Local GDAL virtual dataset mapping.**_ A georeferenced tiff on the local disk could be added to the globe through a GDAL virtual dataset (VRT) at startup or in real-time, using GDAL tools to prepare the raw image into a georeference tiff.
 
 * _**Real-time HTTP streaming mapping.**_ A WebMapService (WMS) could be created to load the data in real-time on-demand over http. Using GDAL tools to prepare the raw data then convert it into a streamable format and serve the data through a WMS using Apache. 
-
-Additionally, you could potentially build off of work done by Brian Foo at the Science Visualization Group based on the platform used for the Interactive Climate Wall in the Hall of Planet Earth.
-
-* [HoPE Climate Wall description](http://brianfoo.com/work/amnh/climate_wall.html)
-
-* [HoPE Climate Wall code](https://github.com/amnh-digital/hope-climate-ia)
 
 ---
 
