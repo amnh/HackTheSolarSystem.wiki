@@ -8,14 +8,13 @@ No planet in the Solar System is more important than our home planet of Earth, a
 
 Like Earth, our neighbor Mars also experiences atmospheric and geological processes. Here's a quick PBS NOVA video primer on [Martian weather](https://www.pbs.org/wgbh/nova/video/martian-weather) and some facts and figures from Space.com about [Martian meteorology](https://www.space.com/16903-mars-atmosphere-climate-weather.html)! We've come to understand these processes by conducting long-term observations using imaging cameras like the Mars Color Imager (MARCI) onboard of NASA’s Mars Reconnaissance Orbiter (MRO). Over the course of its operation, MARCI has taken daily, kilometer-scale maps of the Martian	atmosphere with the goal of uncovering new insights about the meteorology of Mars. Specific areas of interest to scientists include Martian atmospheric dust, clouds, and polar processes. MARCI also collects images in several spectral wavelengths, which could translate into multiple views on layers in OpenSpace.
 
-### OpenSpace
+### What Is OpenSpace?
 
-Martian weather
+OpenSpace is free and open source interactive data visualization software designed to visualize the entire known universe and portray our ongoing efforts to investigate the cosmos. It contains the entire AMNH Digital Universe dataset, and dynamically fetches the latest data from myriad sources online every time it starts up.
 
-JPL HORIZONS - (NASA HORIZONS?)
-* Web querying interface
+Funded in part by NASA, OpenSpace brings the latest techniques from data visualization research to the general public. The software supports interactive presentation of dynamic data from observations, simulations, and space mission planning and operations. OpenSpace works on multiple operating systems, with an extensible architecture powering high resolution tiled displays and planetarium domes, and makes use of the latest graphic card technologies for rapid data throughput. In addition, OpenSpace enables simultaneous networked connections across the globe, creating opportunity for shared experiences among audiences worldwide. The OpenSpace project is led by the Science Visualization Group and Hayden Planetarium at AMNH in collaboration with dozens of institutions all across the globe, including top computational visualization groups at Linköping University in Sweden and University of Utah.
 
-Servers allocated at LIU and UoU, but no server at AMNH
+As noted above and below, we HIGHLY recommend that you download, install, and play with OpenSpace well before you come to attend the hackathon. You will save tons of time with setup and configuration that could otherwise be wasted during the short amount of time we have at the event.
 
 ![](https://github.com/amnh/HackTheDeep/blob/master/images/image.png)
 _**This is the caption for the image linked above**_
@@ -24,22 +23,21 @@ _**This is the caption for the image linked above**_
 
 ## Solutions
 
-Using OpenSpace's globebrowsing module to visualize these data sets, your challenge is to develop an interface and/or pipeline for getting this data from NASA into openspace. Currently using the GDAL library, three methods of varying complexity and usability could be implemented to importing this imagery.
+Using OpenSpace's globebrowsing module to visualize these data sets, your challenge is to develop an interface and/or pipeline for getting this data from NASA into OpenSpace. Currently using the GDAL library, three methods of varying complexity and usability could be implemented to importing this imagery.
 
 Some possible solutions might be:
 
-* _**Basic local projection mapping.**_ A png/jpg image on the local disk could be projected onto a globe if it is already prepared in the correct format by specifying the image file at program startup.
+* _**Basic local projection mapping.**_ A PNG/JPEG image on the local disk could be projected onto a globe if it is already prepared in the correct format by specifying the image file at program startup.
 
 * _**Local GDAL virtual dataset mapping.**_ A georeferenced tiff on the local disk could be added to the globe through a VRT at startup or in real-time, using GDAL tools to prepare the raw image into a georeference tiff.
 
 * _**Real-time HTTP streaming mapping.**_ A WebMapService (wms) could be created to load the data in real-time on-demand over http. Using GDAL tools to prepare the raw data then convert it into a streamable format and serve the data through a WMS using Apache. 
 
-Martian weather service for OpenSpace
-* Brian Foo's work as a potential platform for the MWS
-* [climate wall description](http://brianfoo.com/work/amnh/climate_wall.html)
-* [climate wall code](https://github.com/amnh-digital/hope-climate-ia)
-* Would we have a server set up at AMNH to server the MWS for OpenSpace
-* "Star API" for the digital universe
+Additionally, you could potentially build off of work done by Brian Foo at the Science Visualization Group based on the platform used for the Interactive Climate Wall in the Hall of Planet Earth.
+
+* [Climate Wall description](http://brianfoo.com/work/amnh/climate_wall.html)
+
+* [Climate Wall code](https://github.com/amnh-digital/hope-climate-ia)
 
 ---
 
