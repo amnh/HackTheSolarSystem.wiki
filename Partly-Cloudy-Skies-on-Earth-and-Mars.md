@@ -66,7 +66,11 @@ Some possible solutions might be:
 
 ## Resources
 
-* [A Link To A Resource](https://www.amnh.org/): This is a valuable resource.
+* [OpenSpace 0.13.0 beta download](https://drive.google.com/file/d/1FzdqC-YtRLbTjECJ1lrEzyS-dI0e5UMk/view): The latest version of the OpenSpace software. Download it now, before the hackathon!
+
+* [OpenSpace support Slack](http://openspacesupport.slack.com/): The official support forum for OpenSpace troubleshooting and user questions.
+
+* [OpenSpace beginning tutorials](https://www.youtube.com/playlist?list=PLzXWit_1TXsu23I8Nh2WZhN9msWG_ZbnV): A series of six short YouTube videos explaining how to fly, navigate, and view objects in OpenSpace with Carter Emmart, Director of Astrovisualization at the Hayden Planetarium. You should view at least the first four before the hackathon!
 
 ---
 
