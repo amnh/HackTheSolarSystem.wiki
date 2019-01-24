@@ -4,9 +4,11 @@
 
 _**Please note: It is HIGHLY recommended that you download OpenSpace, install it, and play with it prior to coming to the hackathon. OpenSpace is beta software, and it may take some time for you to get it running on your laptop. Save that time and do it before the hackathon! You can get support at the official OpenSpace Slack channel, see Resources at the bottom of this page.**_
 
-[background info about our sun]
+We couldn't have a hackathon called "Hack The Solar System" without having a challenge centered on the literal star of our solar system: good old Sol!
 
-You can't look directly at the Sun with the naked eye, even during a solar eclipse! But now thanks to imagery from NASA's SOHO, STEREO and SDO satellites we can do exactly that. The Solar Dynamics Observatory (SDO) in particular is taking imagery of the Sun in multiple wavelengths all day long. This beautiful imagery is even more amazing when viewed over time (as can be seen in their daily movies https://sdo.gsfc.nasa.gov/data/dailymov/movie.php?q=20160713_1024_0171).
+Our sun is a yellow dwarf (one of billions just like it in our galaxy) and is located about 26,000 light-years from the center of the Milky Way, a hot ball of glowing gases burning at 15 million degrees Celsius at the heart of our solar system. It generates great amounts of gravity, energy, and heat and those forces can be felt to some degree all throughout the roughly 100,000 AU (astronomical units, where 1 AU is the distance from Earth to the Sun) diameter to the farthest reaches of our solar system.
+
+You've probably heard that you can't look directly at the Sun with the naked eye, even during a solar eclipse! But now thanks to imagery from NASA's SOHO, STEREO and SDO satellites we can see what we've been missing. The Solar Dynamics Observatory (SDO) in particular is taking imagery of the Sun in multiple wavelengths all day long. This beautiful imagery is even more amazing when viewed over time (as can be seen in their [daily movies](https://sdo.gsfc.nasa.gov/data/dailymov/movie.php?q=20160713_1024_0171)).
 
 ### What Is OpenSpace?
 
