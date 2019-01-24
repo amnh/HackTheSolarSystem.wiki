@@ -46,6 +46,9 @@ Some possible solutions might be:
 
 * _**Anything else you can think of!**_ - Scales walk with AR that superimposes objects into the planetarium
 
+OpenSpace challenge with Unity converter for SPICE
+* Parser - xyz and time, some standard thing like a JSON
+
 AR-kit integration with touchtable
 	Show codes to turn 2D stuff on table into 3D
 
