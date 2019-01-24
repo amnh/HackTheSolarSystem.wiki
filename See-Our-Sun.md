@@ -4,7 +4,7 @@
 
 _**Please note: It is HIGHLY recommended that you download OpenSpace, install it, and play with it prior to coming to the hackathon. OpenSpace is beta software, and it may take some time for you to get it running on your laptop. Save that time and do it before the hackathon! You can get support at the official OpenSpace Slack channel, see Resources at the bottom of this page.**_
 
-Don't look directly at the Sun! Now thanks to imagery from NASA's SOHO, STEREO and SDO sattelites we can do just that. The Solar Dynamics Observatory (SDO) in particular is taking imagery of the sun in multiple wavelengths all day long. This beautiful imagery is even more amazing when viewed over time (as can be seen in their daily movies https://sdo.gsfc.nasa.gov/data/dailymov/movie.php?q=20160713_1024_0171). 
+You can't look directly at the Sun with the naked eye, even during a solar eclipse! But now thanks to imagery from NASA's SOHO, STEREO and SDO satellites we can do exactly that. The Solar Dynamics Observatory (SDO) in particular is taking imagery of the Sun in multiple wavelengths all day long. This beautiful imagery is even more amazing when viewed over time (as can be seen in their daily movies https://sdo.gsfc.nasa.gov/data/dailymov/movie.php?q=20160713_1024_0171).
 
 ### What Is OpenSpace?
 
