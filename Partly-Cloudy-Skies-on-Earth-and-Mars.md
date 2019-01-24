@@ -16,8 +16,10 @@ ftp://ftp.nnvl.noaa.gov/GOES/ABI_TrueColor/
 Raw MARCI imagery
 
 Openspace docs on local VRT and WMS
-http://wiki.openspaceproject.com/components/globe-browsing/build-local-dem-patches
-http://wiki.openspaceproject.com/builder/wms/server-install
+
+[Building GDAL virtual datasets (VRT)](http://wiki.openspaceproject.com/components/globe-browsing/build-local-dem-patches)
+
+[Configuring an OpenSpace Web Map Server (WMS)](http://wiki.openspaceproject.com/builder/wms/server-install)
 
 Martian weather
 
@@ -71,6 +73,8 @@ Some possible solutions might be:
 * [OpenSpace support Slack](http://openspacesupport.slack.com/): The official support forum for OpenSpace troubleshooting and user questions.
 
 * [OpenSpace beginning tutorials](https://www.youtube.com/playlist?list=PLzXWit_1TXsu23I8Nh2WZhN9msWG_ZbnV): A series of six short YouTube videos explaining how to fly, navigate, and view objects in OpenSpace with Carter Emmart, Director of Astrovisualization at the Hayden Planetarium. You should view at least the first four before the hackathon!
+
+* [OpenSpace wiki documentation](http://wiki.openspaceproject.com/): All of OpenSpace's documentation.
 
 ---
 
