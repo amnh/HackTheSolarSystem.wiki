@@ -66,7 +66,7 @@ Some possible solutions might be:
 
 ## Resources
 
-* [OpenSpace 0.13.0 beta download](https://drive.google.com/file/d/1FzdqC-YtRLbTjECJ1lrEzyS-dI0e5UMk/view): The latest version of the OpenSpace software. Download it now, before the hackathon!
+* [OpenSpace 0.13.0 beta download](https://drive.google.com/file/d/1FzdqC-YtRLbTjECJ1lrEzyS-dI0e5UMk/view): The latest version of the free and open source OpenSpace software. Download it now, before the hackathon!
 
 * [OpenSpace support Slack](http://openspacesupport.slack.com/): The official support forum for OpenSpace troubleshooting and user questions.
 
