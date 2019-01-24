@@ -46,7 +46,7 @@ Some possible solutions might be:
 
 * _**Anything else you can think of!**_ - Scales walk with AR that superimposes objects into the planetarium
 
-OpenSpace challenge with Unity converter for SPICE
+Unity converter for SPICE kernals
 * Parser - xyz and time, some standard thing like a JSON
 
 AR-kit integration with touchtable
