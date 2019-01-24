@@ -17,11 +17,11 @@ As noted above and below, we HIGHLY recommend that you download, install, and pl
 ![](https://github.com/amnh/HackTheDeep/blob/master/images/image.png)
 _**This is the caption for the image linked above**_
 
-Email Micah the text of the Martian challenge
-* How to prep it to be loadable into OpenSpace
+---
 
-OpenSpace challenge with Unity converter for SPICE
-* Parser - xyz and time, some standard thing like a JSON
+## Solutions
+
+Using OpenSpace's SolarBrowsing module your challenge is to develop an interface and/or pipeline for bring solar imagery into OpenSpace. Your tasks will include obtaining data from the Helioview API, creating associated metadata for OpenSpace to read it, and triggering OpenSpace to show the data. 
 
 World Wide Telescope - 2D version of OpenSpace
 
@@ -29,15 +29,6 @@ Sun data from the SDO for solar flares;
 * Scripting for collecting images
 
 Solar browsing module in OpenSpace - projecting imagery of the sun onto the sphere of the sun
-
-![](https://github.com/amnh/HackTheDeep/blob/master/images/image.png)
-_**This is the caption for the image linked above**_
-
----
-
-## Solutions
-
-Using OpenSpace's SolarBrowsing module your challenge is to develop an interface and/or pipeline for bring solar imagery into OpenSpace. Your tasks will include obtaining data from the Helioview API, creating associated metadata for OpenSpace to read it, and triggering openspace to show the data. 
 
 Some possible solutions might be:
 
