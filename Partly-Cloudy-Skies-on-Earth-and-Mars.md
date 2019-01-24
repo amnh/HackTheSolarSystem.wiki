@@ -35,9 +35,9 @@ Some possible solutions might be:
 
 Additionally, you could potentially build off of work done by Brian Foo at the Science Visualization Group based on the platform used for the Interactive Climate Wall in the Hall of Planet Earth.
 
-* [Climate Wall description](http://brianfoo.com/work/amnh/climate_wall.html)
+* [HoPE Climate Wall description](http://brianfoo.com/work/amnh/climate_wall.html)
 
-* [Climate Wall code](https://github.com/amnh-digital/hope-climate-ia)
+* [HoPE Climate Wall code](https://github.com/amnh-digital/hope-climate-ia)
 
 ---
 
