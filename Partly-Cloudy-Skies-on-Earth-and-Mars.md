@@ -6,7 +6,7 @@ _**Please note: It is HIGHLY recommended that you download OpenSpace, install it
 
 No planet in the Solar System is more important than our home planet of Earth, and we've learned so much about our planet since we began our exploration of outer space. Since the launch of Sputnik over 60 years ago, there are now thousands of satellites orbiting the Earth, and they are capturing huge volumes of data every day, all day long. Viewing this data allows us to do all sorts of things ranging from visualizing the entire surface of our planet to predicting the weather. NASA and NOAA's GEOS satellites offer high cadence (rapidly updating) global images available as raw imagery. While looking at individual images is interesting, the real power of the imagery data are unlocked when viewing the imagery in sequence, projected onto the globe of the Earth that viewers are familiar with.
 
-Like Earth, our neighbor Mars also experiences atmospheric and geological processes. Here's a quick PBS NOVA video primer on [Martian weather](https://www.pbs.org/wgbh/nova/video/martian-weather)! We've come to understand these processes by conducting long-term observations using imaging cameras like the Mars Color Imager (MARCI) onboard of NASA’s Mars Reconnaissance Orbiter (MRO). Over the course of its operation, MARCI has taken daily, kilometer-scale maps of the Martian	atmosphere with the goal of uncovering new insights about the meteorology of Mars. Specific areas of interest to scientists include Martian atmospheric dust, clouds, and polar processes. MARCI also collects images in several spectral wavelengths, which could translate into multiple views on layers in OpenSpace.
+Like Earth, our neighbor Mars also experiences atmospheric and geological processes. Here's a quick PBS NOVA video primer on [Martian weather](https://www.pbs.org/wgbh/nova/video/martian-weather) and some facts and figures from Space.com about [Martian meteorology](https://www.space.com/16903-mars-atmosphere-climate-weather.html)! We've come to understand these processes by conducting long-term observations using imaging cameras like the Mars Color Imager (MARCI) onboard of NASA’s Mars Reconnaissance Orbiter (MRO). Over the course of its operation, MARCI has taken daily, kilometer-scale maps of the Martian	atmosphere with the goal of uncovering new insights about the meteorology of Mars. Specific areas of interest to scientists include Martian atmospheric dust, clouds, and polar processes. MARCI also collects images in several spectral wavelengths, which could translate into multiple views on layers in OpenSpace.
 
 ### OpenSpace
 
@@ -59,15 +59,7 @@ Martian weather service for OpenSpace
 
 ### Datasets
 
-
-
-https://www.space.com/16903-mars-atmosphere-climate-weather.html
-
-https://www.weather.gov/fsd/mars
-
-http://www.msss.com/msss_images/subject/weather_reports.html
-
-http://www.msss.com/msss_images/latest_weather.html
+[Malin Space Science Systems MRO MARCI Weekly Weather Reports](http://www.msss.com/msss_images/subject/weather_reports.html)
 
 [Raw GEOS16 imagery](ftp://ftp.nnvl.noaa.gov/GOES/ABI_TrueColor/)
 
