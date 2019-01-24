@@ -8,7 +8,7 @@ No planet in the Solar System is more important than our home planet of Earth, a
 
 Like Earth, our neighbor Mars also experiences atmospheric and geological processes. Here's a quick PBS NOVA video primer on [Martian weather](https://www.pbs.org/wgbh/nova/video/martian-weather) and some facts and figures from Space.com about [Martian meteorology](https://www.space.com/16903-mars-atmosphere-climate-weather.html)!
 
-We've come to understand these processes by conducting long-term observations using imaging cameras like the [Mars Color Imager (MARCI)](https://mars.nasa.gov/mro/mission/instruments/marci/) onboard of [NASA’s Mars Reconnaissance Orbiter (MRO)](https://mars.nasa.gov/mro). Over the course of its operation, MARCI has taken daily, kilometer-scale maps of the Martian	atmosphere with the goal of uncovering new insights about the meteorology of Mars. Specific areas of interest to scientists include Martian atmospheric dust, clouds, and polar processes. MARCI also collects images in several spectral wavelengths, which could translate into multiple views on layers in OpenSpace.
+We've come to understand these processes by conducting long-term observations using imaging cameras like the [Mars Color Imager (MARCI)](https://mars.nasa.gov/mro/mission/instruments/marci/) onboard of [NASA's Mars Reconnaissance Orbiter (MRO)](https://mars.nasa.gov/mro). Over the course of its operation, MARCI has taken daily, kilometer-scale maps of the Martian	atmosphere with the goal of uncovering new insights about the meteorology of Mars. Specific areas of interest to scientists include Martian atmospheric dust, clouds, and polar processes. MARCI also collects images in several spectral wavelengths, which could translate into multiple views on layers in OpenSpace.
 
 ### What Is OpenSpace?
 
@@ -31,9 +31,9 @@ Some possible solutions might be:
 
 * _**Basic local projection mapping.**_ A PNG/JPEG image on the local disk could be projected onto a globe if it is already prepared in the correct format by specifying the image file at program startup.
 
-* _**Local GDAL virtual dataset mapping.**_ A georeferenced tiff on the local disk could be added to the globe through a VRT at startup or in real-time, using GDAL tools to prepare the raw image into a georeference tiff.
+* _**Local GDAL virtual dataset mapping.**_ A georeferenced tiff on the local disk could be added to the globe through a GDAL virtual dataset (VRT) at startup or in real-time, using GDAL tools to prepare the raw image into a georeference tiff.
 
-* _**Real-time HTTP streaming mapping.**_ A WebMapService (wms) could be created to load the data in real-time on-demand over http. Using GDAL tools to prepare the raw data then convert it into a streamable format and serve the data through a WMS using Apache. 
+* _**Real-time HTTP streaming mapping.**_ A WebMapService (WMS) could be created to load the data in real-time on-demand over http. Using GDAL tools to prepare the raw data then convert it into a streamable format and serve the data through a WMS using Apache. 
 
 Additionally, you could potentially build off of work done by Brian Foo at the Science Visualization Group based on the platform used for the Interactive Climate Wall in the Hall of Planet Earth.
 
