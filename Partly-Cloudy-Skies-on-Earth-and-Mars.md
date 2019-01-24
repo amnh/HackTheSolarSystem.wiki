@@ -10,42 +10,12 @@ Like Earth, our neighbor Mars also experiences atmospheric and geological proces
 
 ### OpenSpace
 
-Raw GEOS16 imagery 
-ftp://ftp.nnvl.noaa.gov/GOES/ABI_TrueColor/
-
-Raw MARCI imagery
-
-Openspace docs on local VRT and WMS
-
-[Building GDAL virtual datasets (VRT)](http://wiki.openspaceproject.com/components/globe-browsing/build-local-dem-patches)
-
-[Configuring an OpenSpace Web Map Server (WMS)](http://wiki.openspaceproject.com/builder/wms/server-install)
-
 Martian weather
 
 JPL HORIZONS - (NASA HORIZONS?)
 * Web querying interface
 
-Martian weather service for OpenSpace
-* Brian Foo's work as a potential platform for the MWS
-* [climate wall description](http://brianfoo.com/work/amnh/climate_wall.html)
-* [climate wall code](https://github.com/amnh-digital/hope-climate-ia)
-* Would we have a server set up at AMNH to server the MWS for OpenSpace
-* "Star API" for the digital universe
-
 Servers allocated at LIU and UoU, but no server at AMNH
-
-https://www.pbs.org/wgbh/nova/video/martian-weather
-
-https://www.space.com/16903-mars-atmosphere-climate-weather.html
-
-https://www.weather.gov/fsd/mars
-
-http://www.msss.com/msss_images/subject/weather_reports.html
-
-http://www.msss.com/msss_images/latest_weather.html
-
-https://pdsimage2.wr.usgs.gov/downloads/MARCI/data_B20/data_resx2/color/
 
 ![](https://github.com/amnh/HackTheDeep/blob/master/images/image.png)
 _**This is the caption for the image linked above**_
@@ -64,6 +34,13 @@ Some possible solutions might be:
 
 * _**Real-time HTTP streaming mapping.**_ A WebMapService (wms) could be created to load the data in real-time on-demand over http. Using GDAL tools to prepare the raw data then convert it into a streamable format and serve the data through a WMS using Apache. 
 
+Martian weather service for OpenSpace
+* Brian Foo's work as a potential platform for the MWS
+* [climate wall description](http://brianfoo.com/work/amnh/climate_wall.html)
+* [climate wall code](https://github.com/amnh-digital/hope-climate-ia)
+* Would we have a server set up at AMNH to server the MWS for OpenSpace
+* "Star API" for the digital universe
+
 ---
 
 ## Resources
@@ -75,6 +52,26 @@ Some possible solutions might be:
 * [OpenSpace beginning tutorials](https://www.youtube.com/playlist?list=PLzXWit_1TXsu23I8Nh2WZhN9msWG_ZbnV): A series of six short YouTube videos explaining how to fly, navigate, and view objects in OpenSpace with Carter Emmart, Director of Astrovisualization at the Hayden Planetarium. You should view at least the first four before the hackathon!
 
 * [OpenSpace wiki documentation](http://wiki.openspaceproject.com/): All of OpenSpace's documentation.
+
+* [Building GDAL virtual datasets (VRT)](http://wiki.openspaceproject.com/components/globe-browsing/build-local-dem-patches)
+
+* [Configuring an OpenSpace Web Map Server (WMS)](http://wiki.openspaceproject.com/builder/wms/server-install)
+
+### Datasets
+
+https://www.pbs.org/wgbh/nova/video/martian-weather
+
+https://www.space.com/16903-mars-atmosphere-climate-weather.html
+
+https://www.weather.gov/fsd/mars
+
+http://www.msss.com/msss_images/subject/weather_reports.html
+
+http://www.msss.com/msss_images/latest_weather.html
+
+[Raw GEOS16 imagery](ftp://ftp.nnvl.noaa.gov/GOES/ABI_TrueColor/)
+
+[Raw MARCI imagery](https://pdsimage2.wr.usgs.gov/downloads/MARCI/data_B20/data_resx2/color/)
 
 ---
 
