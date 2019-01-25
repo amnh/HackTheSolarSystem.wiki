@@ -7,5 +7,4 @@ The museum curators, scientists, researchers, and staff below are the owners of 
 * [**Samuel Alpert**](https://github.com/amnh/HackTheSolarSystem/wiki/Samuel-Alpert)
 * [**Micah Acinapura**](https://github.com/amnh/HackTheSolarSystem/wiki/Micah-Acinapura)
 * [**Nick Bartzokas**](https://github.com/amnh/HackTheSolarSystem/wiki/Micah-Acinapura)
-* [**Evan Rothstein**](https://github.com/amnh/HackTheSolarSystem/wiki/Micah-Acinapura)
 * [**Gabrielle Rabinowitz**](https://github.com/amnh/HackTheSolarSystem/wiki/Gabrielle-Rabinowitz)
