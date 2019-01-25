@@ -18,8 +18,13 @@ Funded in part by NASA, OpenSpace brings the latest techniques from data visuali
 
 As noted above and below, we HIGHLY recommend that you download, install, and play with OpenSpace well before you come to attend the hackathon. You will save tons of time with setup and configuration that could otherwise be wasted during the short amount of time we have at the event.
 
-![](https://github.com/amnh/HackTheDeep/blob/master/images/image.png)
-_**This is the caption for the image linked above**_
+_OpenSpace is funded in part by NASA under award No NNX16AB93A. Any opinions, findings, and conclusions or recommendations expressed in this material are those of the author(s) and do not necessarily reflect the views of the National Aeronautics and Space Administration._
+
+_OpenSpace is also funded in part by the Knut & Alice Wallenberg Foundation in Sweden and the Swedish e-Science Research Centre._
+
+
+![SDO AIA 131](https://github.com/amnh/HackTheSolarSystem/blob/master/images/latest_1024_0131.jpg)
+_**[SDO AIA 131 Image](https://sdo.gsfc.nasa.gov/data/)**_
 
 ---
 
@@ -29,15 +34,15 @@ Using OpenSpace's SolarBrowsing module your challenge is to develop an interface
 
 Some possible solutions may include:
 
-* _**Solar browsing module in OpenSpace.**_ Projecting imagery of the sun onto the sphere of the sun.
+* _**Solar browsing interface in OpenSpace.**_ Create an Interface (or update existing interface) to download imagery on demand and feed it into OpenSpace's solar browsing module.
 
-* _**Imagery collection scripts.**_ Some utilities for fetching imagery from the SDO website.
+* _**Imagery collection scripts.**_ Some utilities for fetching imagery and metadata from the SDO website.
 
 ---
 
 ## Resources
 
-* [OpenSpace 0.13.0 beta download](https://drive.google.com/file/d/1FzdqC-YtRLbTjECJ1lrEzyS-dI0e5UMk/view): The latest version of the free and open source OpenSpace software. Download it now, before the hackathon!
+* [OpenSpace 0.13.0 beta download](https://drive.google.com/file/d/17FEPv0jaeWwAiOtBLY2Mra2KrMGaBxXm/view): The latest version of the free and open source OpenSpace software. Download it now, before the hackathon!
 
 * [OpenSpace support Slack](http://openspacesupport.slack.com/): The official support forum for OpenSpace troubleshooting and user questions.
 
@@ -54,6 +59,8 @@ Some possible solutions may include:
 ### Datasets
 
 [SDO Imagery browser](https://sdo.gsfc.nasa.gov/data/aiahmi/)
+
+[SDO Raw Images](https://sdo.gsfc.nasa.gov/assets/img/browse/)
 
 [Example OpenSpace data folder for SOHO](https://drive.google.com/file/d/1L0qOMCHcft-Q64aXKQr7eounJst_gqzx/view)
 
