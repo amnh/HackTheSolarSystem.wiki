@@ -23,12 +23,12 @@ _OpenSpace is funded in part by NASA under award No NNX16AB93A. Any opinions, fi
 
 _OpenSpace is also funded in part by the Knut & Alice Wallenberg Foundation in Sweden and the Swedish e-Science Research Centre._
 
+![GEOS](https://github.com/amnh/HackTheDeep/blob/master/images/20190251915_GOES16-ABI-FD-GEOCOLOR-1808x1808.jpg)
 
-
-![](https://github.com/amnh/HackTheDeep/blob/master/images/20190251915_GOES16-ABI-FD-GEOCOLOR-1808x1808.jpg)
 _**[GEOS East Full Disk View - GeoColor : 25 Jan 2019 - 1915 GMT](https://www.star.nesdis.noaa.gov/GOES/index.php)**_
 
-![](https://github.com/amnh/HackTheDeep/blob/master/images/PIA22487.jpg)
+![MARCI](https://github.com/amnh/HackTheDeep/blob/master/images/PIA22487.jpg)
+
 _**[Mars Before and After Dust Storm](https://photojournal.jpl.nasa.gov/catalog/PIA22487)**_
 
 ---
