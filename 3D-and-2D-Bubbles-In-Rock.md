@@ -24,7 +24,7 @@ The 2D chemical maps record the chemical abundances of elements in each pixel, a
 The round things are frozen magnesium-silicate rocks called "chondrules" - how would you recognize one with computer vision?
 We also collect maps of back-scattered electrons (BSE). Electrons "bounce" more readily off denser material, like iron-rich grains. Here is a BSE map of sample 1:
 
-![](https://github.com/amnh/HackTheSolarSystem/blob/master/images/DE_Sem-t1-ps1B-BSE_tn.png)
+![](https://github.com/amnh/HackTheSolarSystem/blob/master/images/DE_Sem-t1-ps1B_BSE_tn.png)
 
 **_Sub challenge_**: Find the frame in the tomography - what plane in the full tomography volume best matches the BSE map of a flat polished surface cut from the original rock?
 
