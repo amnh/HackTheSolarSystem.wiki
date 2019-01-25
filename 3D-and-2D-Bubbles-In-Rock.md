@@ -21,13 +21,18 @@ The 2D chemical maps record the chemical abundances of elements in each pixel, a
 
 ![](https://github.com/amnh/HackTheSolarSystem/blob/master/images/DE_Sem-t1-ps1B-MgCaAl_tn.png)
 
-The round things are frozen magnesium-silicate rocks called "chondrules" - how would you recognize one with computer vision?
 We also collect maps of back-scattered electrons (BSE). Electrons "bounce" more readily off denser material, like iron-rich grains. Here is a BSE map of sample 1:
 
 ![](https://github.com/amnh/HackTheSolarSystem/blob/master/images/DE_Sem-t1-ps1B_BSE_tn.png)
 
-## Sub-Challenge
+## Challenges
+How would you recognize The round things, frozen magnesium-silicate rocks called chondrules, with computer vision?
 
+a: From 3D CT data?
+
+b: From 2D element intensity maps?
+
+## Sub-Challenge
 ![](https://github.com/amnh/HackTheSolarSystem/blob/master/images/DE_Sem2_YZ_8a_0171.png)
 ![](https://github.com/amnh/HackTheSolarSystem/blob/master/images/DE_Sem-t1-ps1B_BSE_tn_invert.png)
 
