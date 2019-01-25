@@ -12,7 +12,7 @@ Sub challenge: Find the frame in the tomography - at what point does the flat po
 
 The round things are frozen magnesium-silicate rocks called "chondrules" - how would you recognize one with computer vision?
 
-![](https://github.com/amnh/HackTheSolarSystem/images/DE_Sem-t1-ps1B_BSE_tn.png)
+![](https://github.com/amnh/HackTheSolarSystem/blob/master/images/DE_Sem-t1-ps1B-MgCaFe_tn.png)
 _**Mg, Ca, Fe element x-ray maps in red-green-blue composite**_
 
 ---
