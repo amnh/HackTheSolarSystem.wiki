@@ -2,7 +2,7 @@
 
 ## Background
 
-_**Please note: It is HIGHLY recommended that you download OpenSpace, install it, and play with it prior to coming to the hackathon. OpenSpace is beta software, and it may take some time for you to get it running on your laptop. Save that time and do it before the hackathon! You can get support at the official OpenSpace Slack channel, see Resources at the bottom of this page.**_
+_**Please note: It is HIGHLY recommended that you download OpenSpace, install it, and play with it prior to coming to the hackathon. For this challenge you will need a special build of the software which enables solar browsing (linked below). OpenSpace is beta software, and it may take some time for you to get it running on your laptop. Save that time and do it before the hackathon! You can get support at the official OpenSpace Slack channel, see Resources at the bottom of this page.**_
 
 We couldn't have a hackathon called "Hack The Solar System" without having a challenge centered on the literal star of our solar system: good old Sol!
 
@@ -42,7 +42,9 @@ Some possible solutions may include:
 
 ## Resources
 
-* [OpenSpace 0.13.0 beta download](https://drive.google.com/file/d/17FEPv0jaeWwAiOtBLY2Mra2KrMGaBxXm/view): The latest version of the free and open source OpenSpace software. Download it now, before the hackathon!
+* [OpenSpace solar browsing beta download](https://drive.google.com/file/d/1CTEN5UnDaC_F2aOPMldnUKnkLPMRh3Q-/view): This is a special build that was made with the solar browsing module enabled. Download it now, before the hackathon!
+
+* [OpenSpace sync folder for above download](https://drive.google.com/file/d/1lTq6Y25fu_Q7W06cAPA6wEt_qDS0RJRl/view)
 
 * [OpenSpace support Slack](http://openspacesupport.slack.com/): The official support forum for OpenSpace troubleshooting and user questions.
 
