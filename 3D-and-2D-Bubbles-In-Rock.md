@@ -17,25 +17,25 @@ The CT data are in tiff stacks where each tiff is a consecutive slice through th
 
 A movie in the Y-Z direction is here: http://research.amnh.org/~debel/meteorites/Semarkona/SEm2_YZ_15fps.avi
 
-
+The 2D chemical maps record the chemical abundances of elements at each 1 micron pixel, where pixels are 8 microns apart
 
 
 The round things are frozen magnesium-silicate rocks called "chondrules" - how would you recognize one with computer vision? 
 
 ## Methods
-Computed tomography (CT) is valuable in yielding interpretable tiff stacks of 3D density structure. Each volume element (voxel) has a value for its x-ray attenuation. These data were collected in 12-bit, rendered into 16-bit for reconstruction (the "computed" part), and output as either 8- or 16-bit tiff stacks. A ~1 cubic cm. chunk of the meteorite called Semarkona (LL3.0 type) is the target for segmentation:
+Synchrotron computed tomography (CT) was done at beamline 13BM at the Advanced Photon Source, Argonne National Lab, Illinois, a Department of Energy user facility. 
+
+CT yields interpretable tiff stacks of 3D density structure. Each volume element (voxel) has a value for its x-ray attenuation. Each cubic voxel is 17 micron on each edge. These data were collected in 12-bit, rendered into 16-bit for reconstruction (the "computed" part), and output as either 8- or 16-bit tiff stacks. A ~1 cubic cm. chunk of the meteorite called Semarkona (LL3.0 type) is the target for segmentation:
 http://research.amnh.org/~debel/meteorites/Semarkona/Sem2_YZ_8a/ (8-bit tiff stack in Y-Z plane)
 http://research.amnh.org/~debel/meteorites/Semarkona/Sem2_Z_16a/ (16-bit tiff stack in Z plane)
 The chondrules are the round things. This is a grayscale image analysis problem we approached in 2004 (http://adsabs.harvard.edu/abs/2004M%26PSA..39.5153E) using an easier meteorite to segment.
 
 Sub challenge: Find the frame in the tomography - at what point does the flat polished edge of a sample correlate to a frame in the tomography of the rock?
 
-
-
-The round things are frozen magnesium-silicate rocks called "chondrules" - how would you recognize one with computer vision?
+X-ray intensity maps were made with wavelength dispersive spectrometers (WDS) and an energy dispersive spectrometer (EDS) on the Cameca SX100 electron probe microanalyzer (EPMA) at the AMNH. Chemical maps record the chemical abundances of elements at each 1 micron pixel, where pixels are 8 microns apart for this project. Maps 512 x 512 pixels in size (8-bit depth) were stitched together and made into color-balanced red-gree-blue (RGB) composite mosaics. The round things are frozen magnesium-silicate rocks called "chondrules" - how would you recognize one with computer vision?
 
 ![](https://github.com/amnh/HackTheSolarSystem/blob/master/images/DE_Sem-t1-ps1B-MgCaFe_tn.png)
-_**Mg, Ca, Fe element x-ray maps in red-green-blue composite**_
+
 
 ---
 
