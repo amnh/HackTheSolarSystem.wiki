@@ -26,6 +26,13 @@ We also collect maps of back-scattered electrons (BSE). Electrons "bounce" more 
 
 ![](https://github.com/amnh/HackTheSolarSystem/blob/master/images/DE_Sem-t1-ps1B_BSE_tn.png)
 
+## Sub-Challenge
+
+![](https://github.com/amnh/HackTheSolarSystem/blob/master/images/DE_Sem2_YZ_8a_0171.png)
+![](https://github.com/amnh/HackTheSolarSystem/blob/master/images/DE_Sem-t1-ps1B_BSE_tn_invert.png)
+
+_Left_: YZ plane #171 in CT stack, _Right_: BSE image of cut face 1B.
+
 **_Sub challenge_**: Find the frame in the tomography - what plane in the full tomography volume best matches the BSE map of a flat polished surface cut from the original rock?
 
 ## Methods: Detail
