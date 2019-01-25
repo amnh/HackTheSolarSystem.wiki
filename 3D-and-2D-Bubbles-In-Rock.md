@@ -3,15 +3,16 @@
 ## Abstract
 
 Many meteorites record the early accretion of small solids into larger rocks. So do the planets, but we can study the process better in meteorites. Many have small (<1 mm) spherical rocks called _chondrules_ (not "bubbles") with fine grained mineral dust _matrix_ in between. We image small chunks of meteorites in 3D using synchrotron computed tomography (CT), and then we slice them with saws to make polished surfaces we can map in 2D. From the 3D and 2D data we try to measure the sizes of the chondrules in the meteorite by _segmenting_ (outlining) them. Once they are segmented, we can get more information about each object (see Mineral Mapping challenge). Until now, the only way to segment the objects has been by hand (ugh!). Can we segment the roundish chondrules in Semarkona automatically? In CT, we have 3D data but not much chemical data. In 2D we have chemical information.
-Here is a map of the elements Mg, Ca, Fe element x-ray maps in red-green-blue composite.
+Here is a map of the elements Mg, Ca, Fe element x-ray maps in red-green-blue composite:
+
 ![](https://github.com/amnh/HackTheSolarSystem/blob/master/images/DE_Sem-t1-ps1B-MgCaFe_tn.png)
-_**Mg, Ca, Fe element x-ray maps in red-green-blue composite**_
 
 ## Data
 The CT data are in tiff stacks where each tiff is a consecutive slice through the rock. Here is the raw rock:
-![](https://github.com/amnh/HackTheSolarSystem/blob/master/images/DE_CTmount_D_APS2004.png)
-_**Raw chunk of Semarkona. Left side is flat.**_
 
+![](https://github.com/amnh/HackTheSolarSystem/blob/master/images/DE_CTmount_D_APS2004.png)
+
+A movie in the Y-Z direction is here: http://research.amnh.org/~debel/meteorites/Semarkona/SEm2_YZ_15fps.avi
 
 
 
