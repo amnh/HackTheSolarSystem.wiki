@@ -1,14 +1,32 @@
 > #### Use Computer Vision and Machine Learning to Discover and Segment Chondrules in Meteorites
 
-## Background
+## Abstract
 
-Computed tomography (CT) is valuable in yielding interpretable tiff stacks of 3D density structure (x-ray attenuation/voxel, 16-bit) of ~1cc samples of meteorite. For example, the stack here would be a target for segmentation:
-http://research.amnh.org/~debel/meteorites/Semarkona/Sem2_YZ_8a/
-The chondrules are the round things. This is a grayscale image analysis problem we approached in 2004 (Schoenbeck et al. 2004 abs) for an easier meteorite to segment. Can we segment the round things in Semarkona automatically?
+Many meteorites record the early accretion of small solids into larger rocks. So do the planets, but we can study the process better in meteorites. Many have small (<1 mm) spherical rocks called _chondrules_ (not "bubbles") with fine grained mineral dust _matrix_ in between. We image small chunks of meteorites in 3D using synchrotron computed tomography (CT), and then we slice them with saws to make polished surfaces we can map in 2D. From the 3D and 2D data we try to measure the sizes of the chondrules in the meteorite by _segmenting_ (outlining) them. Once they are segmented, we can get more information about each object (see Mineral Mapping challenge). Until now, the only way to segment the objects has been by hand (ugh!). Can we segment the roundish chondrules in Semarkona automatically? In CT, we have 3D data but not much chemical data. In 2D we have chemical information.
+Here is a map of the elements Mg, Ca, Fe element x-ray maps in red-green-blue composite.
+![](https://github.com/amnh/HackTheSolarSystem/blob/master/images/DE_Sem-t1-ps1B-MgCaFe_tn.png)
+_**Mg, Ca, Fe element x-ray maps in red-green-blue composite**_
+
+## Data
+The CT data are in tiff stacks where each tiff is a consecutive slice through the rock. Here is the raw rock:
+![](https://github.com/amnh/HackTheSolarSystem/blob/master/images/DE_CTmount_D_APS2004.png)
+_**Raw chunk of Semarkona. Left side is flat.**_
+
+
+
+
+
+The round things are frozen magnesium-silicate rocks called "chondrules" - how would you recognize one with computer vision? 
+
+## Methods
+Computed tomography (CT) is valuable in yielding interpretable tiff stacks of 3D density structure. Each volume element (voxel) has a value for its x-ray attenuation. These data were collected in 12-bit, rendered into 16-bit for reconstruction (the "computed" part), and output as either 8- or 16-bit tiff stacks. A ~1 cubic cm. chunk of the meteorite called Semarkona (LL3.0 type) is the target for segmentation:
+http://research.amnh.org/~debel/meteorites/Semarkona/Sem2_YZ_8a/ (8-bit tiff stack in Y-Z plane)
+http://research.amnh.org/~debel/meteorites/Semarkona/Sem2_Z_16a/ (16-bit tiff stack in Z plane)
+The chondrules are the round things. This is a grayscale image analysis problem we approached in 2004 (http://adsabs.harvard.edu/abs/2004M%26PSA..39.5153E) using an easier meteorite to segment.
 
 Sub challenge: Find the frame in the tomography - at what point does the flat polished edge of a sample correlate to a frame in the tomography of the rock?
 
-3D and 2D "Bubbles" (chondrules) in a Meteorite
+
 
 The round things are frozen magnesium-silicate rocks called "chondrules" - how would you recognize one with computer vision?
 
