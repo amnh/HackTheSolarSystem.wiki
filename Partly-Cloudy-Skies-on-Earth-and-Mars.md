@@ -18,6 +18,13 @@ Funded in part by NASA, OpenSpace brings the latest techniques from data visuali
 
 As noted above and below, we HIGHLY recommend that you download, install, and play with OpenSpace well before you come to attend the hackathon. You will save tons of time with setup and configuration that could otherwise be wasted during the short amount of time we have at the event.
 
+
+_OpenSpace is funded in part by NASA under award No NNX16AB93A. Any opinions, findings, and conclusions or recommendations expressed in this material are those of the author(s) and do not necessarily reflect the views of the National Aeronautics and Space Administration._
+
+_OpenSpace is also funded in part by the Knut & Alice Wallenberg Foundation in Sweden and the Swedish e-Science Research Centre._
+
+
+
 ![](https://github.com/amnh/HackTheDeep/blob/master/images/image.png)
 _**This is the caption for the image linked above**_
 
@@ -45,13 +52,15 @@ Additionally, you could potentially build off of work done by Brian Foo at the S
 
 ## Resources
 
-* [OpenSpace 0.13.0 beta download](https://drive.google.com/file/d/1FzdqC-YtRLbTjECJ1lrEzyS-dI0e5UMk/view): The latest version of the free and open source OpenSpace software. Download it now, before the hackathon!
+* [OpenSpace 0.13.0 beta download](https://drive.google.com/file/d/17FEPv0jaeWwAiOtBLY2Mra2KrMGaBxXm/view): The latest version of the free and open source OpenSpace software. Download it now, before the hackathon!
 
 * [OpenSpace support Slack](http://openspacesupport.slack.com/): The official support forum for OpenSpace troubleshooting and user questions.
 
 * [OpenSpace beginning tutorials](https://www.youtube.com/playlist?list=PLzXWit_1TXsu23I8Nh2WZhN9msWG_ZbnV): A series of six short YouTube videos explaining how to fly, navigate, and view objects in OpenSpace with Carter Emmart, Director of Astrovisualization at the Hayden Planetarium. You should view at least the first four before the hackathon!
 
 * [OpenSpace wiki documentation](http://wiki.openspaceproject.com/): All of OpenSpace's documentation.
+
+* [OpenSpace GlobeBrowsing dataset formats and info about temporal datasets](http://wiki.openspaceproject.com/components/globe-browsing/readable-datasets)
 
 * [Building GDAL virtual datasets (VRT)](http://wiki.openspaceproject.com/components/globe-browsing/build-local-dem-patches)
 
