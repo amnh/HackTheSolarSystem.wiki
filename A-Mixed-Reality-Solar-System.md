@@ -66,4 +66,4 @@ AR-kit integration with touchtable
 
 ---
 
-> #### Challenge owner: [Jane Doe](https://github.com/amnh/HackTheDeep/wiki/)
+> #### Challenge owner: [**Nick Bartzokas**](https://github.com/amnh/HackTheSolarSystem/wiki/David-Lindo) and [**Evan Rothstein**](https://github.com/amnh/HackTheSolarSystem/wiki/David-Lindo)
