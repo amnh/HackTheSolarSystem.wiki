@@ -25,8 +25,11 @@ _OpenSpace is also funded in part by the Knut & Alice Wallenberg Foundation in S
 
 
 
-![](https://github.com/amnh/HackTheDeep/blob/master/images/image.png)
-_**This is the caption for the image linked above**_
+![](https://github.com/amnh/HackTheDeep/blob/master/images/20190251915_GOES16-ABI-FD-GEOCOLOR-1808x1808.jpg)
+_**[GEOS East Full Disk View - GeoColor : 25 Jan 2019 - 1915 GMT](https://www.star.nesdis.noaa.gov/GOES/index.php)**_
+
+![](https://github.com/amnh/HackTheDeep/blob/master/images/PIA22487.jpg)
+_**[Mars Before and After Dust Storm](https://photojournal.jpl.nasa.gov/catalog/PIA22487)**_
 
 ---
 
@@ -74,6 +77,9 @@ Additionally, you could potentially build off of work done by Brian Foo at the S
 
 [Raw MARCI imagery](https://pdsimage2.wr.usgs.gov/downloads/MARCI/data_B20/data_resx2/color/)
 
+[Raw MARCI PDS data volumes](https://pds-imaging.jpl.nasa.gov/data/mro/mars_reconnaissance_orbiter/marci/)
+
+[Raw MRO PDS data volumes (includes links to above)](https://pds-imaging.jpl.nasa.gov/volumes/mro.html)
 ---
 
 > #### Challenge owner: [Micah Acinapura](https://github.com/amnh/HackTheSolarSystem/wiki/Micah-Acinapura)
