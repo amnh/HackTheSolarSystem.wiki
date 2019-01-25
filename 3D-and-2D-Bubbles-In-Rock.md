@@ -8,10 +8,12 @@ Here is a map of the elements Mg, Ca, Fe element x-ray maps in red-green-blue co
 ![](https://github.com/amnh/HackTheSolarSystem/blob/master/images/DE_Sem-t1-ps1B-MgCaFe_tn.png)
 
 ## Data
-The CT data are in tiff stacks where each tiff is a consecutive slice through the rock. Here is the raw rock with a flat face on the left size in the Y-Z plane (Z is up), and couple of frames of CT data parallel to Y-Z:
+The CT data are in tiff stacks where each tiff is a consecutive slice through the rock. Here is the raw rock with a flat face on the left size in the Y-Z plane (Z is up), and a few frames of CT data parallel to Y-Z:
 
 ![](https://github.com/amnh/HackTheSolarSystem/blob/master/images/DE_CTmount_D_APS2004.png)
 ![](https://github.com/amnh/HackTheSolarSystem/blob/master/images/DE_Sem2_YZ_8a_0171.png)
+![](https://github.com/amnh/HackTheSolarSystem/blob/master/images/DE_Sem2_YZ_8a_0233.png)
+![](https://github.com/amnh/HackTheSolarSystem/blob/master/images/DE_Sem2_YZ_8a_0350.png)
 
 A movie in the Y-Z direction is here: http://research.amnh.org/~debel/meteorites/Semarkona/SEm2_YZ_15fps.avi
 
