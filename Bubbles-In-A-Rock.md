@@ -8,7 +8,7 @@ The chondrules are the round things. This is a grayscale image analysis problem 
 
 Sub challenge) Find the frame in the tomography - at what point does the flat polished edge of a sample correlate to a frame in the tomography of the rock?
 
-Bubbles (chondrules) in a rock often join together as “dumbells” (Blob3D, UT Austin, Denton has source code)
+3D and 2D "Bubbles" (chondrules) in a Meteorite
 
 round things are "chondrules" - how would you recognize it with computer vision/ML
 crystals in a glass - a glass bead
