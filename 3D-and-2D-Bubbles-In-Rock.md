@@ -2,19 +2,18 @@
 
 ## Background
 
-Computed tomography (CT) is valuable in yielding interpretable tiff stacks of 3D density structure (x-ray attenuation/voxel, 16-bit) of ~1cc samples of meteorite. For example, the stack here would be a target for segmentation (I now have better tiff renderings of this raw data from 2004, which I would point to in the final description):
-http://research.amnh.org/~debel/meteorites/Semarkona/Sem2wc-ts2-Xtif8/
+Computed tomography (CT) is valuable in yielding interpretable tiff stacks of 3D density structure (x-ray attenuation/voxel, 16-bit) of ~1cc samples of meteorite. For example, the stack here would be a target for segmentation:
+http://research.amnh.org/~debel/meteorites/Semarkona/Sem2_YZ_8a/
 The chondrules are the round things. This is a grayscale image analysis problem we approached in 2004 (Schoenbeck et al. 2004 abs) for an easier meteorite to segment. Can we segment the round things in Semarkona automatically?
 
-Sub challenge) Find the frame in the tomography - at what point does the flat polished edge of a sample correlate to a frame in the tomography of the rock?
+Sub challenge: Find the frame in the tomography - at what point does the flat polished edge of a sample correlate to a frame in the tomography of the rock?
 
 3D and 2D "Bubbles" (chondrules) in a Meteorite
 
-round things are "chondrules" - how would you recognize it with computer vision/ML
-crystals in a glass - a glass bead
+The round things are frozen magnesium-silicate rocks called "chondrules" - how would you recognize one with computer vision?
 
-![](https://github.com/amnh/HackTheDeep/blob/master/images/protists.png)
-_**Some images of marine protists as seen under an optical microscope**_
+![](https://github.com/amnh/HackTheSolarSystem/images/DE_Sem-t1-ps1B_BSE_tn.png)
+_**Mg, Ca, Fe element x-ray maps in red-green-blue composite**_
 
 ---
 
