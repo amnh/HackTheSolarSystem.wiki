@@ -12,7 +12,7 @@ Lastly, the **Resources** section contains links to relevant datasets, documenta
 
 * [**Track The Stardust**](https://github.com/amnh/HackTheSolarSystem/wiki/Track-The-Stardust): Automate the Segmentation of the Tracks Dust Particles Make in Aerogel. {_[**Kim Fendrich**](https://github.com/amnh/HackTheSolarSystem/wiki/Kim-Fendrich)_}
 
-* [**Bubbles In A Rock**](https://github.com/amnh/HackTheSolarSystem/wiki/Bubbles-In-A-Rock): Use Computer Vision and Machine Learning to Discover and Segment Chondrules in Meteorites. {_[**Denton Ebel**](https://github.com/amnh/HackTheSolarSystem/wiki/Denton-Ebel)_}
+* [**3D and 2D Bubbles In Rock**](https://github.com/amnh/HackTheSolarSystem/wiki/3D-and-2D-Bubbles-In-Rock): Use Computer Vision and Machine Learning to Discover and Segment Chondrules in Meteorites. {_[**Denton Ebel**](https://github.com/amnh/HackTheSolarSystem/wiki/Denton-Ebel)_}
 
 * [**Drilling Into Earth's Past**](https://github.com/amnh/HackTheSolarSystem/wiki/Drilling-Into-Earth's-Past): Experiment With Technologies to Identify the Mineral Composition of Earth's Crust and Mantle Pixel by Pixel. {_[**Peter Kelemen**](https://github.com/amnh/HackTheSolarSystem/wiki/David-Lindo)_} and {_[**Saebyul Choe**](https://github.com/amnh/HackTheSolarSystem/wiki/David-Lindo)_}
 
