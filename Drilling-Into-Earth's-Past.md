@@ -73,15 +73,11 @@ Some possible solutions might be:
 ## Resources
 _**Be sure to check the [Online Resources and Data Sets page](https://github.com/amnh/HackTheDeep/wiki/Online-Resources-And-Data-Sets) to see if there might be any general purpose code or utilities you might use. What other computer vision resources are you familiar with that you could utilize? We'd love to learn about them!**_
 
-* [AMNH Trilobite Website](https://www.amnh.org/our-research/paleontology/paleontology-faq/trilobite-website): A comprehensive resource containing information about the classification, time periods, localities, and other content and data related to trilobites.
-* [AMNH Master Gallery of Trilobites A-C](https://www.amnh.org/our-research/paleontology/paleontology-faq/trilobite-website/gallery-of-trilobites/master-gallery-of-all-website-trilobites-a-c)
-* [AMNH Master Gallery of Trilobites D-I](https://www.amnh.org/our-research/paleontology/paleontology-faq/trilobite-website/gallery-of-trilobites/master-gallery-of-all-website-trilobites-d-i)
-* [AMNH Master Gallery of Trilobites J-P](https://www.amnh.org/our-research/paleontology/paleontology-faq/trilobite-website/gallery-of-trilobites/master-gallery-of-all-website-trilobites-j-p)
-* [AMNH Master Gallery of Trilobites Q-Z](https://www.amnh.org/our-research/paleontology/paleontology-faq/trilobite-website/gallery-of-trilobites/master-gallery-of-all-website-trilobites-q-z)
-* [AMNH Trilobite images folder](https://www.amnh.org/our-research/paleontology/paleontology-faq/trilobite-website/trilobites-dl/trilobite-images-folder): This image folder contains 840+ images of trilobites with text denoting their species.
+* [Oman Drilling Project Website](http://www.omandrilling.ac.uk/): .
+* 
 
-_**SPECIAL NOTE ABOUT IMAGERY RIGHTS: All trilobite image content is copyrighted by several parties and is not to be modified or redistributed, and all local copies on your systems must be removed after the hackathon is over. This challenge is only to create data and metadata about the images, not to be used for any other purpose.**_
+_**SPECIAL NOTE ABOUT DATA: All data for this challenge is located on a hard drive on site at the hackathon. This data is considered unpublished and must not be taken offsite or remain on outside systems after the completion of the hackathon, per the agreement all participants sign and in line with the Code of Conduct for this event.**_
 
 ---
 
-> #### Challenge owner: [Melanie Hopkins](https://github.com/amnh/HackTheDeep/wiki/Melanie-Hopkins)
+> #### Challenge owner: [Rebecca Greenberger](https://github.com/amnh/HackTheDeep/wiki/Rebecca-Greenberger)
