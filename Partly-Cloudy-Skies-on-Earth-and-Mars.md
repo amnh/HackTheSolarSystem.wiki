@@ -4,7 +4,7 @@
 
 _**Please note: It is HIGHLY recommended that you download OpenSpace, install it, and play with it prior to coming to the hackathon. OpenSpace is beta software, and it may take some time for you to get it running on your laptop. Save that time and do it before the hackathon! You can get support at the official OpenSpace Slack channel, see Resources at the bottom of this page.**_
 
-No planet in the Solar System is more important than our home planet of Earth, and we've learned so much about our planet since we began our exploration of outer space. Since the launch of Sputnik over 60 years ago, there are now thousands of satellites orbiting the Earth, and they are capturing huge volumes of data every day, all day long. Viewing this data allows us to do all sorts of things ranging from visualizing the entire surface of our planet to predicting the weather. NASA and NOAA's GEOS satellites offer high cadence (rapidly updating) global images available as raw imagery. While looking at individual images is interesting, the real power of the imagery data are unlocked when viewing the imagery in sequence, projected onto the globe of the Earth that viewers are familiar with.
+No planet in the Solar System is more important than our home planet of Earth, and we've learned so much about our planet since we began our exploration of outer space. Since the launch of Sputnik over 60 years ago, there are now thousands of satellites orbiting the Earth, and they are capturing huge volumes of data every day, all day long. Viewing this data allows us to do all sorts of things ranging from visualizing the entire surface of our planet to predicting the weather. NASA and NOAA's GOES satellites offer high cadence (rapidly updating) global images available as raw imagery. While looking at individual images is interesting, the real power of the imagery data are unlocked when viewing the imagery in sequence, projected onto the globe of the Earth that viewers are familiar with.
 
 Like Earth, our neighbor Mars also experiences atmospheric and geological processes. Here's a quick PBS NOVA video primer on [Martian weather](https://www.pbs.org/wgbh/nova/video/martian-weather) and some facts and figures from Space.com about [Martian meteorology](https://www.space.com/16903-mars-atmosphere-climate-weather.html)!
 
@@ -23,9 +23,9 @@ _OpenSpace is funded in part by NASA under award No NNX16AB93A. Any opinions, fi
 
 _OpenSpace is also funded in part by the Knut & Alice Wallenberg Foundation in Sweden and the Swedish e-Science Research Centre._
 
-![GEOS](https://github.com/amnh/HackTheSolarSystem/blob/master/images/20190251915_GOES16-ABI-FD-GEOCOLOR-1808x1808.jpg)
+![GOES](https://github.com/amnh/HackTheSolarSystem/blob/master/images/20190251915_GOES16-ABI-FD-GEOCOLOR-1808x1808.jpg)
 
-_**[GEOS East Full Disk View - GeoColor : 25 Jan 2019 - 1915 GMT](https://www.star.nesdis.noaa.gov/GOES/index.php)**_
+_**[GOES East Full Disk View - GeoColor : 25 Jan 2019 - 1915 GMT](https://www.star.nesdis.noaa.gov/GOES/index.php)**_
 
 ![MARCI](https://github.com/amnh/HackTheSolarSystem/blob/master/images/PIA22487.jpg)
 
@@ -73,7 +73,7 @@ Additionally, you could potentially build off of work done by Brian Foo at the S
 
 [Malin Space Science Systems MRO MARCI Weekly Weather Reports](http://www.msss.com/msss_images/subject/weather_reports.html)
 
-[Raw GEOS16 imagery](ftp://ftp.nnvl.noaa.gov/GOES/ABI_TrueColor/)
+[Raw GOES-16 imagery](ftp://ftp.nnvl.noaa.gov/GOES/ABI_TrueColor/)
 
 [Raw MARCI imagery](https://pdsimage2.wr.usgs.gov/downloads/MARCI/data_B20/data_resx2/color/)
 
