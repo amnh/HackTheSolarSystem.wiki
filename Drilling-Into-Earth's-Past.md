@@ -4,6 +4,10 @@
 
 _**Please note: Aspects of this challenge overlap with the [Meteorite Mineral Mapping](https://github.com/amnh/HackTheSolarSystem/wiki/Meteorite-Mineral-Mapping) challenge. Teams working on either challenge may wish to collaborate or share ideas with one another as they pursue their solutions.**_
 
+The study of the terrestrial geology of the Earth (our home in the solar system) is critical for improving our understanding of how geological processes on other planets might work. In particular, [Mars](https://en.wikipedia.org/wiki/Tectonics_of_Mars) may have had active plate tectonics (the process that controls the structure and properties of a planet's or dwarf planet's or natural satellite's outermost layer, its crust, as it moves across its mantle) in its long ago past, and Jupiter's moon [Europa](https://en.wikipedia.org/wiki/Europa_(moon)) may be experiencing [subduction](https://en.wikipedia.org/wiki/Subduction), where one tectonic plate slides beneath another.
+
+The crust and upper mantle of a planet is referred to as its lithosphere, and the Earth's lithosphere has seven or eight major plates, and many minor plates. Interactions between the plates can cause earthquakes, volcanism, mountain formation, or oceanic trench formation along their faults (the boundaries between plates). At the points on Earth where subduction occurs, the portion of the crust moving beneath the other plate is always oceanic while the other may or may not be oceanic, and these areas experience a high rate of earthquakes and volcanism.
+
 Core from the Oman ophiolite were split longitudinally, and the entire 3.2 km length by XX cm width of core surface-scanned for infrared spectra on every pixel (a big IR map). Standard spectra on known minerals exist. It is desired to identify each pixel with a mineral identity. Some minerals cannot occur with other minerals. Groups of minerals will likely appear in the same small region of core, to the exclusion of other minerals. Small regions of IR maps have been analyzed manually. Can machine learning be applied to the entire 3.2 km of core? 
 Terrestrial geology
 
