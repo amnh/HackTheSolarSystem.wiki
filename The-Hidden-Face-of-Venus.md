@@ -9,8 +9,6 @@ Left and right facing radar (SAR) images of Venus surface (clouds are opaque to 
 ![]()
 _**A caption**_
 
-The digitizing of museum collections is a challenge that every GLAM (galleries, libraries, archives, and museums) institution faces today, and there are no easy answers. Input of all the necessary data and metadata of millions of specimens is the work of many, many, many years - but it starts with gathering all the data currently available and building a foundation of good, clean records in a common collections database system. AMNH uses [Axiell EMu](http://help.emu.axiell.com/latest/en/Topics/EMu/Home.htm) as a specimen/object record database and our goal is to input all our specimens so we can publish available data to partners and consortia, extend our loan management capabilities, and ultimately be able to reconstruct historical ecosystems and relate them to other environmental changes over time.
-
 ---
 
 ## Solutions
