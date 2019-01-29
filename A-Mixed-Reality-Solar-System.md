@@ -38,25 +38,15 @@ You may find some resources or projects from the first AMNH hackathon, [Hack The
 
 Some possible solutions might be:
 
-* _**A solution involving a thing.**_ What's the best way to make this thing?
+* _**MR integration with other display devices.**_ SVG has access to a HoloPlayer One and a touchtable that could be used to display various aspects of a multi-user mixed reality experience. What can you do to integrate these interactive displays with other mixed reality device interfaces? Something like showing 2D codes that translate into 3D objects? You tell us!
 
-AR-kit integration with touchtable
-	Show codes to turn 2D stuff on table into 3D
+* _**"Angry birds" in the solar system.**_ Can you create some kind of "gravity assist" interactive experience where multiple users have to work together towards a particular goal? Something like a mission simulation where you have to launch a craft and use gravitational fields to get to a certain location? What if different users could act as different systems or instruments on the spacecraft, receiving different information they have to share with each other?
 
-	Gravity assist
-	Some other kind of mission / game?
-	"Angry birds" in the solar system
-
-	Gravitational fields (launch sim)
-
-	Different wavelengths of light - seeing "different" solar system objects
-		Each person in the experience could be an instrument or device on
-
-* _**Anything else you can think of!**_
-
-* _**Anything else you can think of!**_
+* _**Viewing different wavelengths of light.**_ Our eyes aren't that great! What if we could "see" solar system objects differently, the way that instruments on spacecraft do? Kind of like those examples of how a bee sees a flower differently that humans do? What if one user could wave a mobile device in front of an object and see it one way, and another user could see it a totally different way?
 
 * _**SUB-CHALLENGE: SPICE converter for Unity**_ - NASA uses a file format called SPICE to store data about the telemetry of spacecraft; with SPICE data, you can determine a very precise position and orientation of a spacecraft in space and time, even down to the positioning of all of its instruments at particular times. This allows us to create visualizations of past, present, and future space missions! OpenSpace uses portions of SPICE files for its visualization, but as far as we know there is no such tool to do the same thing in an engine like Unity. This would be a super valuable tool for the Museum but also for anyone else who wants to do any kind of space modeling or scientific visualization in Unity or other similar game engines. It could also be useful for you to create a new kind of file format, as there are past missions which don't have SPICE data (like old Apollo missions) that we want to visualize. You may want to consider making something like a JSON style file format or some such for the relevant portions of SPICE files needed for mission visualization.
+
+* _**Anything else you can think of!**_
 
 ---
 
