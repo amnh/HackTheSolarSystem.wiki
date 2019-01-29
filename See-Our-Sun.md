@@ -10,6 +10,9 @@ Our sun is a yellow dwarf (one of billions just like it in our galaxy) and is lo
 
 You've probably heard that you can't look directly at the Sun with the naked eye, even during a solar eclipse! But now thanks to imagery from NASA's SOHO, STEREO and SDO satellites we can see what we've been missing. The Solar Dynamics Observatory (SDO) in particular is taking imagery of the Sun in multiple wavelengths all day long. This beautiful imagery is even more amazing when viewed over time (as can be seen in their [daily movies](https://sdo.gsfc.nasa.gov/data/dailymov/movie.php?q=20160713_1024_0171)).
 
+![SDO AIA 131](https://github.com/amnh/HackTheSolarSystem/blob/master/images/latest_1024_0131.jpg)
+_**[SDO AIA 131 Image](https://sdo.gsfc.nasa.gov/data/)**_
+
 ### What Is OpenSpace?
 
 OpenSpace is free and open source interactive data visualization software designed to visualize the entire known universe and portray our ongoing efforts to investigate the cosmos. It contains the entire AMNH Digital Universe dataset, and dynamically fetches the latest data from myriad sources online every time it starts up.
@@ -21,10 +24,6 @@ As noted above and below, we HIGHLY recommend that you download, install, and pl
 _OpenSpace is funded in part by NASA under award No NNX16AB93A. Any opinions, findings, and conclusions or recommendations expressed in this material are those of the author(s) and do not necessarily reflect the views of the National Aeronautics and Space Administration._
 
 _OpenSpace is also funded in part by the Knut & Alice Wallenberg Foundation in Sweden and the Swedish e-Science Research Centre._
-
-
-![SDO AIA 131](https://github.com/amnh/HackTheSolarSystem/blob/master/images/latest_1024_0131.jpg)
-_**[SDO AIA 131 Image](https://sdo.gsfc.nasa.gov/data/)**_
 
 ---
 
