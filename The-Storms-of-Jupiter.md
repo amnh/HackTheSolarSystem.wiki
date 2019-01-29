@@ -7,6 +7,7 @@ The planet Jupiter is one of the gas giants in our solar system, a planet which 
 Jupiter's appearance is a tapestry of colorful cloud bands and spots. The gas planet likely has three distinct cloud layers in its "skies" that, taken together, span about 71 kilometers. The top cloud is probably made of ammonia ice, while the middle layer is likely made of ammonium hydrosulfide crystals. The innermost layer may be made of water ice and vapor.
 
 ![](https://github.com/amnh/HackTheSolarSystem/blob/master/images/DwRPK6rUYAAweNZ.jpg)
+_**A view of "The Dolphin of Jupiter" from the Juno spacecraft imaging at perijove (nearest planetary center), processed by Kevin M. Gill**_
 
 The vivid colors you see in thick bands across Jupiter may be plumes of sulfur and phosphorus-containing gases rising from the planet's warmer interior. Jupiter's fast rotation—spinning once every 10 hours—creates strong jet streams, separating its clouds into dark belts and bright zones across long stretches.
 
