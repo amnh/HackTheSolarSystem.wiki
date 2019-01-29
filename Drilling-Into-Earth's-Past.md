@@ -14,6 +14,9 @@ Located in Oman, the Semail Ophiolite covers an area of about 100,000 km<sup>2</
 
 The [Oman Drilling Project](https://www.omandrilling.ac.uk/about) is an enormous international scientific research project comprised of 166 scientists representing 30 countries from 5 continents. Among the goals of the Oman DP are resolving long-standing questions regarding formation of oceanic lithosphere at mid-ocean ridges, hydrothermal alteration of the sea floor and subsequent mass transfer between the crust and the oceans and recycling of volatile elements in subduction zones. To answer these questions, the project has undertaken a drilling program that has drilled over 5.4 km worth of core samples, with 3.2 km of cores recovered completely intact. These intact cores were split down their centers (longitudinally), and every bit of it was surface-scanned with infrared spectroscopy at a resolution of 250 microns (micrometers). 
 
+![](https://github.com/amnh/HackTheSolarSystem/blob/master/images/semail.gif)
+Image showing ophiolite formation above adapted from a graphic in [Searle, M & Waters, David & Garber, J & Rioux, M & Cherry, A.G. & Ambrose, Tyler. (2015). _Structure and metamorphism beneath the obducting Oman ophiolite: Evidence from the Bani Hamid granulites, northern Oman mountains._ Geosphere. 11. 10.1130/GES01199.1.]
+
     measuring reflectance of the light
 
     diff materials reflect differently
