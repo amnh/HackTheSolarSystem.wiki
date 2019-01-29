@@ -6,7 +6,15 @@ _**Please note: Aspects of this challenge overlap with the [Meteorite Mineral Ma
 
 The study of the terrestrial geology of the Earth (our home in the solar system) is critical for improving our understanding of how geological processes on other planets might work. In particular, [Mars](https://en.wikipedia.org/wiki/Tectonics_of_Mars) may have had active plate tectonics (the process that controls the structure and properties of a planet's or dwarf planet's or natural satellite's outermost layer, its crust, as it moves across its mantle) in its long ago past, and Jupiter's moon [Europa](https://en.wikipedia.org/wiki/Europa_(moon)) may be experiencing [subduction](https://en.wikipedia.org/wiki/Subduction), where one tectonic plate slides beneath another.
 
-The crust and upper mantle of a planet is referred to as its lithosphere, and the Earth's lithosphere has seven or eight major plates, and many minor plates. Interactions between the plates can cause earthquakes, volcanism, mountain formation, or oceanic trench formation along their faults (the boundaries between plates). At the points on Earth where subduction occurs, the portion of the crust moving beneath the other plate is always oceanic while the other may or may not be oceanic, and these areas experience a high rate of earthquakes and volcanism.
+The crust and upper mantle of a planet is referred to as its lithosphere, and the Earth's lithosphere has seven or eight major plates, and many minor plates. Interactions between the plates can cause earthquakes, volcanism, mountain formation, or oceanic trench formation along their faults (the boundaries between plates). At the points on Earth where subduction occurs, the portion of the crust moving beneath the other plate is always oceanic while the other may or may not be oceanic, and these areas experience a high rate of earthquakes and volcanism. Of course it would be difficult to study active subduction zones in the depths of an ocean or below actively volcanic areas - but this is where [ophiolites](https://en.wikipedia.org/wiki/Ophiolite) come in! An ophiolite is a section of lithosphere which has been uplifted above sea level and exposed on top of other crustal rocks. Essentially, an ancient ocean floor is raised to the surface, and effectively gives us a window that views directly into Earth's past with geology that we can analyze.
+
+### Drilling the [Semail Ophiolite](https://en.wikipedia.org/wiki/Semail_Ophiolite)
+
+Located in Oman, the Semail Ophiolite is one of the oldest of its kind, covers about 100,000 km<super>2</super>, formed somewhere around 90 million years ago during the Late Cretaceous period. This was ancient oceanic floor, during a time when plesiosaurs were still roaming the oceans!
+
+get a better handle on what happens when portions of the crust interact with ocean
+elements - this was ocean floor
+
 
 Core from the Oman ophiolite were split longitudinally, and the entire 3.2 km length by XX cm width of core surface-scanned for infrared spectra on every pixel (a big IR map). Standard spectra on known minerals exist. It is desired to identify each pixel with a mineral identity. Some minerals cannot occur with other minerals. Groups of minerals will likely appear in the same small region of core, to the exclusion of other minerals. Small regions of IR maps have been analyzed manually. Can machine learning be applied to the entire 3.2 km of core? 
 Terrestrial geology
@@ -33,13 +41,8 @@ samples taken for xray diffraction
 2 separate detectors, 2 diff sets of wavelengths
 
 
-get a better handle on what happens when portions of the crust interact with ocean
-elements - this was ocean floor
-
-90 million years ago - ophiolite/ocean crust - Cretaceous
 
 automatic detection of veins
-
 
 .IMG
 
