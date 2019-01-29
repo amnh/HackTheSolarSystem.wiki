@@ -51,4 +51,4 @@ Some possible solutions might be:
 
 ---
 
-> #### Challenge owner: [Gabrielle Rabinowitz](https://github.com/amnh/HackTheSolarSystem/wiki/Gabrielle-Rabinowitz)
+> #### Challenge owner: [**Yvonne De La Pena**](https://github.com/amnh/HackTheSolarSystem/wiki/Yvonne-De-La-Pena)
