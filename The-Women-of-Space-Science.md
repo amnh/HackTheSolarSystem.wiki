@@ -28,7 +28,7 @@ The [AMNH Research Library](https://www.amnh.org/our-research/research-library),
 Ultimately we would like to understand more of the historical or contemporary info about these prominent museum female scientists, and create metadata for the scientific discoveries they have made, what exhibitions or facilities they have helped develop, and how their work has contributed to major milestones in their field. We would like it if their research could somehow be highlighted; this could be: listing the investigations that they conducted, showing the number of and links to the publications they produced, or something else notable, like the development of programming for the Hayden Planetarium.
 
 ![](https://github.com/amnh/HackTheSolarSystem/blob/master/images/Lockwood_Planetarium.jpg)
-_**[Assistant Curator Marian Lockwood with group of children in the Copernican Planetarium, Hayden Planetarium, 1940,](http://lbry-web-007.amnh.org/digital/index.php/items/show/45949)**_
+_**[Assistant Curator Marian Lockwood with group of children in the Copernican Planetarium, Hayden Planetarium, 1940](http://lbry-web-007.amnh.org/digital/index.php/items/show/45949)**_
 
 Try to think about these topics while you explore the context of the lives of these female scientists and researchers. You can start with the questions below, and by downloading and using the biographical template document in the [challenge repository](https://github.com/amnh/HackTheSolarSystem/tree/master/challenges/The_Women_Of_Space_Science):
 
