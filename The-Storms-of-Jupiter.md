@@ -33,7 +33,9 @@ Some possible solutions could include:
 
 ## Resources
 
-* [Resource link](http://hackthedinos.github.io/RC-pangea3/public/): A resource
+* [Kevin M. Gill's Twitter account](https://twitter.com/_TheSeaning): Kevin Gill is a software engineer and data wrangler at NASA-JPL and posts all kinds of 2D and 3D image processing from NASA missions.
+
+* [Seán Doran's Twitter account](https://twitter.com/_TheSeaning): Citizen scientist Seán Doran does a great deal of image processing and posts it online.
 
 ---
 
