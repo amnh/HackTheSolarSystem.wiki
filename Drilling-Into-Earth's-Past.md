@@ -55,27 +55,18 @@ Some possible solutions might be:
 ---
 
 ## Resources
+
 _**Be sure to check the [Online Resources and Data Sets page](https://github.com/amnh/HackTheSolarSystem/wiki/Online-Resources-And-Data-Sets) to see if there might be any general purpose code or utilities you might use. What other computer vision resources are you familiar with that you could utilize? We'd love to learn about them!**_
 
 * [Oman Drilling Project Website](http://www.omandrilling.ac.uk/)
 
-* 
-Here are answers to your questions.  
-
- 
-    .IMG
-
-    3D image cubes, x and y 
-
-    NB - IDL programming language
-
-    python tools that deal with IMG
+*  
 
 ### Datasets
 
 _**SPECIAL NOTE ABOUT DATA: All data for this challenge is located on a hard drive on site at the hackathon. This data is considered unpublished and must not be taken offsite or remain on outside systems after the completion of the hackathon, per the agreement all participants sign and in line with the Code of Conduct for this event.**_
 
-The data types are .img files with associated headers (.hdr). The library spectra will be either .sli files (with headers) or ASCII. The headers are created by ENVI/IDL with whatever information we put in. Data are stored in BIL format (Band Interleaved by Line). To date IDL has been used to process the images, but a switch to Python is in process; experiments with the Spectral Python (SPy) tools have been shown to be useful, but we are open to any solution.
+The data types are 3D image cubes, .img files with associated headers (.hdr). The library spectra will be either .sli files (with headers) or ASCII. The headers are created by ENVI/IDL with whatever information we put in. Data are stored in BIL format (Band Interleaved by Line). To date IDL has been used to process the images, but a switch to Python is in process; experiments with the Spectral Python (SPy) tools have been shown to be useful, but we are open to any solution.
 
 ---
 
