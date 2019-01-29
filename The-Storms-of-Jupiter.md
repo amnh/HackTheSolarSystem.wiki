@@ -2,16 +2,14 @@
 
 ## Background
 
-The planet Jupiter is one of the gas giants in our solar system, a planet which may have no solid core whatsoever. It is the fifth planet from the Sun, and orbits about 778 million kilometers or 5.2 Astronomical Units (AU) from it (Earth is one AU from the Sun). Jupiter's familiar stripes and swirls are cold, windy clouds of ammonia and water, floating in an atmosphere comprised mostly of hydrogen and helium. It spins much faster than the Earth, with a rotational period of about 10 hours; and with a tilted axis of a mere 5 degrees, it spins nearly upright and thus has no seasons the way Earth and other planets do.
+The planet Jupiter is one of the gas giants in our solar system, a planet which may have no solid core whatsoever. It is the fifth planet from the Sun, and orbits about 778 million kilometers or 5.2 Astronomical Units (AU) from it (Earth is one AU from the Sun). Jupiter spins much faster than the Earth, with a rotational period of about 10 hours; and with a tilted axis of a mere 5 degrees, it spins nearly upright and thus has no seasons the way Earth and other planets do. Jupiter's fast rotation creates strong jet streams, separating its atmospheric clouds into dark belts and bright zones across long stretches.
 
-Jupiter's appearance is a tapestry of colorful cloud bands and spots. The gas planet likely has three distinct cloud layers in its "skies" that, taken together, span about 71 kilometers. The top cloud is probably made of ammonia ice, while the middle layer is likely made of ammonium hydrosulfide crystals. The innermost layer may be made of water ice and vapor.
+Jupiter's tapestry of colorful cloud bands, swirls, and spots are comprised of cold, windy clouds of ammonia and water, floating in an atmosphere comprised mostly of hydrogen and helium. The gas planet likely has three distinct cloud layers in its "skies" that, taken together, span about 71 kilometers deep. The top cloud is probably made of ammonia ice, while the middle layer is likely made of ammonium hydrosulfide crystals. The innermost layer may be made of water ice and vapor. The vivid colors you see in thick bands across Jupiter may be plumes of sulfur and phosphorus-containing gases rising from the planet's warmer interior.
 
 ![](https://github.com/amnh/HackTheSolarSystem/blob/master/images/DwRPK6rUYAAweNZ.jpg)
 _**A view of "The Dolphin of Jupiter" from the Juno spacecraft imaging at perijove (nearest planetary center), processed by Kevin M. Gill**_
 
-The vivid colors you see in thick bands across Jupiter may be plumes of sulfur and phosphorus-containing gases rising from the planet's warmer interior. Jupiter's fast rotation—spinning once every 10 hours—creates strong jet streams, separating its clouds into dark belts and bright zones across long stretches.
-
-With no solid surface to slow them down, Jupiter's spots can persist for many years. Stormy Jupiter is swept by over a dozen prevailing winds, some reaching up to 539 kilometers per hour at the equator. The Great Red Spot, a swirling oval of clouds twice as wide as Earth, has been observed on the giant planet for more than 300 years. More recently, three smaller ovals merged to form the Little Red Spot, about half the size of its larger cousin. Scientists do not yet know if these ovals and planet-circling bands are shallow or deeply rooted to the interior.
+With no solid surface to slow them down, Jupiter's storms (seen as "spots") can persist for many years. Stormy Jupiter is swept by over a dozen prevailing winds, some reaching up to 539 kilometers per hour at the equator. The Great Red Spot, a swirling oval of clouds twice as wide as Earth, has been observed on the giant planet for more than 300 years. More recently, three smaller ovals merged to form the Little Red Spot, about half the size of its larger cousin. Scientists do not yet know if these ovals and planet-circling bands are shallow or deeply rooted to the interior.
 
 ---
 
