@@ -42,9 +42,9 @@ These are some of the types of things we hope can be achieved:
 
 Some possible solutions might be:
 
-* _**A trainable computer vision system.**_ A system that.
+* _**A trainable computer vision system.**_ A system that
 
-* _**A crowdsourcing system that makes it easier to c.
+* _**A crowdsourcing system.**_ If machine learning isn't an option, can we use crowdsourcing to help detect the features we are looking for?
 
 * _**Anything else you can think of!**_
 
@@ -53,15 +53,16 @@ Some possible solutions might be:
 ## Resources
 _**Be sure to check the [Online Resources and Data Sets page](https://github.com/amnh/HackTheSolarSystem/wiki/Online-Resources-And-Data-Sets) to see if there might be any general purpose code or utilities you might use. What other computer vision resources are you familiar with that you could utilize? We'd love to learn about them!**_
 
-* [Oman Drilling Project Website](http://www.omandrilling.ac.uk/): .
+* [Oman Drilling Project Website](http://www.omandrilling.ac.uk/)
 * 
 
-.IMG
+    .IMG
 
-3D image cubes, x and y 
+    3D image cubes, x and y 
 
-NB - IDL programming language
-python tools that deal with IMT
+    NB - IDL programming language
+
+    python tools that deal with IMG
 
 _**SPECIAL NOTE ABOUT DATA: All data for this challenge is located on a hard drive on site at the hackathon. This data is considered unpublished and must not be taken offsite or remain on outside systems after the completion of the hackathon, per the agreement all participants sign and in line with the Code of Conduct for this event.**_
 
