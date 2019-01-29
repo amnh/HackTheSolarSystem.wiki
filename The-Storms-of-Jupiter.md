@@ -10,13 +10,13 @@ The vivid colors you see in thick bands across Jupiter may be plumes of sulfur a
 
 With no solid surface to slow them down, Jupiter's spots can persist for many years. Stormy Jupiter is swept by over a dozen prevailing winds, some reaching up to 335 miles per hour (539 kilometers per hour) at the equator. The Great Red Spot, a swirling oval of clouds twice as wide as Earth, has been observed on the giant planet for more than 300 years. More recently, three smaller ovals merged to form the Little Red Spot, about half the size of its larger cousin. Scientists do not yet know if these ovals and planet-circling bands are shallow or deeply rooted to the interior.
 
-In today's day and age, there are so many images available of Jupiter. Most recently, NASA's Space Probe Juno was able to take fascinating images of its continuously changing gas features. These features are often times storms which take the form of an eddy (Jupiter's iconic Great Red Spot is a giant storm bigger than Earth that has raged for hundreds of years). Eddies on Earth, which are associated with water currents, have been continuously studied and much is known about their movements and qualities. However, the eddies appearing on Jupiter are much more unfamiliar and mysterious.
-
-From what satellites and probes have been able to capture, Jupiter's storm-like eddies are extremely violent, and have very fast translational and rotational speeds. Additionally, the different eddies form close to each other and they are often times very long lasting. Studying the eddies has posed quite an issue because spacecrafts and satellites are not always able to send images of the same eddies over short intervals of time. However there are so many remote sensing images available of the various eddies that we hope that by using some great new and innovative technologies we may be able to analyze the storms and determine their next moves.
-
 ---
 
 ## Solutions
+
+In today's day and age, there are so many images available of Jupiter. Most recently, NASA's Space Probe Juno was able to take fascinating images of its continuously changing gas features. These features are often times storms which take the form of an eddy (Jupiter's iconic Great Red Spot is a giant storm bigger than Earth that has raged for hundreds of years). Eddies on Earth, which are associated with water currents, have been continuously studied and much is known about their movements and qualities. However, the eddies appearing on Jupiter are much more unfamiliar and mysterious.
+
+From what satellites and probes have been able to capture, Jupiter's storm-like eddies are extremely violent, and have very fast translational and rotational speeds. Additionally, the different eddies form close to each other and they are often times very long lasting. Studying the eddies has posed quite an issue because spacecrafts and satellites are not always able to send images of the same eddies over short intervals of time. However there are so many remote sensing images available of the various eddies that we hope that by using some great new and innovative technologies we may be able to analyze the storms and determine their next moves.
 
 1. Eddy statistics tool measuring important data (e.g. translational speed, rotational speed, radius, lifetime, etc).
 
