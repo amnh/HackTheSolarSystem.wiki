@@ -59,11 +59,11 @@ Some possible solutions may include:
 
 ### Datasets
 
-[SDO Imagery browser](https://sdo.gsfc.nasa.gov/data/aiahmi/)
+* [SDO Imagery browser](https://sdo.gsfc.nasa.gov/data/aiahmi/)
 
-[SDO Raw Images](https://sdo.gsfc.nasa.gov/assets/img/browse/)
+* [SDO Raw Images](https://sdo.gsfc.nasa.gov/assets/img/browse/)
 
-[Example OpenSpace data folder for SOHO](https://drive.google.com/file/d/1L0qOMCHcft-Q64aXKQr7eounJst_gqzx/view)
+* [Example OpenSpace data folder for SOHO](https://drive.google.com/file/d/1L0qOMCHcft-Q64aXKQr7eounJst_gqzx/view)
 
 ---
 
