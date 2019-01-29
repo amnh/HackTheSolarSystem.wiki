@@ -37,6 +37,12 @@ Some possible solutions could include:
 
 * [Seán Doran's Twitter account](https://twitter.com/_TheSeaning): Citizen scientist Seán Doran does a great deal of image processing and posts it online.
 
+### Datasets
+
+* [Cassini raw imaging of Jupiter](https://pds-imaging.jpl.nasa.gov/volumes/iss.html#casEVJ): Imagery from the Planetary Data System at JPL.
+
+* [Juno raw imaging of Jupiter](https://pds-imaging.jpl.nasa.gov/volumes/juno.html): Imagery from the Planetary Data System at JPL.
+
 ---
 
 > #### Challenge owner: [David Lindo](https://github.com/amnh/HackTheSolarSystem/wiki/David-Lindo)
