@@ -20,6 +20,14 @@ diff materials reflect differently
 
 samples taken for xray diffraction
 
+![](image)
+
+---
+
+## Solutions
+
+We are wondering if it is possible to use computer vision and machine learning driver image analysis to collect data from the billions of scans of IR spectra. Three useful datasets would be:
+
     can we feed in data for xray diffraction, feature matching?
 
     pure minerals
@@ -39,14 +47,6 @@ a few billion spectra from the core
 2 separate detectors, 2 diff sets of wavelengths
 
 automatic detection of veins
-
-![](image)
-
----
-
-## Solutions
-
-We are wondering if it is possible to use computer vision and machine learning driver image analysis to collect data from the billions of scans of IR spectra. Three useful datasets would be:
 
 1. **HOW MANY SEGMENTS ARE THERE IN THE THORAX OF EACH SPECIMEN?** The exoskeleton 
 
