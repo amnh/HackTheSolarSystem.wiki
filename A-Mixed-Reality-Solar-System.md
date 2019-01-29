@@ -22,7 +22,7 @@ When educators approach the topic of the solar system, they traditionally focus 
 Educators also need to make use of context and points of reference, especially in terms of comparing issues of scale and distance. For example, they could try to compare the size of Olympus Mons (the biggest volcano in Solar System) to the size of Mt. Hood (an Earth volcano) - but what other object or point of reference could they use to truly comprehend the differences in scale?
 
 ![](https://github.com/amnh/HackTheSolarSystem/blob/master/images/1415963337829_wps_2_Graphic_Shows_The_Size_Of.jpg)
-This image combines a photograph of Los Angeles with comet 67P Churyumov-Gerasimenko (the comet is around 3.5 km by 4 km).
+_**This image combines a photograph of Los Angeles with comet 67P Churyumov-Gerasimenko (the comet is around 3.5 km by 4 km).**_
 
 ---
 
