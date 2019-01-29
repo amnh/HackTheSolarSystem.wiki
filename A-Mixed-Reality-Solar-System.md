@@ -7,24 +7,22 @@ The Science Visualization Group at AMNH (SVG - formerly known as Science Bulleti
 SVG is collaborating with educators from the Museum's Education department on this challenge in order to explore the implementation of so-called "mixed reality" experiences. As the toolkits for virtual and augmented reality has been developing, museums and institutions of all kinds have been experimenting with these burgeoning technologies to see what advantages and disadvantages they confer. Museums especially have their own unique constraints, as they must strike a balance between providing a captivating user experience and communicating vital information - all while maintaining scientific accuracy!
 
 ![](https://github.com/amnh/HackTheSolarSystem/blob/master/images/touchtable.jpeg)
+_**A touchtable like the one pictured here could display a simulation of the solar system and interface with an MR system**_
 
-Mixed reality prototypes and other example projects are being made at the Museum, but SVG would like to see what ideas your team has when it comes to creating multi-user interactive experiences and suggesting how they would be used in an educational capacity. One consideration that immediately comes to mind is **peer learning** - it has been shown that learning and sharing information with peers is a great way to attain educational goals, especially among younger students. A multi-user mixed reality experience could enable peer learning by giving the users different pieces of information that they have to communicate to others and require all users to work together to achieve goals.
+Mixed reality prototypes and other types of interactive projects are being made at the Museum, but SVG would like to see what ideas your team has when it comes to creating multi-user interactive experiences and suggesting how they would be used in an educational capacity. One consideration that immediately comes to mind is **peer learning** - it has been shown that learning and sharing information with peers is a great way to attain educational goals, especially among younger students. A multi-user mixed reality experience could enable peer learning by giving the users different pieces of information that they have to communicate to others and require all users to work together to achieve goals.
 
 ### What Should We Teach Others About The Solar System?
 
-Compare and contrast
+When educators approach the topic of the solar system, they traditionally focus on comparison and contrast of the various characteristics of the objects residing in it, and on comprehension of the scale of objects or their distances in relation to each other. As an example, when comparing the various planets in the solar system, educators often compare and contrast:
 
-	landscape
-	surface
-	atmosphere
+* planetary landscapes and surface features
+* planetary core features
+* planetary atmospheres (if a planet has one!)
 
-Context - points of reference
+Educators also need to make use of context and points of reference, especially in terms of comparing issues of scale and distance. For example, they could try to compare the size of Olympus Mons (the biggest volcano in Solar System) to the size of Mt. Hood (an Earth volcano) - but what other object or point of reference could they use to truly comprehend the differences in scale?
 
-Olympus Mons (biggest volcano in Solar System)
-Mt. Hood (Earth volcano)
-
-![](https://github.com/amnh/HackTheDeep/blob/master/images/image.png)
-_**This is the caption for the image linked above**_
+![](https://github.com/amnh/HackTheSolarSystem/blob/master/images/1415963337829_wps_2_Graphic_Shows_The_Size_Of.jpg)
+This image combines a photograph of Los Angeles with comet 67P Churyumov-Gerasimenko (the comet is around 3.5 km by 4 km).
 
 ---
 
