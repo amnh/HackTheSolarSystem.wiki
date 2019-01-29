@@ -14,51 +14,35 @@ Located in Oman, the Semail Ophiolite covers an area of about 100,000 km<sup>2</
 
 The [Oman Drilling Project](https://www.omandrilling.ac.uk/about) is an enormous international scientific research project comprised of 166 scientists representing 30 countries from 5 continents. Among the goals of the Oman DP are resolving long-standing questions regarding formation of oceanic lithosphere at mid-ocean ridges, hydrothermal alteration of the sea floor and subsequent mass transfer between the crust and the oceans and recycling of volatile elements in subduction zones. To answer these questions, the project has undertaken a drilling program that has drilled over 5.4 km worth of core samples, with 3.2 km of cores recovered completely intact. These intact cores were split down their centers (longitudinally), and every bit of it was surface-scanned with infrared spectroscopy at a resolution of 250 microns (micrometers). 
 
-measuring reflectance of the light
+    measuring reflectance of the light
 
-diff materials reflect differently
+    diff materials reflect differently
 
-samples taken for xray diffraction
-
-![](image)
+    samples taken for xray diffraction
 
 ---
 
 ## Solutions
 
-We are wondering if it is possible to use computer vision and machine learning driver image analysis to collect data from the billions of scans of IR spectra. Three useful datasets would be:
+We have standard spectra of known minerals, and we want associate each pixel in a scan with a mineral identity. We know that some minerals cannot occur with other minerals - groups of minerals will likely appear in the same small region of core, to the exclusion of other minerals. We also have manual analysis of small regions of IR maps. We are wondering if it is possible to use computer vision and machine learning driven image analysis to detect interesting features from the billions of scans of IR spectra. There are 31 terabytes of raw data! Can these technologies be applied to all 4000 sections of the intact 3.2 km core?
+
+These are some of the types of things we hope can be achieved:
+
+1. _**Automatic detection of veins.**_ The  
+
+2. _**Identifying pure minerals and rare phases.**_ May not expect them to be there
 
     can we feed in data for xray diffraction, feature matching?
 
-    pure minerals
-
-    want to find rare phases, may not expect them to be there
+    2 separate detectors, 2 diff sets of wavelengths
 
     libraries do not contain every mineral in the cores
 
-Standard spectra on known minerals exist. It is desired to identify each pixel with a mineral identity. Some minerals cannot occur with other minerals. Groups of minerals will likely appear in the same small region of core, to the exclusion of other minerals. Small regions of IR maps have been analyzed manually. Can machine learning be applied to the entire 3.2 km of core? 
-
-a few billion spectra from the core
-
-4000 core sections
-
-31TB of raw data - IR spectra - 700~ wavelengths
-
-2 separate detectors, 2 diff sets of wavelengths
-
-automatic detection of veins
-
-1. **HOW MANY SEGMENTS ARE THERE IN THE THORAX OF EACH SPECIMEN?** The exoskeleton 
-
-2. **WHICH SEGMENTS HAVE MACRO-SPINES?** For example, 
-
-3. **WHAT ARE THE LENGTHS OF THE DIFFERENT REGIONS?** As trilobites grew.
+    IR spectra - 700~ wavelengths
 
 Some possible solutions might be:
 
 * _**A trainable computer vision system.**_ A system that.
-
-* _**A database of existing characteristics.**_ Many of the e.
 
 * _**A crowdsourcing system that makes it easier to c.
 
