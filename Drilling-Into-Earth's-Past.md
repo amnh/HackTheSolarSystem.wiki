@@ -10,11 +10,11 @@ The crust and upper mantle of a planet is referred to as its lithosphere, and th
 
 ### Drilling the [Semail Ophiolite](https://en.wikipedia.org/wiki/Semail_Ophiolite)
 
-Located in Oman, the Semail Ophiolite is one of the oldest of its kind, covers about 100,000 km<sup>2</sup>, formed somewhere around 90 million years ago during the Late Cretaceous period. This was ancient oceanic floor, during a time when plesiosaurs were still roaming the oceans!
+Located in Oman, the Semail Ophiolite covers an area of about 100,000 km<sup>2</sup>, and began to form somewhere around 90 million years ago during the Late Cretaceous period. This was ancient oceanic floor, in a time when plesiosaurs were still roaming the oceans! This geological wonder is one of the best places on Earth to get a better handle on what happens when portions of the crust interact with ocean, as it allows us to access complete cross-sections of sea floor.
 
-get a better handle on what happens when portions of the crust interact with ocean
-elements - this was ocean floor
+The [Oman Drilling Project](https://www.omandrilling.ac.uk/about) is an enormous international scientific research project comprised of 166 scientists representing 30 countries from 5 continents.
 
+The Oman DP will address long-standing unresolved questions regarding formation of oceanic lithosphere at mid-ocean ridges, hydrothermal alteration of the sea floor and subsequent mass transfer between the crust and the oceans and recycling of volatile elements in subduction zones
 
 Core from the Oman ophiolite were split longitudinally, and the entire 3.2 km length by XX cm width of core surface-scanned for infrared spectra on every pixel (a big IR map). Standard spectra on known minerals exist. It is desired to identify each pixel with a mineral identity. Some minerals cannot occur with other minerals. Groups of minerals will likely appear in the same small region of core, to the exclusion of other minerals. Small regions of IR maps have been analyzed manually. Can machine learning be applied to the entire 3.2 km of core? 
 Terrestrial geology
