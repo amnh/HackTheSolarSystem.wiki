@@ -12,44 +12,33 @@ The crust and upper mantle of a planet is referred to as its lithosphere, and th
 
 Located in Oman, the Semail Ophiolite covers an area of about 100,000 km<sup>2</sup>, and began to form somewhere around 90 million years ago during the Late Cretaceous period. This was ancient oceanic floor, in a time when plesiosaurs were still roaming the oceans! This geological wonder is one of the best places on Earth to get a better handle on what happens when portions of the crust interact with ocean, as it allows us to access complete cross-sections of sea floor.
 
-The [Oman Drilling Project](https://www.omandrilling.ac.uk/about) is an enormous international scientific research project comprised of 166 scientists representing 30 countries from 5 continents.
+The [Oman Drilling Project](https://www.omandrilling.ac.uk/about) is an enormous international scientific research project comprised of 166 scientists representing 30 countries from 5 continents. Among the goals of the Oman DP are resolving long-standing questions regarding formation of oceanic lithosphere at mid-ocean ridges, hydrothermal alteration of the sea floor and subsequent mass transfer between the crust and the oceans and recycling of volatile elements in subduction zones. To answer these questions, the project has undertaken a drilling program that has drilled over 5.4 km worth of core samples, with 3.2 km of cores recovered completely intact. These intact cores were split down their centers (longitudinally), and every bit of it was surface-scanned with infrared spectroscopy at a resolution of 250 microns (micrometers). 
 
-The Oman DP will address long-standing unresolved questions regarding formation of oceanic lithosphere at mid-ocean ridges, hydrothermal alteration of the sea floor and subsequent mass transfer between the crust and the oceans and recycling of volatile elements in subduction zones
+measuring reflectance of the light
 
-Core from the Oman ophiolite were split longitudinally, and the entire 3.2 km length by XX cm width of core surface-scanned for infrared spectra on every pixel (a big IR map). Standard spectra on known minerals exist. It is desired to identify each pixel with a mineral identity. Some minerals cannot occur with other minerals. Groups of minerals will likely appear in the same small region of core, to the exclusion of other minerals. Small regions of IR maps have been analyzed manually. Can machine learning be applied to the entire 3.2 km of core? 
-Terrestrial geology
-
-
-3.2 km
-250 microns
-
-a few billion spectra from the core - measuring reflectance of the light
 diff materials reflect differently
-
-similar instruments that imaged ceres vesta
 
 samples taken for xray diffraction
 
-	can we feed in data for xray diffraction, feature matching?
-	pure minerals
-	want to find rare phases, may not expect them to be there
-	libraries do not contain every mineral in the cores
+    can we feed in data for xray diffraction, feature matching?
+
+    pure minerals
+
+    want to find rare phases, may not expect them to be there
+
+    libraries do not contain every mineral in the cores
+
+Standard spectra on known minerals exist. It is desired to identify each pixel with a mineral identity. Some minerals cannot occur with other minerals. Groups of minerals will likely appear in the same small region of core, to the exclusion of other minerals. Small regions of IR maps have been analyzed manually. Can machine learning be applied to the entire 3.2 km of core? 
+
+a few billion spectra from the core
 
 4000 core sections
 
 31TB of raw data - IR spectra - 700~ wavelengths
+
 2 separate detectors, 2 diff sets of wavelengths
 
-
-
 automatic detection of veins
-
-.IMG
-
-3D image cubes, x and y 
-
-NB - IDL programming language
-python tools that deal with IMT
 
 ![](image)
 
@@ -82,6 +71,13 @@ _**Be sure to check the [Online Resources and Data Sets page](https://github.com
 
 * [Oman Drilling Project Website](http://www.omandrilling.ac.uk/): .
 * 
+
+.IMG
+
+3D image cubes, x and y 
+
+NB - IDL programming language
+python tools that deal with IMT
 
 _**SPECIAL NOTE ABOUT DATA: All data for this challenge is located on a hard drive on site at the hackathon. This data is considered unpublished and must not be taken offsite or remain on outside systems after the completion of the hackathon, per the agreement all participants sign and in line with the Code of Conduct for this event.**_
 
