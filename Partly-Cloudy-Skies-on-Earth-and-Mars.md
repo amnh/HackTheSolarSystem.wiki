@@ -13,6 +13,9 @@ Like Earth, our neighbor Mars also experiences atmospheric and geological proces
 
 We've come to understand these processes by conducting long-term observations using imaging cameras like the [Mars Color Imager (MARCI)](https://mars.nasa.gov/mro/mission/instruments/marci/) onboard of [NASA's Mars Reconnaissance Orbiter (MRO)](https://mars.nasa.gov/mro). Over the course of its operation, MARCI has taken daily, kilometer-scale maps of the Martian	atmosphere with the goal of uncovering new insights about the meteorology of Mars. Specific areas of interest to scientists include Martian atmospheric dust, clouds, and polar processes. MARCI also collects images in several spectral wavelengths, which could translate into multiple views on layers in OpenSpace.
 
+![MARCI](https://github.com/amnh/HackTheSolarSystem/blob/master/images/PIA22487.jpg)
+_**[Mars Before and After Dust Storm](https://photojournal.jpl.nasa.gov/catalog/PIA22487)**_
+
 ### What Is OpenSpace?
 
 OpenSpace is free and open source interactive data visualization software designed to visualize the entire known universe and portray our ongoing efforts to investigate the cosmos. It contains the entire AMNH Digital Universe dataset, and dynamically fetches the latest data from myriad sources online every time it starts up.
@@ -21,14 +24,9 @@ Funded in part by NASA, OpenSpace brings the latest techniques from data visuali
 
 As noted above and below, we HIGHLY recommend that you download, install, and play with OpenSpace well before you come to attend the hackathon. You will save tons of time with setup and configuration that could otherwise be wasted during the short amount of time we have at the event.
 
-
 _OpenSpace is funded in part by NASA under award No NNX16AB93A. Any opinions, findings, and conclusions or recommendations expressed in this material are those of the author(s) and do not necessarily reflect the views of the National Aeronautics and Space Administration._
 
 _OpenSpace is also funded in part by the Knut & Alice Wallenberg Foundation in Sweden and the Swedish e-Science Research Centre._
-
-![MARCI](https://github.com/amnh/HackTheSolarSystem/blob/master/images/PIA22487.jpg)
-
-_**[Mars Before and After Dust Storm](https://photojournal.jpl.nasa.gov/catalog/PIA22487)**_
 
 ---
 
@@ -70,15 +68,16 @@ Additionally, you could potentially build off of work done by Brian Foo at the S
 
 ### Datasets
 
-[Malin Space Science Systems MRO MARCI Weekly Weather Reports](http://www.msss.com/msss_images/subject/weather_reports.html)
+* [Malin Space Science Systems MRO MARCI Weekly Weather Reports](http://www.msss.com/msss_images/subject/weather_reports.html)
 
-[Raw GOES-16 imagery](ftp://ftp.nnvl.noaa.gov/GOES/ABI_TrueColor/)
+* [Raw GOES-16 imagery](ftp://ftp.nnvl.noaa.gov/GOES/ABI_TrueColor/)
 
-[Raw MARCI imagery](https://pdsimage2.wr.usgs.gov/downloads/MARCI/data_B20/data_resx2/color/)
+* [Raw MARCI imagery](https://pdsimage2.wr.usgs.gov/downloads/MARCI/data_B20/data_resx2/color/)
 
-[Raw MARCI PDS data volumes](https://pds-imaging.jpl.nasa.gov/data/mro/mars_reconnaissance_orbiter/marci/)
+* [Raw MARCI PDS data volumes](https://pds-imaging.jpl.nasa.gov/data/mro/mars_reconnaissance_orbiter/marci/)
 
-[Raw MRO PDS data volumes (includes links to above)](https://pds-imaging.jpl.nasa.gov/volumes/mro.html)
+* [Raw MRO PDS data volumes (includes links to above)](https://pds-imaging.jpl.nasa.gov/volumes/mro.html)
+
 ---
 
 > #### Challenge owner: [Micah Acinapura](https://github.com/amnh/HackTheSolarSystem/wiki/Micah-Acinapura)
