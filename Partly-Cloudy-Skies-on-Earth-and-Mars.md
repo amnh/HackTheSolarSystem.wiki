@@ -16,7 +16,7 @@ We've come to understand these processes by conducting long-term observations us
 ![MARCI](https://github.com/amnh/HackTheSolarSystem/blob/master/images/PIA22487.jpg)
 _**[Mars Before and After Dust Storm](https://photojournal.jpl.nasa.gov/catalog/PIA22487)**_
 
-### What Is OpenSpace?
+### What Is [OpenSpace](http://openspaceproject.com/)?
 
 OpenSpace is free and open source interactive data visualization software designed to visualize the entire known universe and portray our ongoing efforts to investigate the cosmos. It contains the entire AMNH Digital Universe dataset, and dynamically fetches the latest data from myriad sources online every time it starts up.
 
