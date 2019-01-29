@@ -16,7 +16,7 @@ The [Oman Drilling Project](https://www.omandrilling.ac.uk/about) is an enormous
 
 ![](https://github.com/amnh/HackTheSolarSystem/blob/master/images/semail.gif)
 
-_**Image showing ophiolite formation above adapted from a graphic in [Searle, M & Waters, David & Garber, J & Rioux, M & Cherry, A.G. & Ambrose, Tyler. (2015). _Structure and metamorphism beneath the obducting Oman ophiolite: Evidence from the Bani Hamid granulites, northern Oman mountains._ Geosphere. 11. 10.1130/GES01199.1.]**_
+_**Animated image showing ophiolite formation above adapted from a graphic in [Searle, M & Waters, David & Garber, J & Rioux, M & Cherry, A.G. & Ambrose, Tyler. (2015). _Structure and metamorphism beneath the obducting Oman ophiolite: Evidence from the Bani Hamid granulites, northern Oman mountains._ Geosphere. 11. 10.1130/GES01199.1.]**_
 
     measuring reflectance of the light
 
