@@ -18,11 +18,11 @@ In today's day and age, there are so many images available of Jupiter. Most rece
 
 From what satellites and probes have been able to capture, Jupiter's storm-like eddies are extremely violent, and have very fast translational and rotational speeds. Additionally, the different eddies form close to each other and they are often times very long lasting. Studying the eddies has posed quite an issue because spacecrafts and satellites are not always able to send images of the same eddies over short intervals of time. However there are so many remote sensing images available of the various eddies that we hope that by using some great new and innovative technologies we may be able to analyze the storms and determine their next moves.
 
-1. Eddy statistics tool measuring important data (e.g. translational speed, rotational speed, radius, lifetime, etc).
+* _**Eddy statistics tool measuring important data.**_ (e.g. translational speed, rotational speed, radius, lifetime, etc).
 
-2. Eddy prognosticator tool predicting/simulating the path of an eddy.
+* _**Eddy prognosticator tool predicting/simulating the path of an eddy.**_ 
 
-1. * _**A "deep dream" oil spill generator.**_ Can we train a deep learning neural network using drone imagery to predict transport of oil spills? 
+* _**A "deep dream" storm generator.**_ Can we train a deep learning neural network using drone imagery to predict or "imagine" storms in Jupiter's atmosphere? 
 
 * _**Anything else you can think of!**_
 
