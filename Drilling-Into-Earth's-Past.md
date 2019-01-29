@@ -10,7 +10,7 @@ The crust and upper mantle of a planet is referred to as its lithosphere, and th
 
 ### Drilling the [Semail Ophiolite](https://en.wikipedia.org/wiki/Semail_Ophiolite)
 
-Located in Oman, the Semail Ophiolite is one of the oldest of its kind, covers about 100,000 km<super>2</super>, formed somewhere around 90 million years ago during the Late Cretaceous period. This was ancient oceanic floor, during a time when plesiosaurs were still roaming the oceans!
+Located in Oman, the Semail Ophiolite is one of the oldest of its kind, covers about 100,000 km<sup>2</sup>, formed somewhere around 90 million years ago during the Late Cretaceous period. This was ancient oceanic floor, during a time when plesiosaurs were still roaming the oceans!
 
 get a better handle on what happens when portions of the crust interact with ocean
 elements - this was ocean floor
