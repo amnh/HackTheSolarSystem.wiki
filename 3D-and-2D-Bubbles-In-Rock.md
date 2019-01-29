@@ -1,13 +1,15 @@
 > #### Use Computer Vision and Machine Learning to Discover and Segment Chondrules in Meteorites
 
-## Abstract
+## Background
+
+### Abstract
 
 Many meteorites record the early accretion of small solids into larger rocks. So do the planets, but we can study the process better in meteorites. Many have small (<1 mm) spherical rocks called _chondrules_ (not "bubbles") with fine grained mineral dust _matrix_ in between. We image small chunks of meteorites in 3D using synchrotron computed tomography (CT), and then we slice them with saws to make polished surfaces we can map in 2D. From the 3D and 2D data we try to measure the sizes of the chondrules in the meteorite by _segmenting_ (outlining) them. Once they are segmented, we can get more information about each object (see Mineral Mapping challenge). Until now, the only way to segment the objects has been by hand (ugh!). Can we segment the roundish chondrules in Semarkona automatically? In CT, we have 3D data but not much chemical data. In 2D we have chemical information.
 Here is a map of the elements Mg, Ca, Fe element x-ray maps in red-green-blue composite:
 
 ![](https://github.com/amnh/HackTheSolarSystem/blob/master/images/DE_Sem-t1-ps1B-MgCaFe_tn.png)
 
-## Data
+### Data
 The CT data are in tiff stacks where each tiff is a consecutive slice through the rock. Here is the raw rock with a flat face on the left size in the Y-Z plane (Z is up), and two frames of CT data parallel to Y-Z:
 
 ![](https://github.com/amnh/HackTheSolarSystem/blob/master/images/DE_Sem-t1-cut.png)
@@ -25,14 +27,14 @@ We also collect maps of back-scattered electrons (BSE). Electrons "bounce" more 
 
 ![](https://github.com/amnh/HackTheSolarSystem/blob/master/images/DE_Sem-t1-ps1B_BSE_tn.png)
 
-## Challenges
+### Challenges
 How would you recognize The round things, frozen magnesium-silicate rocks called chondrules, with computer vision?
 
 a: From 3D CT data?
 
 b: From 2D element intensity maps?
 
-## Sub-Challenge
+### Sub-Challenge
 ![](https://github.com/amnh/HackTheSolarSystem/blob/master/images/DE_Sem2_YZ_8a_0171.png)
 ![](https://github.com/amnh/HackTheSolarSystem/blob/master/images/DE_Sem-t1-ps1B_BSE_tn_invert.png)
 
@@ -40,7 +42,7 @@ _Left_: YZ plane #171 in CT stack, _Right_: BSE image of cut face 1B.
 
 **_Sub challenge_**: Find the frame in the tomography - what plane in the full tomography volume best matches the BSE map of a flat polished surface cut from the original rock?
 
-## Methods: Detail
+### Methods: Detail
 Synchrotron computed tomography (CT) was done at beamline 13BM at the Advanced Photon Source, Argonne National Lab, Illinois, a Department of Energy user facility. 
 
 CT yields interpretable tiff stacks of 3D density structure. Each volume element (voxel) has a value for its x-ray attenuation. Each cubic voxel is 17 micron on each edge. These data were collected in 12-bit, rendered into 16-bit for reconstruction (the "computed" part), and output as either 8- or 16-bit tiff stacks. A ~1 cubic cm. chunk of the meteorite called Semarkona (LL3.0 type) is the target for segmentation:
@@ -55,7 +57,6 @@ X-ray intensity maps were made with wavelength dispersive spectrometers (WDS) an
 Here is an image of sample 1, outlined by Ana Lobo (yellow lines).
 
 ![](https://github.com/amnh/HackTheSolarSystem/blob/master/images/DE_Sem1-ps1B_MCF_outlined_tn.png)
-
 
 ## Resources
 _**Be sure to check the [Online Resources and Data Sets page](https://github.com/amnh/HackTheSolarSystem/wiki/Online-Resources-And-Data-Sets) to see if there might be any general purpose code or utilities you might use, especially for computer vision and image processing.**_
