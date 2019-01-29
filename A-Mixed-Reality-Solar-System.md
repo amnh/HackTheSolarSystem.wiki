@@ -64,7 +64,7 @@ AR-kit integration with touchtable
 
 ## Resources
 
-* SVG's Solar System Unity model (see an organizer)
+* [SVG's Solar System Unity model](https://www.dropbox.com/s/ip2f55r794y9n03/DigitalUniverse_SolarSystem.unitypackage?dl=0): A Dropbox link to our solar system model in Unity. It's a single .unitypackage file that you can download and open to import into any version of Unity. Contact a hackathon organizer or ask in the Slack channel if you need any help with it!
 
 ---
 
