@@ -60,6 +60,10 @@ Some possible solutions might be:
 
 * [SPICE tutorials](https://naif.jpl.nasa.gov/naif/tutorials.html)
 
+* [NGSS HS Space Systems standards](https://www.nextgenscience.org/topic-arrangement/hsspace-systems): Educational resource - NGSS practices, core ideas, and crosscutting concepts for space systems.
+
+* [NASA Solar System Exploration site](https://solarsystem.nasa.gov/): Information about current and past investigations of our solar system.
+
 ---
 
 > #### Challenge owner: [**Nick Bartzokas**](https://github.com/amnh/HackTheSolarSystem/wiki/Nick-Bartzokas) and [**Yvonne De La Pena**](https://github.com/amnh/HackTheSolarSystem/wiki/Yvonne-De-La-Pena)
