@@ -29,4 +29,4 @@ Lastly, the **Resources** section contains links to relevant datasets, documenta
 * [**The Women of Space Science**](https://github.com/amnh/HackTheSolarSystem/wiki/The-Women-of-Space-Science):
 Tell the Story of a Prominent Female Scientist, Explorer, or Researcher in Earth and Planetary Sciences or Astronomy. {_[**Gabrielle Rabinowitz**](https://github.com/amnh/HackTheSolarSystem/wiki/Gabrielle-Rabinowitz)_}
 
-* [**Teach the Solar System**](https://github.com/amnh/HackTheSolarSystem/wiki/Teach-the-Solar-System): Help High School Students Explore the Solar System While Developing Their Computational Thinking Skills. {_[**Gabrielle Rabinowitz**](https://github.com/amnh/HackTheSolarSystem/wiki/Gabrielle-Rabinowitz)_}
+* [**Teach the Solar System**](https://github.com/amnh/HackTheSolarSystem/wiki/Teach-the-Solar-System): Help High School Students Explore the Solar System While Developing Their Computational Thinking Skills. {_[**Yvonne De La Pena**](https://github.com/amnh/HackTheSolarSystem/wiki/Yvonne-De-La-Pena)_}
