@@ -39,4 +39,4 @@ Here are the possible solution paths we would like to take:
 
 ---
 
-> #### Challenge owner: [Micah Acinapura](https://github.com/amnh/HackTheDeep/wiki/Micah-Acinapura)
+> #### Challenge owner: [Micah Acinapura](https://github.com/amnh/HackTheSolarSystem/wiki/Micah-Acinapura)
