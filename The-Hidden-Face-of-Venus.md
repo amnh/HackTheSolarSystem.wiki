@@ -49,9 +49,13 @@ Here are the possible solution paths we would like to take:
 
 * [Stereo-Mapping of Planet Venus from Magellan SAR Images, A Status Report](http://www.isprs.org/proceedings/XXIX/congress/part4/795_XXIX-part4.pdf): Paper presented at the XVIIth International Society for Photogrammetry and Remote Sensing (ISPRS) Congress, Technical Commission IV: Cartographic and Data Base Applications of Photogrammetry and Machine Vision - August 2-14, 1992, Washington, D.C.
 
+* [JPL work on F-BIDR stereo image processing](https://www.lpi.usra.edu/vexag/meetings/archive/vexag-16/presentations/Hensley-Magellan.pdf)
+
 ### Datasets
 
-* [Magellan SAR data](https://nssdc.gsfc.nasa.gov/nmc/dataset/query.action?spacecraftName=Magellan&experimentName=Synthetic+Aperture+Radar+%28SAR%29): Every SAR dataset from NASA SSDCA.
+* [All Magellan SAR data](https://nssdc.gsfc.nasa.gov/nmc/dataset/query.action?spacecraftName=Magellan&experimentName=Synthetic+Aperture+Radar+%28SAR%29): Every SAR dataset from NASA SSDCA.
+
+* [Magellan F-BIDR imagery](https://pds-geosciences.wustl.edu/missions/magellan/fbidr/index.htm)
 
 * [Planetary Data Service Venus radar data archive](https://pds-geosciences.wustl.edu/missions/venus_radar/index.htm): Earth-based, polarimetric radar image data for Venus collected from 1988 onward - this data fills in all the gaps that Magellan did not capture.
 
