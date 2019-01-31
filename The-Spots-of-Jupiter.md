@@ -21,11 +21,10 @@ From what satellites and probes have been able to capture, Jupiter's storm eddie
 
 1) Basic metrics of the storms such as location, time, date, diameter, direction of rotation (CW or ACW), rotation speed, propagation speed, eddy nonlinearity (swirl speed/propagation speed), age, lifetime, and lightning statistics (when spot is a storm).
 
+2) Prediction of the pathway of the spots based on consecutive available imagery and machine learning.
+
 ![](https://github.com/amnh/HackTheSolarSystem/blob/master/images/lindo_coordinates.jpg)
 _**Map of the South Temperate Belt Disturbance and Red Spot Jr. based on Hubble Space Telescope on April 17, 2018., by Iñurrigarro et al (2018)**_
-
-
-2) Prediction of the pathway of the spots based on consecutive available imagery and machine learning.
 
 
 Some possible solutions could include:
