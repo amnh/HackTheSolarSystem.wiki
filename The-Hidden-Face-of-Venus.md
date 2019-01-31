@@ -9,11 +9,23 @@ Left and right facing [synthetic-aperture radar (SAR)](https://en.wikipedia.org/
 ![](https://github.com/amnh/HackTheSolarSystem/blob/master/images/terrain-of-venus-hero-2460x1384_wideexact_2460.jpg)
 _**A caption**_
 
+### What Is [OpenSpace](http://openspaceproject.com/)?
+
+OpenSpace is free and open source interactive data visualization software designed to visualize the entire known universe and portray our ongoing efforts to investigate the cosmos. It contains the entire AMNH Digital Universe dataset, and dynamically fetches the latest data from myriad sources online every time it starts up.
+
+Funded in part by NASA, OpenSpace brings the latest techniques from data visualization research to the general public. The software supports interactive presentation of dynamic data from observations, simulations, and space mission planning and operations. OpenSpace works on multiple operating systems, with an extensible architecture powering high resolution tiled displays and planetarium domes, and makes use of the latest graphic card technologies for rapid data throughput. In addition, OpenSpace enables simultaneous networked connections across the globe, creating opportunity for shared experiences among audiences worldwide. The OpenSpace project is led by the Science Visualization Group and Hayden Planetarium at AMNH in collaboration with dozens of institutions all across the globe, including top computational visualization groups at Linköping University in Sweden and University of Utah.
+
+As noted above and below, we HIGHLY recommend that you download, install, and play with OpenSpace well before you come to attend the hackathon. You will save tons of time with setup and configuration that could otherwise be wasted during the short amount of time we have at the event.
+
+_OpenSpace is funded in part by NASA under award No NNX16AB93A. Any opinions, findings, and conclusions or recommendations expressed in this material are those of the author(s) and do not necessarily reflect the views of the National Aeronautics and Space Administration._
+
+_OpenSpace is also funded in part by the Knut & Alice Wallenberg Foundation in Sweden and the Swedish e-Science Research Centre._
+
 ---
 
 ## Solutions
 
-This challenge involves 
+Using OpenSpace's globebrowsing module to visualize these data sets, your challenge is to...
 
 Here are the possible solution paths we would like to take:
 
