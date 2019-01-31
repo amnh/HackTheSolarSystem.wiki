@@ -7,7 +7,7 @@
 * [**Partly Cloudy Skies on Earth and Mars**](https://github.com/amnh/HackTheSolarSystem/wiki/Partly-Cloudy-Skies-on-Earth-and-Mars)
 * [**See Our Sun**](https://github.com/amnh/HackTheSolarSystem/wiki/See-Our-Sun)
 * [**A Mixed Reality Solar System**](https://github.com/amnh/HackTheSolarSystem/wiki/A-Mixed-Reality-Solar-System)
-* [**The Spots of Jupiter**](https://github.com/amnh/HackTheSolarSystem/wiki/The-Spots-of-Jupiter)
+* [**The Storms of Jupiter**](https://github.com/amnh/HackTheSolarSystem/wiki/The-Storms-of-Jupiter)
 * [**The Hidden Face of Venus**](https://github.com/amnh/HackTheSolarSystem/wiki/The-Hidden-Face-of-Venus)
 * [**The Women of Space Science**](https://github.com/amnh/HackTheSolarSystem/wiki/The-Women-of-Space-Science)
 * [**Teach the Solar System**](https://github.com/amnh/HackTheSolarSystem/wiki/Teach-the-Solar-System)
