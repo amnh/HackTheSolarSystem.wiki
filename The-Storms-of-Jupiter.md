@@ -47,7 +47,8 @@ Some possible solutions could include:
 * Equatorial radius Jupiter 71492 ± 4 km
 * Equatorial radius Jupiter 66854 ± 10 km
 * 
-* [Fluid dynamics package for Blender and tutorial] (docs.blender.org/manual/en/latest/physics/fluid/types/domain.html and docs.blender.org/manual/en/latest/physics/fluid/types/domain.html)
+* [Fluid dynamics package for Blender] (https://docs.blender.org/manual/en/latest/physics/fluid/types/domain.html)
+* [A tutorial for the fluid dynamics package] (https://www.pluralsight.com/blog/tutorials/setting-first-blender-fluid-simulation)
 
 
 ### Datasets
