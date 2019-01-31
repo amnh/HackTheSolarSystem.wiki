@@ -48,12 +48,23 @@ Some possible solutions could include:
 * NASAview tool (https://pds.nasa.gov/tools/about/pds3-tools/nasa-view.shtml): Tool to open a wide variety of IMG files. Example: Unzip coiss_1008.tar.gz.part, drag files from coiss_1008 > data > any of the folders > load one of the lbl files into NASAview with File - Open Object and selecting the desired .lbl file
 
 * Equatorial radius Jupiter 71492 ± 4 km
+
 * Equatorial radius Jupiter 66854 ± 10 km
+
 * 
+
 * [Fluid dynamics package for Blender] (https://docs.blender.org/manual/en/latest/physics/fluid/types/domain.html)
+
 * [A tutorial for the fluid dynamics package] (https://www.pluralsight.com/blog/tutorials/setting-first-blender-fluid-simulation)
 
+* [NASA open source for image statistics] (https://www-mipl.jpl.nasa.gov/vicar_open.html)
+
 * [Publication by Vasavada and Showman (2005) which provides an excellent summary of vortex dynamics and plausible values of the metrics you will obtain] (https://www.lpl.arizona.edu/~showman/publications/vasavada-showman-2005.pdf)
+
+* [Publication by Hueso et al. (2002) on statistics of a modeled large sale storm in Jupiter] (https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2001JE001839)
+
+* [Publication by Sánchez-Lavega et al. (2008) on a strong jet from a planetary-scale
+disturbance driven by storms in Jupiter] (https://www.nature.com/articles/nature06533.pdf)
 
 
 ### Datasets
@@ -64,6 +75,7 @@ Some possible solutions could include:
 
 * [Juno processed imaging of Jupiter](https://www.missionjuno.swri.edu): Imagery from NASA JPL. Includes the 'dolphin' in the clouds between 32 S and 59 S, Perijove 17 polar orbit on Dec 21st 2018, a closer look at a southern cloud, a north equatorial cloud at 14N on Oct 29th 2018.
 
+* [Juno infrared imaging of Jupiter] (https://www.jpl.nasa.gov/spaceimages/si_search.php?instrument=Jovian+Infrared+Auroral+Mapper+%28JIRAM%29): Imagery from NASA JPL. Includes simultaneous imager and spectrometer images, that can be processed in Matlab and IDL as per Adriani et al. (2018, Nature)
 ---
 
 > #### Challenge owner: [David Lindo](https://github.com/amnh/HackTheSolarSystem/wiki/David-Lindo)
