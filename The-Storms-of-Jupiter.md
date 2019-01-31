@@ -2,7 +2,7 @@
 
 ## Background
 
-The planet Jupiter, or the father of the sky, is one of the gas giants in our solar system. A planet which may have no solid core whatsoever, Jupiter is the fifth planet from the Sun, and orbits about 778 million kilometers or 5.2 Astronomical Units (AU) from it (Earth is one AU from the Sun). Jupiter spins much faster than the Earth, with a rotational period of about 10 hours; and with a tilted axis of a mere 5 degrees, it spins nearly upright and thus has no seasons the way Earth and other planets do. Jupiter's fast rotation creates strong jet streams, separating its atmospheric clouds into dark belts and bright zones across long stretches.
+The planet Jupiter, or the father of the sky, is one of the gas giants in our solar system. A planet which may have no solid core whatsoever, Jupiter is the fifth planet from the Sun, and orbits about 778 million kilometers or 5.2 Astronomical Units (AU) from it (Earth is one AU from the Sun). Jupiter spins much faster than the Earth, with a rotational period of about 10 hours; and with a tilted axis of a mere 5 degrees, it spins nearly upright and thus has no seasons the way Earth and other planets do. Jupiter's fast rotation creates strong jet streams, separating its atmospheric clouds into dark belts and bright zones across long stretches. The several bands you can observe at different latitudes result in turbulence and storms along their interacting boundaries; similar in shape to the atmospheric storms and ocean eddies we see on Planet Earth.
 
 Jupiter's tapestry of colorful cloud bands, swirls, and spots are comprised of cold, windy clouds of ammonia and water, floating in an atmosphere comprised mostly of hydrogen and helium. The gas planet likely has three distinct cloud layers in its "skies" that, taken together, span about 71 kilometers vertically. The top cloud is probably made of ammonia ice, while the middle layer is likely made of ammonium hydrosulfide crystals. The innermost layer may be made of water ice and vapor. The vivid colors you see in thick bands across Jupiter may be plumes of sulfur and phosphorus-containing gases rising from the planet's warmer interior.
 
@@ -15,13 +15,18 @@ With no solid surface to slow them down through shear, Jupiter's storms (seen as
 
 ## Solutions
 
-In today's day and age, there are so many images available of Jupiter. Most recently, [NASA's Space Probe Juno](https://www.nasa.gov/mission_pages/juno/main/index.html) was able to take fascinating images of its continuously changing gas features, primarily its storms. These storms take the form of an eddy in the atmosphere; eddies on Earth, which are associated with water currents, have been continuously studied and much is known about their movements and qualities. However, the eddies appearing on Jupiter are much more unfamiliar and mysterious.
+In today's day and age, there are so many images available of Jupiter. Most recently, [NASA's Space Probe Juno](https://www.nasa.gov/mission_pages/juno/main/index.html) was able to take fascinating images of its continuously changing gas features, primarily its storms. These storms take the form of an eddy in the atmosphere; eddies on Earth, which are associated with water currents, have been continuously studied and much is known about their motion and properties. However, the eddies appearing on Jupiter are much more unfamiliar and mysterious.
 
-From what satellites and probes have been able to capture, Jupiter's storm eddies are extremely violent, and have very fast translational and rotational speeds. Additionally, the different eddies form close to each other and they are often times very long lasting. Studying the eddies has posed quite an issue because spacecrafts and satellites are not always able to send images of the same eddies over short intervals of time. However there are so many remote sensing images now available of the various eddies that we hope that by using some great new and innovative technologies we may be able to analyze the storms and determine their next moves.
+From what satellites and probes have been able to capture, Jupiter's storm eddies are extremely violent, and have very fast translational and rotational speeds. Additionally, the different eddies form close to each other and they are often times very long lasting. Studying the eddies has posed quite an issue because spacecrafts and satellites are not always able to send images of the same eddies over short intervals of time. However there are so many remote sensing images now available of the various eddies that we hope that by using some great new and innovative technologies we may be able to provide:
+
+1) Basic metrics of the storms such as location, time, date, diameter, rotation speed, propagation speed, eddy nonlinearity (swirl speed/propagation speed), age, and lifetime.
+
+2) Prediction of the pathway of the storm based on consecutive available imagery and machine learning
+
 
 Some possible solutions could include:
 
-* _**Eddy statistics tool measuring important data.**_ (e.g. translational speed, rotational speed, radius, lifetime, etc).
+* _**Eddy statistics tool measuring important data.**_ (e.g. propagation speed, rotation speed, radius, lifetime, etc).
 
 * _**Eddy prognosticator tool predicting/simulating the path of an eddy.**_ 
 
@@ -37,11 +42,17 @@ Some possible solutions could include:
 
 * [Seán Doran's Twitter account](https://twitter.com/_TheSeaning): Citizen scientist Seán Doran does a great deal of image processing and posts it online.
 
+Equatorial radius Jupiter 71492 ± 4 km
+Equatorial radius Jupiter 66854 ± 10 km
+
+
 ### Datasets
 
 * [Cassini raw imaging of Jupiter](https://pds-imaging.jpl.nasa.gov/volumes/iss.html#casEVJ): Imagery from the Planetary Data System at JPL.
 
 * [Juno raw imaging of Jupiter](https://pds-imaging.jpl.nasa.gov/volumes/juno.html): Imagery from the Planetary Data System at JPL.
+
+* [Juno processed images, including the 'dolphin' in the clouds between 32 S and 59 S, Perijove 17 polar orbit of Dec 21st 2018, a closer look at a southern cloud, a north equatorial cloud at 14N Oct 29th 2018] (https://www.missionjuno.swri.edu): Imagery from NASA JPL
 
 ---
 
