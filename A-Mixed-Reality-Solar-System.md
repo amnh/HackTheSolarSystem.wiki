@@ -6,8 +6,8 @@ The Science Visualization Group at AMNH (SVG - formerly known as Science Bulleti
 
 SVG is collaborating with educators from the Museum's Education department on this challenge in order to explore the implementation of so-called "mixed reality" experiences. As the toolkits for virtual and augmented reality has been developing, museums and institutions of all kinds have been experimenting with these burgeoning technologies to see what advantages and disadvantages they confer. Museums especially have their own unique constraints, as they must strike a balance between providing a captivating user experience and communicating vital information - all while maintaining scientific accuracy!
 
-![]()
-_** **_
+![](https://github.com/amnh/HackTheSolarSystem/blob/master/images/Augmented-reality.jpg)
+_**An example of multi-user mixed reality.**_
 
 Mixed reality prototypes and other types of interactive projects are being made at the Museum, but SVG would like to see what ideas your team has when it comes to creating multi-user interactive experiences and suggesting how they would be used in an educational capacity. One consideration that immediately comes to mind is **peer learning** - it has been shown that learning and sharing information with peers is a great way to attain educational goals, especially among younger students. A multi-user mixed reality experience could enable peer learning by giving the users different pieces of information that they have to communicate to others and require all users to work together to achieve goals.
 
