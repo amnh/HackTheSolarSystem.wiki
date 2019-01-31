@@ -1,4 +1,4 @@
-> #### Create Software Tools That Help Us Understand Jupiter's Atmospheric Flow.
+> #### Create Software Tools That Help Us Predict and Quantify Jupiter's Atmospheric Flow.
 
 ## Background
 
@@ -9,7 +9,7 @@ Jupiter's tapestry of colorful cloud bands, swirls, and spots are comprised of c
 ![](https://github.com/amnh/HackTheSolarSystem/blob/master/images/DwRPK6rUYAAweNZ.jpg)
 _**A view of "The Dolphin of Jupiter" from the Juno spacecraft imaging at perijove (nearest planetary center), processed by Kevin M. Gill**_
 
-With no solid surface to slow them down through shear, Jupiter's storms (seen as "spots") can persist for many years. Stormy Jupiter is swept by over a dozen prevailing winds, some reaching up to 539 kilometers per hour at the equator. The Great Red Spot, a swirling oval of clouds twice as wide as Earth, has been observed on the giant planet for more than 300 years. More recently, three smaller ovals merged to form the Little Red Spot, about half the size of its larger cousin. Scientists do not yet know if these ovals and planet-circling bands are shallow or deeply rooted to the interior.
+With no solid surface to slow them down through shear, Jupiter's storms (seen as "spots") can persist for many years. Stormy Jupiter is swept by over a dozen prevailing winds, some reaching up to 540 km/h at the equator, 60 times more than the maximum speed of the Gulf Stream (9 km/h), and almost doubling the highest winds of Hurricane Maria (280 km/h). The Great Red Spot, a swirling oval of clouds twice as wide as Earth, has been observed on the giant planet for more than 300 years. Interestingly, three smaller ovals have recently merged to form the Little Red Spot, about half the size of its larger cousin. Scientists do not yet know if these ovals and planet-circling bands are shallow or deeply rooted to the interior.
 
 ---
 
