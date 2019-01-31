@@ -55,7 +55,7 @@ Some possible solutions could include:
 
 * [Juno raw imaging of Jupiter](https://pds-imaging.jpl.nasa.gov/volumes/juno.html): Imagery from the Planetary Data System at JPL.
 
-* [Juno processed imaging of Jupiter](https://www.missionjuno.swri.edu): Imagery from NASA JPL. Includes the 'dolphin' in the clouds between 32 S and 59 S, Perijove 17 polar orbit of Dec 21st 2018, a closer look at a southern cloud, a north equatorial cloud at 14N Oct 29th 2018
+* [Juno processed imaging of Jupiter](https://www.missionjuno.swri.edu): Imagery from NASA JPL. Includes the 'dolphin' in the clouds between 32 S and 59 S, Perijove 17 polar orbit on Dec 21st 2018, a closer look at a southern cloud, a north equatorial cloud at 14N on Oct 29th 2018.
 
 ---
 
