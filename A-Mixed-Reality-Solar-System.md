@@ -28,7 +28,7 @@ _**This image combines a photograph of Los Angeles with comet 67P Churyumov-Gera
 
 ## Solutions
 
-SVG has a model of the solar system in Unity that could be used in your solution. You are free to work with whatever libraries or technologies you like to create your prototype experience, keeping in mind that the most key aspect is that _**it must be a multi-user experience in some way**_. We are primarily looking for solutions based on interaction between multiple mobile devices, like smartphones.
+SVG has a model of the solar system in Unity that could be used in your solution. You are free to work with whatever libraries or technologies you like to create your prototype experience, keeping in mind that the most key aspect is that _**it must be a multi-user experience in some way**_. We are primarily looking for solutions based on interaction between multiple mobile devices, like smartphones. Consider: how will bluetooth figure in? There are a vast array of bluetooth beacons all around the Museum, mostly used by the AMNH Explorer app for location detection. What about geolocation generally, how could that be a part of this experience?
 
 You may find some resources or projects from the first AMNH hackathon, [Hack The Universe](https://github.com/amnh/HackTheUniverse/wiki), to be useful. Here are a few challenges of interest - you can find past projects linked at each page below:
 * [Solar System Scale](https://github.com/amnh/HackTheUniverse/wiki/Solar-System-Scale)
