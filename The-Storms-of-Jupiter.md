@@ -42,11 +42,12 @@ Some possible solutions could include:
 
 * [Seán Doran's Twitter account](https://twitter.com/_TheSeaning): Citizen scientist Seán Doran does a great deal of image processing and posts it online.
 
-* NASAview (https://pds.nasa.gov/tools/about/pds3-tools/nasa-view.shtml): Tool to open a wide variety of IMG files. Example: Unzip coiss_1008.tar.gz.part, drag files from coiss_1008 > data > any of the folders > load one of the lbl files into NASAview with File - Open Object and selecting the desired .lbl file
+* NASAview tool (https://pds.nasa.gov/tools/about/pds3-tools/nasa-view.shtml): Tool to open a wide variety of IMG files. Example: Unzip coiss_1008.tar.gz.part, drag files from coiss_1008 > data > any of the folders > load one of the lbl files into NASAview with File - Open Object and selecting the desired .lbl file
 
 * Equatorial radius Jupiter 71492 ± 4 km
 * Equatorial radius Jupiter 66854 ± 10 km
-*
+* 
+* [Fluid dynamics package for Blender and tutorial] (docs.blender.org/manual/en/latest/physics/fluid/types/domain.html and docs.blender.org/manual/en/latest/physics/fluid/types/domain.html)
 
 
 ### Datasets
@@ -60,4 +61,4 @@ Some possible solutions could include:
 ---
 
 > #### Challenge owner: [David Lindo](https://github.com/amnh/HackTheSolarSystem/wiki/David-Lindo)
-> #### Challenge collaborator: Serena DiLeonardo and Andreas Antoniades
+> #### Challenge contributors: Serena DiLeonardo and Andreas Antoniades
