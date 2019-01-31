@@ -2,7 +2,7 @@
 
 ## Background
 
-Venus is a dim and scorched world of intense heat and volcanism, with temperatures hot enough to melt lead. Similar in structure and size to Earth, Venus spins slowly in the opposite direction of most planets and has a thick, toxic atmosphere which traps heat in a runaway "greenhouse effect." Radar imagery has given us glimpses through the planet's clouds that reveal its volcanoes and deformed mountains, but the surface of the planet is otherwise hidden from view.
+Venus is a dim and scorched world of intense heat and volcanism, with temperatures hot enough to melt lead. Similar in structure and size to Earth, Venus spins slowly in the opposite direction of most planets; on Venus, the sun rises in the West and sets in the East, and one day lasts 243 Earth days! The planet has a thick, toxic atmosphere which traps heat in a runaway "greenhouse effect" and makes it nearly impossible to observe its hidden surface features. Radar imagery has given us glimpses through the planet's clouds that reveal its volcanoes and deformed mountains.
 
 Left and right facing [synthetic-aperture radar (SAR)](https://en.wikipedia.org/wiki/Synthetic-aperture_radar) images of Venus surface could be combined to produce accurate topographic maps. The open source [NASA Ames Stereo Pipeline](https://ti.arc.nasa.gov/tech/asr/groups/intelligent-robotics/ngt/stereo/) cannot handle radar stereo images. Can we adapt it to do so? This [paper on production of digital elevation models from stereo](https://www.sciencedirect.com/science/article/abs/pii/S0924271616300107) may be helpful!
 
