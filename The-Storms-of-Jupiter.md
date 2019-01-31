@@ -60,3 +60,4 @@ Some possible solutions could include:
 ---
 
 > #### Challenge owner: [David Lindo](https://github.com/amnh/HackTheSolarSystem/wiki/David-Lindo)
+> #### Challenge collaborator: [Serena DiLeonardo and Andreas Antoniades]
