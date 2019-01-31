@@ -50,6 +50,8 @@ Some possible solutions could include:
 * [Fluid dynamics package for Blender] (https://docs.blender.org/manual/en/latest/physics/fluid/types/domain.html)
 * [A tutorial for the fluid dynamics package] (https://www.pluralsight.com/blog/tutorials/setting-first-blender-fluid-simulation)
 
+* [Publication by Vasavada and Showman (2005) which provides an excellent summary of vortex dynamics and plausible values of the metrics you will obtain] (https://www.lpl.arizona.edu/~showman/publications/vasavada-showman-2005.pdf)
+
 
 ### Datasets
 
