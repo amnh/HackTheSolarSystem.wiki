@@ -9,7 +9,7 @@ Jupiter's tapestry of colorful cloud bands, swirls, and spots (vortices and stor
 ![](https://github.com/amnh/HackTheSolarSystem/blob/master/images/DwRPK6rUYAAweNZ.jpg)
 _**A view of "The Dolphin of Jupiter" from the Juno spacecraft imaging at perijove (nearest planetary center), processed by Kevin M. Gill**_
 
-With no solid surface to slow them down through shear, Jupiter's vortices and storms can persist for many years. Stormy Jupiter is swept by over a dozen prevailing winds, some reaching up to 540 km/h at the equator, 60 times more than the maximum speed of the Gulf Stream (9 km/h), and almost doubling the highest winds of Hurricane Maria (280 km/h). The Great Red Spot, a swirling oval of clouds twice as wide as Earth, has been observed on the giant planet for more than 300 years. Interestingly, three smaller ovals have recently merged to form the Little Red Spot, about half the size of its larger cousin. Scientists do not yet know if these ovals and planet-circling bands are shallow or deeply rooted to the interior.
+With no solid surface to slow them down through shear, Jupiter's vortices and storms can persist for many years. Stormy Jupiter is swept by over a dozen prevailing winds, some reaching up to 540 km/h at the equator, 60 times more than the maximum speed of the Gulf Stream (9 km/h), and almost doubling the highest winds of Hurricane Maria (280 km/h). The Great Red Spot, a swirling oval of clouds twice as wide as Earth, has been observed on the giant planet for more than 300 years. Interestingly, three smaller ovals have recently merged to form the Red Spot Jr., about half the size of its larger cousin. Scientists do not yet know if these ovals and planet-circling bands are shallow or deeply rooted to the interior.
 
 ---
 
@@ -20,6 +20,10 @@ In today's day and age, there are so many images available of Jupiter. Most rece
 From what satellites and probes have been able to capture, Jupiter's storm eddies are extremely violent, and have very fast translational and rotational speeds. Additionally, the different eddies form close to each other and they are often times very long lasting. Studying the eddies has posed quite an issue because spacecrafts and satellites are not always able to send images of the same eddies over short intervals of time. However there are so many remote sensing images now available of the various eddies that we hope that by using some great new and innovative technologies we may be able to provide:
 
 1) Basic metrics of the storms such as location, time, date, diameter, direction of rotation (CW or ACW), rotation speed, propagation speed, eddy nonlinearity (swirl speed/propagation speed), age, lifetime, and lightning statistics (when spot is a storm).
+
+![](https://github.com/amnh/HackTheSolarSystem/blob/master/images/lindo_coordinates.jpg)
+_**Map of the South Temperate Belt Disturbance and Red Spot Jr.
+based on Hubble Space Telescope on April 17, 2018., by Iñurrigarro et al (2018)**_
 
 
 2) Prediction of the pathway of the spots based on consecutive available imagery and machine learning.
