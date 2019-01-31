@@ -6,8 +6,8 @@ The Science Visualization Group at AMNH (SVG - formerly known as Science Bulleti
 
 SVG is collaborating with educators from the Museum's Education department on this challenge in order to explore the implementation of so-called "mixed reality" experiences. As the toolkits for virtual and augmented reality has been developing, museums and institutions of all kinds have been experimenting with these burgeoning technologies to see what advantages and disadvantages they confer. Museums especially have their own unique constraints, as they must strike a balance between providing a captivating user experience and communicating vital information - all while maintaining scientific accuracy!
 
-![](https://github.com/amnh/HackTheSolarSystem/blob/master/images/touchtable.jpeg)
-_**A touchtable like the one pictured here could display a simulation of the solar system and interface with an MR system**_
+![]()
+_** **_
 
 Mixed reality prototypes and other types of interactive projects are being made at the Museum, but SVG would like to see what ideas your team has when it comes to creating multi-user interactive experiences and suggesting how they would be used in an educational capacity. One consideration that immediately comes to mind is **peer learning** - it has been shown that learning and sharing information with peers is a great way to attain educational goals, especially among younger students. A multi-user mixed reality experience could enable peer learning by giving the users different pieces of information that they have to communicate to others and require all users to work together to achieve goals.
 
@@ -28,7 +28,7 @@ _**This image combines a photograph of Los Angeles with comet 67P Churyumov-Gera
 
 ## Solutions
 
-SVG has a model of the solar system in Unity that could be used in your solution. You are free to work with whatever libraries or technologies you like to create your prototype experience, keeping in mind that the most key aspect is that _**it must be a multi-user experience in some way**_. Depending on the type of solutions you would like to try to implement, SVG may also make other platforms available to you to integrate with - specifically a touchtable device, or a HoloPlayer One display.
+SVG has a model of the solar system in Unity that could be used in your solution. You are free to work with whatever libraries or technologies you like to create your prototype experience, keeping in mind that the most key aspect is that _**it must be a multi-user experience in some way**_. We are primarily looking for solutions based on interaction between multiple mobile devices, like smartphones.
 
 You may find some resources or projects from the first AMNH hackathon, [Hack The Universe](https://github.com/amnh/HackTheUniverse/wiki), to be useful. Here are a few challenges of interest - you can find past projects linked at each page below:
 * [Solar System Scale](https://github.com/amnh/HackTheUniverse/wiki/Solar-System-Scale)
@@ -37,8 +37,6 @@ You may find some resources or projects from the first AMNH hackathon, [Hack The
 * [Hall of the Universe Tour](https://github.com/amnh/HackTheUniverse/wiki/Hall-of-the-Universe-Tour)
 
 Some possible solutions might be:
-
-* _**MR integration with other display devices.**_ SVG has access to a HoloPlayer One and a touchtable that could be used to display various aspects of a multi-user mixed reality experience. What can you do to integrate these interactive displays with other mixed reality device interfaces? Something like showing 2D codes that translate into 3D objects? You tell us!
 
 * _**"Angry birds" in the solar system.**_ Can you create some kind of "gravity assist" interactive experience where multiple users have to work together towards a particular goal? Something like a mission simulation where you have to launch a craft and use gravitational fields to get to a certain location? What if different users could act as different systems or instruments on the spacecraft, receiving different information they have to share with each other?
 
