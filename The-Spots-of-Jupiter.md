@@ -47,11 +47,7 @@ Some possible solutions could include:
 
 * NASAview tool (https://pds.nasa.gov/tools/about/pds3-tools/nasa-view.shtml): Tool to open a wide variety of IMG files. Example: Unzip coiss_1008.tar.gz.part, drag files from coiss_1008 > data > any of the folders > load one of the lbl files into NASAview with File - Open Object and selecting the desired .lbl file
 
-* Equatorial radius Jupiter 71492 ± 4 km
-
-* Equatorial radius Jupiter 66854 ± 10 km
-
-* 
+* [Jupiter fact sheet] (https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html)
 
 * [Fluid dynamics package for Blender] (https://docs.blender.org/manual/en/latest/physics/fluid/types/domain.html)
 
