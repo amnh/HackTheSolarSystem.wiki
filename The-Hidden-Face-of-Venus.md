@@ -4,12 +4,14 @@
 
 Venus is a dim and scorched world of intense heat and volcanism, with temperatures hot enough to melt lead. Similar in structure and size to Earth, Venus spins slowly in the opposite direction of most planets; on Venus, the sun rises in the West and sets in the East, and one day lasts 243 Earth days! The planet has a thick, toxic atmosphere which traps heat in a runaway "greenhouse effect" and makes it nearly impossible to observe its hidden surface features. 
 
-The Magellan spacecraft, named after the sixteenth-century Portuguese-born explorer whose expedition first circumnavigated the Earth, was launched May 4, 1989, and arrived at Venus on August 10, 1990. Magellan's solid rocket motor placed it into a near-polar elliptical orbit around the planet. During the first 8-month mapping cycle around Venus, Magellan collected radar images of 84 percent of the planet's surface, with resolution 10 times better than that of the earlier Soviet Venera 15 and 16 missions. Altimetry and radiometry measurements were also made, yielding information about the surface topography and electrical characteristics. Magellan's radar imagery gave us glimpses through the planet's clouds that reveal its volcanoes and deformed mountains; and in recent years, Earth-based radar systems have filled in all the gaps that Magellan didn't catch on its mission.
-
-Left and right facing [synthetic-aperture radar (SAR)](https://en.wikipedia.org/wiki/Synthetic-aperture_radar) images of Venus surface could be combined to produce accurate topographic maps. The open source [NASA Ames Stereo Pipeline](https://ti.arc.nasa.gov/tech/asr/groups/intelligent-robotics/ngt/stereo/) cannot handle radar stereo images. Can we adapt it to do so? This [paper on production of digital elevation models from stereo](https://www.sciencedirect.com/science/article/abs/pii/S0924271616300107) may be helpful!
+The [Magellan spacecraft](https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1989-033B), named after the sixteenth-century Portuguese-born explorer whose expedition first circumnavigated the Earth, was launched May 4, 1989, and arrived at Venus on August 10, 1990. Magellan's solid rocket motor placed it into a near-polar elliptical orbit around the planet. During the first 8-month mapping cycle around Venus, Magellan collected radar images of 84 percent of the planet's surface, with resolution 10 times better than that of the earlier Soviet Venera 15 and 16 missions.
 
 ![](https://github.com/amnh/HackTheSolarSystem/blob/master/images/terrain-of-venus-hero-2460x1384_wideexact_2460.jpg)
 _**A Venus surface image produced by the JPL Multimission Image Processing Laboratory by Eric De Jong, Jeff Hall, Myche McAuley, and Randy Kirk of the United States Geological Survey, and is a single frame from a movie released at a Magellan news conference.**_
+
+Altimetry and radiometry measurements were also made, yielding information about the surface topography and electrical characteristics. Magellan's [synthetic-aperture radar (SAR)](https://en.wikipedia.org/wiki/Synthetic-aperture_radar) imagery gave us glimpses through the planet's clouds that reveal its volcanoes and deformed mountains; and in recent years, Earth-based radar systems have filled in all the gaps that Magellan didn't catch on its mission.
+
+Left and right facing radar images of Venus surface could be combined to produce accurate topographic maps. The open source [NASA Ames Stereo Pipeline](https://ti.arc.nasa.gov/tech/asr/groups/intelligent-robotics/ngt/stereo/) cannot handle radar stereo images. Can we adapt it to do so, create Digital Elevation Maps, and put them into OpenSpace? This [paper on production of digital elevation models from stereo](https://www.sciencedirect.com/science/article/abs/pii/S0924271616300107) may be helpful!
 
 ### What Is [OpenSpace](http://openspaceproject.com/)?
 
@@ -42,8 +44,6 @@ Here are the possible solution paths we would like to take:
 ## Resources
 
 * [MAGELLAN TO VENUS - NASA documentary](https://www.youtube.com/watch?v=fWbKRuKZ6MM): An awesome 4 minute video from 1990 about Magellan.
-
-* [Magellan mission details from NASA Space Science Data Coordinated Archive](https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1989-033B)
 
 * [Guide to Magellan Image Interpretation](https://history.nasa.gov/JPL-93-24/contents.htm): Chapter 5 may be especially useful, with equations relevant to radar imaging of geologic surfaces.
 
