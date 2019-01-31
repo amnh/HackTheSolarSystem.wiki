@@ -21,6 +21,7 @@ From what satellites and probes have been able to capture, Jupiter's storm eddie
 
 1) Basic metrics of the storms such as location, time, date, diameter, direction of rotation (CW or ACW), rotation speed, propagation speed, eddy nonlinearity (swirl speed/propagation speed), age, lifetime, and lightning statistics (when spot is a storm).
 
+
 2) Prediction of the pathway of the spots based on consecutive available imagery and machine learning.
 
 
