@@ -19,7 +19,7 @@ In today's day and age, there are so many images available of Jupiter. Most rece
 
 From what satellites and probes have been able to capture, Jupiter's storm eddies are extremely violent, and have very fast translational and rotational speeds. Additionally, the different eddies form close to each other and they are often times very long lasting. Studying the eddies has posed quite an issue because spacecrafts and satellites are not always able to send images of the same eddies over short intervals of time. However there are so many remote sensing images now available of the various eddies that we hope that by using some great new and innovative technologies we may be able to provide:
 
-1) Basic metrics of the storms such as location, time, date, diameter, rotation speed, propagation speed, eddy nonlinearity (swirl speed/propagation speed), age, and lifetime.
+1) Basic metrics of the storms such as location, time, date, diameter, direction of rotation (CW or ACW), rotation speed, propagation speed, eddy nonlinearity (swirl speed/propagation speed), age, and lifetime.
 
 2) Prediction of the pathway of the storm based on consecutive available imagery and machine learning
 
@@ -42,8 +42,11 @@ Some possible solutions could include:
 
 * [Seán Doran's Twitter account](https://twitter.com/_TheSeaning): Citizen scientist Seán Doran does a great deal of image processing and posts it online.
 
-Equatorial radius Jupiter 71492 ± 4 km
-Equatorial radius Jupiter 66854 ± 10 km
+* NASAview (https://pds.nasa.gov/tools/about/pds3-tools/nasa-view.shtml): Tool to open a wide variety of IMG files. Example: Unzip coiss_1008.tar.gz.part, drag files from coiss_1008 > data > any of the folders > load one of the lbl files into NASAview with File - Open Object and selecting the desired .lbl file
+
+* Equatorial radius Jupiter 71492 ± 4 km
+* Equatorial radius Jupiter 66854 ± 10 km
+*
 
 
 ### Datasets
@@ -52,7 +55,7 @@ Equatorial radius Jupiter 66854 ± 10 km
 
 * [Juno raw imaging of Jupiter](https://pds-imaging.jpl.nasa.gov/volumes/juno.html): Imagery from the Planetary Data System at JPL.
 
-* [Juno processed images, including the 'dolphin' in the clouds between 32 S and 59 S, Perijove 17 polar orbit of Dec 21st 2018, a closer look at a southern cloud, a north equatorial cloud at 14N Oct 29th 2018] (https://www.missionjuno.swri.edu): Imagery from NASA JPL
+* [Juno processed images including the 'dolphin' in the clouds between 32 S and 59 S, Perijove 17 polar orbit of Dec 21st 2018, a closer look at a southern cloud, a north equatorial cloud at 14N Oct 29th 2018] (https://www.missionjuno.swri.edu): Imagery from NASA JPL
 
 ---
 
