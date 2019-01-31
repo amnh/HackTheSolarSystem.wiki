@@ -9,7 +9,7 @@ The study of the terrestrial geology of the Earth (our home in the solar system)
 The crust and upper mantle of a planet is referred to as its lithosphere, and the Earth's lithosphere has seven or eight major plates, and many minor plates. Interactions between the plates can cause earthquakes, volcanism, mountain formation, or oceanic trench formation along their faults (the boundaries between plates). At the points on Earth where subduction occurs, the portion of the crust moving beneath the other plate is always oceanic while the other may or may not be oceanic, and these areas experience a high rate of earthquakes and volcanism. Of course it would be difficult to study active subduction zones in the depths of an ocean or below actively volcanic areas - but this is where [ophiolites](https://en.wikipedia.org/wiki/Ophiolite) come in! An ophiolite is a section of lithosphere which has been uplifted above sea level and exposed on top of other crustal rocks. Essentially, an ancient ocean floor is raised to the surface, and effectively gives us a window that views directly into Earth's past with geology that we can analyze.
 
 ![](https://github.com/amnh/HackTheSolarSystem/blob/master/images/Geology-of-Oman-showing-Semail-ophiolite-in-pink-12.jpg)
-_**Image of Semail Ophiolite taken from "Thermal and Transport Properties of Mafic and Ultramafic Rocks of Oman Ophiolite", Nov 2016, S. ArafinRam, N. Singh - https://www.researchgate.net/publication/316707699/**_
+_**Image of Semail Ophiolite taken from "Thermal and Transport Properties of Mafic and Ultramafic Rocks of Oman Ophiolite", Nov 2016, S. Arafin, R. N. Singh - https://www.researchgate.net/publication/316707699/**_
 
 ### Drilling the [Semail Ophiolite](https://en.wikipedia.org/wiki/Semail_Ophiolite)
 
