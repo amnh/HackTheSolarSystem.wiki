@@ -4,10 +4,10 @@
 
 Venus is a dim and scorched world of intense heat and volcanism, with temperatures hot enough to melt lead. Similar in structure and size to Earth, Venus spins slowly in the opposite direction of most planets and has a thick, toxic atmosphere which traps heat in a runaway "greenhouse effect." Radar imagery has given us glimpses through the planet's clouds that reveal its volcanoes and deformed mountains, but the surface of the planet is otherwise hidden from view.
 
-Left and right facing [synthetic-aperture radar (SAR)](https://en.wikipedia.org/wiki/Synthetic-aperture_radar) images of Venus surface (clouds are opaque to visible light) could be combined to produce accurate topographic maps. The open source [NASA Ames Stereo Pipeline](https://ti.arc.nasa.gov/tech/asr/groups/intelligent-robotics/ngt/stereo/) cannot handle radar stereo images. Can we adapt it to do so? This [paper on production of digital elevation models from stereo](https://www.sciencedirect.com/science/article/abs/pii/S0924271616300107) may be helpful!
+Left and right facing [synthetic-aperture radar (SAR)](https://en.wikipedia.org/wiki/Synthetic-aperture_radar) images of Venus surface could be combined to produce accurate topographic maps. The open source [NASA Ames Stereo Pipeline](https://ti.arc.nasa.gov/tech/asr/groups/intelligent-robotics/ngt/stereo/) cannot handle radar stereo images. Can we adapt it to do so? This [paper on production of digital elevation models from stereo](https://www.sciencedirect.com/science/article/abs/pii/S0924271616300107) may be helpful!
 
 ![](https://github.com/amnh/HackTheSolarSystem/blob/master/images/terrain-of-venus-hero-2460x1384_wideexact_2460.jpg)
-_**A caption**_
+_**A Venus surface image produced by the JPL Multimission Image Processing Laboratory by Eric De Jong, Jeff Hall, Myche McAuley, and Randy Kirk of the United States Geological Survey, and is a single frame from a movie released at a Magellan news conference.**_
 
 ### What Is [OpenSpace](http://openspaceproject.com/)?
 
