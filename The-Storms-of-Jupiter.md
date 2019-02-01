@@ -45,7 +45,9 @@ Some possible solutions could include:
 
 * [Seán Doran's Twitter account](https://twitter.com/_TheSeaning): Citizen scientist Seán Doran does a great deal of image processing and posts it online.
 
-* [NASAview tool](https://pds.nasa.gov/tools/about/pds3-tools/nasa-view.shtml): Tool to open a wide variety of IMG files. Example:
+* [NASAview tool](https://pds.nasa.gov/tools/about/pds3-tools/nasa-view.shtml): Tool to open a wide variety of IMG files. 
+
+Example:
 
     Unzip coiss_1008.tar.gz.part
 
