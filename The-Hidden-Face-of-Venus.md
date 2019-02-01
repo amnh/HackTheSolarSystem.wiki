@@ -33,11 +33,11 @@ Using OpenSpace's globebrowsing module to visualize these data sets, your challe
 
 Here are the possible solution paths we would like to take:
 
-* _**Data Cleansing and Transformation**_: The digitized invertebrate data need a lot of cleanup 
+* _**Adapt the Ames Stereo Pipeline**_: 
 
-* _**Data Cleansing and Transformation**_: The digitized invertebrate data need a lot of cleanup 
+* _**Generate Digital Elevation Maps (DEM) for Venus**_: 
 
-* _**Data Cleansing and Transformation**_: The digitized invertebrate data need a lot of cleanup 
+* _**Load the Venus DEMs into OpenSpace**_: 
 
 ---
 
