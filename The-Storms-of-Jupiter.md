@@ -24,6 +24,7 @@ From what satellites and probes have been able to capture, Jupiter's storm eddie
 2) Prediction of the pathway of the spots based on consecutive available imagery and machine learning.
 
 ![](https://github.com/amnh/HackTheSolarSystem/blob/master/images/lindo_coordinates.jpg)
+
 _**Map of the South Temperate Belt Disturbance and Red Spot Jr. based on Hubble Space Telescope on April 17, 2018., by Iñurrigarro et al (2018)**_
 
 
