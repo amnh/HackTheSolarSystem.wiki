@@ -6,7 +6,7 @@ _**This is an open-ended  challenge. Your project can come in the form of a visu
 
 ## Background
 
-_**Please note: this challenge is exclusively for high school educators and their collaborators.**_
+_**Please note: there will only be one team working on this challenge.**_
 
 One definition of computational thinking (CT) is the conceptual foundation required to solve problems effectively and efficiently (i.e. algorithmically, with or without the assistance of computers) with solutions that are reusable in different contexts. CT can further be broken down into the core elements of decomposition (breaking down a problem into manageable parts), abstraction (data collection, pattern recognition, modeling), algorithms (design logical and ordered instructions for rendering a solution to a problem- parallel, efficient, automated), and debugging. 
 
