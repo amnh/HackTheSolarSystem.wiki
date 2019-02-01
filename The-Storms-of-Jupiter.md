@@ -45,17 +45,17 @@ Some possible solutions could include:
 
 * [Seán Doran's Twitter account](https://twitter.com/_TheSeaning): Citizen scientist Seán Doran does a great deal of image processing and posts it online.
 
-* NASAview tool (https://pds.nasa.gov/tools/about/pds3-tools/nasa-view.shtml): Tool to open a wide variety of IMG files. Example: Unzip coiss_1008.tar.gz.part, drag files from coiss_1008 > data > any of the folders > load one of the lbl files into NASAview with File - Open Object and selecting the desired .lbl file
+* [NASAview tool](https://pds.nasa.gov/tools/about/pds3-tools/nasa-view.shtml): Tool to open a wide variety of IMG files. Example: Unzip coiss_1008.tar.gz.part, drag files from coiss_1008 > data > any of the folders > load one of the lbl files into NASAview with File - Open Object and selecting the desired .lbl file
 
-* [Jupiter fact sheet] (https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html)
+* [Jupiter fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html)
 
-* [Fluid dynamics package for Blender] (https://docs.blender.org/manual/en/latest/physics/fluid/types/domain.html)
+* [Fluid dynamics package for Blender](https://docs.blender.org/manual/en/latest/physics/fluid/types/domain.html)
 
-* [A tutorial for the fluid dynamics package] (https://www.pluralsight.com/blog/tutorials/setting-first-blender-fluid-simulation)
+* [A tutorial for the fluid dynamics package](https://www.pluralsight.com/blog/tutorials/setting-first-blender-fluid-simulation)
 
-* [NASA open source for image statistics] (https://www-mipl.jpl.nasa.gov/vicar_open.html)
+* [NASA open source for image statistics](https://www-mipl.jpl.nasa.gov/vicar_open.html)
 
-* [Publication by Vasavada and Showman (2005) which provides an excellent summary of vortex dynamics and plausible values of the metrics you will obtain] (https://www.lpl.arizona.edu/~showman/publications/vasavada-showman-2005.pdf)
+* [Publication by Vasavada and Showman (2005) which provides an excellent summary of vortex dynamics and plausible values of the metrics you will obtain](https://www.lpl.arizona.edu/~showman/publications/vasavada-showman-2005.pdf)
 
 * [Publication by Hueso et al. (2002) on statistics of a modeled large sale storm in Jupiter] (https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2001JE001839)
 
