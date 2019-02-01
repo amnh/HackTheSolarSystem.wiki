@@ -45,6 +45,8 @@ Here are the possible solution paths we would like to take:
 
 * [MAGELLAN TO VENUS - NASA documentary](https://www.youtube.com/watch?v=fWbKRuKZ6MM): An awesome 4 minute video from 1990 about Magellan.
 
+* [MAGELLAN VENUS - Western Ishtar Regio, JPL CG flyover video (1990/11/16)](https://www.youtube.com/watch?v=6UovGnPYxcs)
+
 * [MAGELLAN VENUS - Western Eistla Regio, JPL CG flyover video (1991/03/05)](https://www.youtube.com/watch?v=AJjQr8Bknoo)
 
 * [MAGELLAN VENUS - Alpha Regio, JPL CG flyover video (1991/05/29)](https://www.youtube.com/watch?v=AxBjIEOGDTQ)
