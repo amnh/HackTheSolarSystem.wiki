@@ -45,6 +45,10 @@ Here are the possible solution paths we would like to take:
 
 * [MAGELLAN TO VENUS - NASA documentary](https://www.youtube.com/watch?v=fWbKRuKZ6MM): An awesome 4 minute video from 1990 about Magellan.
 
+* [MAGELLAN VENUS - Western Eistla Regio, JPL CG flyover (1991/03/05)](https://www.youtube.com/watch?v=AJjQr8Bknoo)
+
+* [MAGELLAN VENUS - Alpha Regio, JPL CG flyover (1991/05/29)](https://www.youtube.com/watch?v=AxBjIEOGDTQ)
+
 * [Guide to Magellan Image Interpretation](https://history.nasa.gov/JPL-93-24/contents.htm): Chapter 5 may be especially useful, with equations relevant to radar imaging of geologic surfaces.
 
 * [Stereo-Mapping of Planet Venus from Magellan SAR Images, A Status Report](http://www.isprs.org/proceedings/XXIX/congress/part4/795_XXIX-part4.pdf): Paper presented at the XVIIth International Society for Photogrammetry and Remote Sensing (ISPRS) Congress, Technical Commission IV: Cartographic and Data Base Applications of Photogrammetry and Machine Vision - August 2-14, 1992, Washington, D.C.
