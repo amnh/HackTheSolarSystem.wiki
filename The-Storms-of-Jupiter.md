@@ -78,7 +78,7 @@ disturbance driven by storms in Jupiter] (https://www.nature.com/articles/nature
 
 * [Juno processed imaging of Jupiter](https://www.missionjuno.swri.edu): Imagery from NASA JPL. Includes the 'dolphin' in the clouds between 32 S and 59 S, Perijove 17 polar orbit on Dec 21st 2018, a closer look at a southern cloud, a north equatorial cloud at 14N on Oct 29th 2018.
 
-* [Juno infrared imaging of Jupiter] (https://www.jpl.nasa.gov/spaceimages/si_search.php?instrument=Jovian+Infrared+Auroral+Mapper+%28JIRAM%29): Imagery from NASA JPL. Includes simultaneous imager and spectrometer images, that can be processed in Matlab and IDL as per Adriani et al. (2018, Nature)
+* [Juno infrared imaging of Jupiter](https://www.jpl.nasa.gov/spaceimages/si_search.php?instrument=Jovian+Infrared+Auroral+Mapper+%28JIRAM%29): Imagery from NASA JPL. Includes simultaneous imager and spectrometer images, that can be processed in Matlab and IDL as per Adriani et al. (2018, Nature)
 ---
 
 > #### Challenge owner: [David Lindo](https://github.com/amnh/HackTheSolarSystem/wiki/David-Lindo)
