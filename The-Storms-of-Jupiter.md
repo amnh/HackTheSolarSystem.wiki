@@ -46,7 +46,11 @@ Some possible solutions could include:
 * [Seán Doran's Twitter account](https://twitter.com/_TheSeaning): Citizen scientist Seán Doran does a great deal of image processing and posts it online.
 
 * [NASAview tool](https://pds.nasa.gov/tools/about/pds3-tools/nasa-view.shtml): Tool to open a wide variety of IMG files. Example:
-    Unzip coiss_1008.tar.gz.part, drag files from coiss_1008 > data > any of the folders > load one of the lbl files into NASAview with File - Open Object and selecting the desired .lbl file
+
+    Unzip coiss_1008.tar.gz.part
+
+Drag files from coiss_1008 > data > any of the folders > load one of the lbl files into NASAview with File - Open Object and selecting the desired .lbl file
+
 
 * [Jupiter fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html)
 
