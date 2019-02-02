@@ -1,5 +1,5 @@
-    Ph.D Candidate Graduate Student, Astronomy, Richard Gilder Graduate School and Columbia University
+    Ph.D. Student, Columbia University and the American Museum of Natural History
 
-_**Marina Gemma**_ is a graduate student at Columbia University Astronomy working as a Ph.D. candidate through the Collaborative Ph.D. graduate training partnership with the Richard Gilder Graduate School at AMNH. Marina is a Richard Gilder Graduate School Graduate Fellow and is advised by Dr. Denton Ebel.
+_**Marina Gemma**_ is a Ph.D. student at Columbia University who does her research in the Department of Earth and Planetary Sciences at the American Museum of Natural History. She studies the spectral characteristics and trace element chemistry of primitive meteorites. Marina is a Richard Gilder Graduate School Graduate Fellow and is advised by Dr. Denton Ebel.
 
-* [Official AMNH page for Marina Gemma](https://www.amnh.org/our-research/richard-gilder-graduate-school/meet-our-phd-students)
+* [Official AMNH page for Marina Gemma](https://www.amnh.org/our-research/staff-directory/marina-gemma)
