@@ -1,6 +1,6 @@
 > #### Tell the Story of a Prominent Female Scientist, Explorer, or Researcher in Earth and Planetary Sciences or Astronomy
 
-Help us tell the world about the prominent female scientists who have chronicled natural history for the museum by creating compelling interactive narratives and visualizations of stories, imagery, and data from AMNH.
+Help us tell the world about the prominent female scientists who have studied physical science, planetary science and astronomy at the museum by creating compelling interactive narratives and visualizations of stories, imagery, and data from AMNH.
 
 _**This is an open-ended  challenge. Your project can come in the form of a visualization, an infographic, or some other type of interactive media on a web page or even a mobile app.**_
 
