@@ -61,7 +61,7 @@ We would like software to be able to interdependently identify mineral phase, gi
 
 Data files for this challenge can be found in [this challenge's challenge directory](https://github.com/amnh/HackTheSolarSystem/tree/master/challenges/meteorite_mineral_mapper) - the naming convention for the image files is as follows:
 
-    [first three letters of meteorite name]-[collection number]-[section number]-[object/subobject]-[date(sometimes)]-[bit depth]_[data set marker from probe]_[element Ka]_[spectrometer number].tif
+    [object name]_[bit depth]_[element].tif
 
 Here are more external links you may find useful:
 
