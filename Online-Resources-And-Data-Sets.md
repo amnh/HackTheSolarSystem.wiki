@@ -11,6 +11,16 @@
 ![Small Bodies of the Solar System](https://github.com/amnh/HackTheSolarSystem/blob/master/images/Small_bodies_of_the_Solar_System_THUMB.jpg)
 _**Infographic showing small bodies to scale by Antonio Ciccolella - [LARGE VERSION](https://github.com/amnh/HackTheSolarSystem/blob/master/images/Small_bodies_of_the_Solar_System.jpg)**_
 
+## IDL programming
+
+* [Beginner's IDL](http://www.stsci.edu/hst/training/events/IDLTopics/SSD981102/IDL_notes1.html)
+* [Official Using IDL home page](https://www.harrisgeospatial.com/docs/using_idl_home.html)
+* [Examples and downloads from the Learn IDL book](http://learnidl.com/downloads/)
+* [AstroBetter IDL Related Tips and Help](http://www.astrobetter.com/wiki/tiki-index.php?page=idl)
+* [Coyote's Guide to IDL](http://www.idlcoyote.com/)
+* [NASA Goddard SFC Astronomy IDL library](https://idlastro.gsfc.nasa.gov/)
+* Free & open versions of IDL: [GNU DL](http://gnudatalanguage.sourceforge.net/) and [Fawlty Language](http://www.flxpert.hu/fl/)
+
 ## Computer Vision / Text Reading Implementations
 
 * [OpenCV](https://docs.opencv.org/master/d9/df8/tutorial_root.html): OpenCV tutorials and resources
