@@ -87,6 +87,7 @@ disturbance driven by storms in Jupiter](https://www.nature.com/articles/nature0
 Searching through raw data will be difficult and will require image processing. However, we do include links to post-processed images through Sean Doran and Kevin Gil in case finding a sequence of the same storm is extremely challenging:
 
 https://www.flickr.com/photos/seandoran/
+
 https://www.flickr.com/photos/kevinmgill/
 
 > #### Challenge owner: [David Lindo](https://github.com/amnh/HackTheSolarSystem/wiki/David-Lindo)
