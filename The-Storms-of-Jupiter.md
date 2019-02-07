@@ -82,5 +82,12 @@ disturbance driven by storms in Jupiter](https://www.nature.com/articles/nature0
 * [Juno infrared imaging of Jupiter](https://www.jpl.nasa.gov/spaceimages/si_search.php?instrument=Jovian+Infrared+Auroral+Mapper+%28JIRAM%29): Imagery from NASA JPL. Includes simultaneous imager and spectrometer images, that can be processed in Matlab and IDL as per Adriani et al. (2018, Nature)
 ---
 
+### Note
+
+Searching through raw data will be difficult and will require image processing. However, we do include links to post-processed images through Sean Doran and Kevin Gil in case finding a sequence of the same storm is extremely challenging:
+
+https://www.flickr.com/photos/seandoran/
+https://www.flickr.com/photos/kevinmgill/
+
 > #### Challenge owner: [David Lindo](https://github.com/amnh/HackTheSolarSystem/wiki/David-Lindo)
 > #### Challenge contributors: Serena DiLeonardo and Andreas Antoniades
