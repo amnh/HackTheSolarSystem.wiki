@@ -37,7 +37,7 @@ These are some of the types of things we hope can be achieved:
 
 1. _**Automatic detection of veins.**_ Veins are quasi-linear features where new minerals fill fractures within rocks. By analyzing how veins cut through each other, we can see how temperature, pressure, fluid volume, and fluid composition change through time.
 
-2. _**Identifying pure minerals and rare phases.**_ May not expect them to be there
+2. _**Identifying pure minerals and rare phases.**_
 
     can we feed in data for xray diffraction, feature matching?
 
@@ -46,6 +46,8 @@ These are some of the types of things we hope can be achieved:
     libraries do not contain every mineral in the cores
 
     IR spectra - 700~ wavelengths
+
+    scalable to 4000+ images
 
 Some possible solutions might be:
 
