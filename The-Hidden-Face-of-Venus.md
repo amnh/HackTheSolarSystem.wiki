@@ -4,7 +4,7 @@
 
 Venus is a dim and scorched world of intense heat and volcanism, with temperatures hot enough to melt lead. Similar in structure and size to Earth, Venus spins slowly in the opposite direction of most planets; on Venus, the sun rises in the West and sets in the East, and one day lasts 243 Earth days! The planet has a thick, toxic atmosphere which traps heat in a runaway "greenhouse effect" and makes it nearly impossible to observe its hidden surface features. 
 
-The [Magellan spacecraft](https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1989-033B), named after the sixteenth-century Portuguese-born explorer whose expedition first circumnavigated the Earth, was launched May 4, 1989, and arrived at Venus on August 10, 1990. Magellan's solid rocket motor placed it into a near-polar elliptical orbit around the planet. During the first 8-month mapping cycle around Venus, Magellan collected radar images of 84 percent of the planet's surface, with resolution 10 times better than that of the earlier Soviet Venera 15 and 16 missions.
+The [Magellan spacecraft](https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1989-033B), named after the sixteenth-century Portuguese-born explorer whose expedition first circumnavigated the Earth, was launched May 4, 1989, and arrived at Venus on August 10, 1990. Magellan's solid rocket motor placed it into a near-polar elliptical orbit around the planet. During the first 8-month [mapping cycle around Venus](https://en.m.wikipedia.org/wiki/Mapping_of_Venus), Magellan collected radar images of 84 percent of the planet's surface, with resolution 10 times better than that of the earlier Soviet Venera 15 and 16 missions.
 
 ![](https://github.com/amnh/HackTheSolarSystem/blob/master/images/terrain-of-venus-hero-2460x1384_wideexact_2460.jpg)
 _**A Venus surface image produced by the JPL Multimission Image Processing Laboratory by Eric De Jong, Jeff Hall, Myche McAuley, and Randy Kirk of the United States Geological Survey, and is a single frame from a movie released at a Magellan news conference.**_
@@ -56,6 +56,14 @@ Here are the possible solution paths we would like to take:
 * [Stereo-Mapping of Planet Venus from Magellan SAR Images, A Status Report](http://www.isprs.org/proceedings/XXIX/congress/part4/795_XXIX-part4.pdf): Paper presented at the XVIIth International Society for Photogrammetry and Remote Sensing (ISPRS) Congress, Technical Commission IV: Cartographic and Data Base Applications of Photogrammetry and Machine Vision - August 2-14, 1992, Washington, D.C.
 
 * [JPL work on F-BIDR stereo image processing](https://www.lpi.usra.edu/vexag/meetings/archive/vexag-16/presentations/Hensley-Magellan.pdf)
+
+* [Robert Herrick's work on stereo radar topographical derivation](http://www2.gi.alaska.edu/~rherrick/stereotopo.html)
+
+* [Fine-Scale Venusian Topography From Magellan Stereo Data (paper)](https://agupubs.onlinelibrary.wiley.com/doi/pdf/10.1029/2012EO120002)
+
+* [The Mix of High-Resolution Imaging and Topography Needed to Answer Key Questions About the History of Venus (abstract)](http://adsabs.harvard.edu/abs/2013AGUFM.P34A..02H)
+
+* [Scripps Institution of Oceanography, UCSD - Google Venus](https://topex.ucsd.edu/venus/index.html)
 
 ### Datasets
 
