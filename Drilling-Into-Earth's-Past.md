@@ -67,9 +67,11 @@ _**Be sure to check the [Online Resources and Data Sets page](https://github.com
 
 ### Datasets
 
-_**SPECIAL NOTE ABOUT DATA: All data for this challenge is located on a hard drive on site at the hackathon. This data is considered unpublished and must not be taken offsite or remain on outside systems after the completion of the hackathon, per the agreement all participants sign and in line with the Code of Conduct for this event.**_
+_**SPECIAL NOTE ABOUT DATA: Most data for this challenge is located on a hard drive on site at the hackathon. This data is considered unpublished and must not be taken offsite or remain on outside systems after the completion of the hackathon, per the agreement all participants sign and in line with the Code of Conduct for this event.**_
 
 The data types are 3D image cubes, .img files with associated headers (.hdr). The library spectra will be either .sli files (with headers) or ASCII. The headers are created by ENVI/IDL with whatever information we put in. Data are stored in BIL format (Band Interleaved by Line). To date IDL has been used to process the images, but a switch to Python is in process; experiments with the Spectral Python (SPy) tools have been shown to be useful, but we are open to any solution.
+
+* [Google Drive link for some files](https://drive.google.com/drive/folders/1C6rKuo-tj34y9ATSUplhpQu2DanFDnMu?usp=sharing): This link contains files related to this challenge that are not posted on GitHub.
 
 ---
 
