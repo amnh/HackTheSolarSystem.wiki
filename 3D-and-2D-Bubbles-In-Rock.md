@@ -65,6 +65,8 @@ _**Be sure to check the [Online Resources and Data Sets page](https://github.com
 
 _**Please note: although the files for this challenge are not yet published, we do not mind if you keep or distribute these files after the hackathon is over. As with all challenges, there will be opportunities for those interested in continuing to work on their projects after the hackathon! **_
 
+* [Papers on the subject](https://github.com/amnh/HackTheSolarSystem/tree/master/challenges/3d_and_2d_bubbles_in_rock): You can find two papers in the challenge directory here on GitHub.
+
 **2D image processing:**
 * [ImageJ2](http://imagej.net/ImageJ2): We think that there are tools in ImageJ (Fiji) that might be useful for some of this work.
 * [FIJI - Fiji Is Just ImageJ](http://fiji.sc/): This version of ImageJ may be easier to get started with, but may also not have the same capabilities as the full toolkit.
