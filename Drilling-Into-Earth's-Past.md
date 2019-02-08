@@ -71,7 +71,6 @@ _**Be sure to check the [Online Resources and Data Sets page](https://github.com
 
 * [Spectroscopy background - USGS chapter](https://speclab.cr.usgs.gov/PAPERS.refl-mrs/refl4.html)
 
-*  
 
 ### Datasets
 
