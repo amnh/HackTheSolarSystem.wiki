@@ -61,8 +61,7 @@ Here is an image of sample 1, outlined by Ana Lobo (yellow lines).
 ## Resources
 _**Be sure to check the [Online Resources and Data Sets page](https://github.com/amnh/HackTheSolarSystem/wiki/Online-Resources-And-Data-Sets) to see if there might be any general purpose code or utilities you might use, especially for computer vision and image processing.**_
 
-* [Challenge repository files](https://github.com/amnh/HackTheSolarSystem/tree/master/challenges/3d_and_2d_bubbles_in_rock): A few publicly available files (unprocessed images, processed images, Adobe Illustrator files, etc.) for the Semarkona meteorite piece are available in this repository.
-* Additional images and files are available for two other meteorites are available on a hard drive. Teams that wish to work on this challenge can ask hackathon organizers for access to the hard drive to copy files locally.
+* [Challenge data files on Google Drive](https://drive.google.com/drive/folders/1_fAGa5JhpQ12m5kjdLRa2G-roak3s16I): A few publicly available files (unprocessed images, processed images, Adobe Illustrator files, etc.) for the Semarkona meteorite piece are available in this repository.
 
 _**Please note: although the files for this challenge are not yet published, we do not mind if you keep or distribute these files after the hackathon is over. As with all challenges, there will be opportunities for those interested in continuing to work on their projects after the hackathon! **_
 
