@@ -37,17 +37,8 @@ These are some of the types of things we hope can be achieved:
 
 1. _**Automatic detection of veins.**_ Veins are quasi-linear features where new minerals fill fractures within rocks. By analyzing how veins cut through each other, we can see how temperature, pressure, fluid volume, and fluid composition change through time.
 
-2. _**Identifying pure minerals and rare phases.**_
+2. _**Identifying pure minerals and rare phases.**_ Dozens of minerals are present in these cores. We have spectra from libraries of many of the pure mineral components, but rocks generally have multiple minerals present. We are seeking better solutions for identifying the minerals present in mixtures, particular when features in the spectra due to absorption of light at particular wavelengths overlap with spectral features of other minerals that may also be present. In addition, there are minerals within the cores that are not in our libraries, but these are important to find and keep track of. The results will help us understand how the rocks have changed through time as fluids of different chemical compositions in different environments reacted with the rocks.
 
-    can we feed in data for xray diffraction, feature matching?
-
-    2 separate detectors, 2 diff sets of wavelengths - this challenge uses data from the shortwave infrared sensor only.
-
-    libraries do not contain every mineral in the cores
-
-    IR spectra - 700~ wavelengths
-
-    scalable to 4000+ images
 
 Some possible solutions might be:
 
