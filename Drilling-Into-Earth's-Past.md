@@ -35,13 +35,13 @@ We have standard spectra of known minerals, and we want associate each pixel in 
 
 These are some of the types of things we hope can be achieved:
 
-1. _**Automatic detection of veins.**_ The  
+1. _**Automatic detection of veins.**_ Veins are quasi-linear features where new minerals fill fractures within rocks. By analyzing how veins cut through each other, we can see how temperature, pressure, fluid volume, and fluid composition change through time.
 
 2. _**Identifying pure minerals and rare phases.**_ May not expect them to be there
 
     can we feed in data for xray diffraction, feature matching?
 
-    2 separate detectors, 2 diff sets of wavelengths
+    2 separate detectors, 2 diff sets of wavelengths - this challenge uses data from the shortwave infrared sensor only.
 
     libraries do not contain every mineral in the cores
 
@@ -49,7 +49,11 @@ These are some of the types of things we hope can be achieved:
 
 Some possible solutions might be:
 
-* _**A trainable computer vision system.**_ A system that
+* _**A trainable computer vision system.**_ A system that uses spectral libraries with pure minerals and results of other analyses (for example, x-ray diffraction) to map minerals
+
+* _**Advanced feature fitting algorithms.**_ 
+
+* _**Clustering algorithms.**_ Can we cluster similar pixels to reduce processing time, target other laboratory analyses, and limit the number of pixels that we need to manually analyze?
 
 * _**A crowdsourcing system.**_ If machine learning isn't an option, can we use crowdsourcing to help detect the features we are looking for?
 
@@ -63,6 +67,8 @@ _**Be sure to check the [Online Resources and Data Sets page](https://github.com
 
 * [Oman Drilling Project Website](http://www.omandrilling.ac.uk/)
 
+* [Spectroscopy background - USGS chapter](https://speclab.cr.usgs.gov/PAPERS.refl-mrs/refl4.html)
+
 *  
 
 ### Datasets
@@ -71,7 +77,7 @@ _**SPECIAL NOTE ABOUT DATA: Most data for this challenge is located on a hard dr
 
 The data types are 3D image cubes, .img files with associated headers (.hdr). The library spectra will be either .sli files (with headers) or ASCII. The headers are created by ENVI/IDL with whatever information we put in. Data are stored in BIL format (Band Interleaved by Line). To date IDL has been used to process the images, but a switch to Python is in process; experiments with the Spectral Python (SPy) tools have been shown to be useful, but we are open to any solution.
 
-* [Google Drive link for some files](https://drive.google.com/drive/folders/1C6rKuo-tj34y9ATSUplhpQu2DanFDnMu?usp=sharing): This link contains files related to this challenge that are not posted on GitHub.
+* [Google Drive link for some files](https://drive.google.com/drive/folders/1C6rKuo-tj34y9ATSUplhpQu2DanFDnMu?usp=sharing): This link contains files related to this challenge that are not posted on GitHub, including documentation for all data files.
 
 ---
 
