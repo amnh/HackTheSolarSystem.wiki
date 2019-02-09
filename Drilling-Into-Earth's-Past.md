@@ -51,7 +51,9 @@ Some possible solutions might be:
 
 * _**A trainable computer vision system.**_ A system that uses spectral libraries with pure minerals and results of other analyses (for example, x-ray diffraction) to map minerals
 
-* _**Advanced feature fitting algorithms.**_ 
+* _**Machine learning to identify and outline veins.**_ 
+
+* _**Advanced feature fitting algorithms.**_ Match absorption features (dips) in reflectance spectra with libraries in a more robust way than existing algorithms. 
 
 * _**Clustering algorithms.**_ Can we cluster similar pixels to reduce processing time, target other laboratory analyses, and limit the number of pixels that we need to manually analyze?
 
