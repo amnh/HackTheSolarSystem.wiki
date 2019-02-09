@@ -69,6 +69,8 @@ _**Be sure to check the [Online Resources and Data Sets page](https://github.com
 
 * [Oman Drilling Project Website](http://www.omandrilling.ac.uk/)
 
+* [QGIS](https://www.qgis.org/en/site/): for opening IMG files.
+
 * [Spectroscopy background - USGS chapter](https://speclab.cr.usgs.gov/PAPERS.refl-mrs/refl4.html)
 
 
