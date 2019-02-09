@@ -31,7 +31,20 @@ These are some of the types of things we hope can be achieved:
 
 1. _**Automatic detection of veins.**_ Veins are quasi-linear features where new minerals fill fractures within rocks. By analyzing how veins cut through each other, we can see how temperature, pressure, fluid volume, and fluid composition change through time.
 
+![](https://github.com/amnh/HackTheSolarSystem/blob/master/images/VeinEx2.jpg)
+
+_**Example of a portion of a core with many veins outlined. The background image is a false color infrared image.**_
+
 2. _**Identifying pure minerals and rare phases.**_ Dozens of minerals are present in these cores. We have spectra from libraries of many of the pure mineral components, but rocks generally have multiple minerals present at a microscopic scale. We are seeking better solutions for identifying the minerals present in each pixel, especially when features in the reflectance spectra due to absorption of light at particular wavelengths overlap with spectral features of other minerals that may also be present. In addition, there are minerals within the cores that are not in our libraries, but these are important to find and keep track of. The results will help us understand how the rocks have changed through time as they have reacted with fluids of different chemical compositions in different environments.
+
+![](https://github.com/amnh/HackTheSolarSystem/blob/master/images/calcite_ex-01.png)
+
+_**Reflectance spectrum of the mineral calcite from the USGS spectral library and an unknown reflectance spectrum. Calcite is a good match for this unknown, based on the similarity in the shapes and positions of dips in the spectra at 2000+ nm. (Minor differences in the strength and shape of features near 1400 and 1900 nm is due to differences in the amount of water trapped within the mineral.)**_
+
+![](https://github.com/amnh/HackTheSolarSystem/blob/master/images/PrehniteExample-01.png)
+
+_**Reflectance spectrum of the mineral prehnite from the CRISM spectral library and an unknown reflectance spectrum. Some of the features and dips within the spectra are at similar wavelength positions to prehnite, but the overall slope is different and there are some differences between the unknown and prehnite spectra. The unknown spectrum likely includes some prehnite as well as one or more other minerals, possibly chlorite.**_
+
 
 
 Some possible solutions might be:
