@@ -29,15 +29,13 @@ _OpenSpace is also funded in part by the Knut & Alice Wallenberg Foundation in S
 
 ## Solutions
 
-Using OpenSpace's globebrowsing module to visualize these data sets, your challenge is to...
+The primary focus of this challenge is to look at the NASA Ames Stereo Pipeline (ASP) and see what can be done with it. The stereo equation with SAR data is different than for optical data and that is potentially an easy problem to fix with the Pipeline. The greater problem is that Magellan was done long before the ISIS software that gets data into the appropriate format for ASP was developed. To do things in ASP with Magellan one would need to figure out how to get the Magellan Full-Resolution Basic Image Data Record (F-BIDR) images, which are in a very strange projection and with a strange header label, into a format suitable for ASP.
 
-Here are the possible solution paths we would like to take:
+[Dr. Robert Herrick](http://www2.gi.alaska.edu/~rherrick/) and his colleagues used mosaicked Magellan data, also known as [FMAPs](https://nssdc.gsfc.nasa.gov/planetary/venusfmaps.html), which introduces its own problems. Working with the BIDRs is challenging, but maybe there is a way to get the FMAP images into ASP?
 
-* _**Adapt the Ames Stereo Pipeline**_: 
+Another possible approach could be to work with the left-right, opposite look SAR data, where Dr. Herrick recommends Mutual Information as a promising technique, rather than cross-correlation, for identifying match points. Adding this as an option in ASP would be very valuable. You can refer to [his abstract on this particular approach](https://venus2016.files.wordpress.com/2016/02/venus2016_abstracts_sorted_by_author.pdf).
 
-* _**Generate Digital Elevation Maps (DEM) for Venus**_: 
-
-* _**Load the Venus DEMs into OpenSpace**_: 
+If the ASP can be adapted, the next step would be to generate Digital Elevation Models (DEMs) for Venus and load them into OpenSpace's globebrowsing module to visualize these data sets.
 
 ---
 
