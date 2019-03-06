@@ -1,5 +1,13 @@
 > #### Use Collected Image Data to Create Projection Maps of the Sun in OpenSpace
 
+## Hackathon Findings
+
+* tk
+
+## Hackathon Projects
+
+* [See Our Sun Astroheads](https://github.com/HackTheSolarSystem/SeeOurSun_astroheads) and its [presentation](https://github.com/amnh/HackTheSolarSystem/blob/master/presentations/8_SeeOurSun_astroheads.pptx)
+* [See Our Sun](https://github.com/HackTheSolarSystem/SeeOurSun) and its [presentation](https://github.com/amnh/HackTheSolarSystem/blob/master/presentations/7_SeeOurSun.pptx)
 * [Celeste](https://github.com/HackTheSolarSystem/Celeste) and its [presentation](https://github.com/amnh/HackTheSolarSystem/blob/master/presentations/9_HackTheSolarSystem_Celeste.pptx)
 
 ## Background
