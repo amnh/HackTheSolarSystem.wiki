@@ -1,5 +1,7 @@
 > #### Adapt the Open Source NASA Ames Stereo Pipeline for Radar Stereo Images
 
+Hidden Face Of Venus  https://github.com/HackTheSolarSystem/amnh2019-hacksolar-hiddenvenus-
+
 ## Background
 
 Venus is a dim and scorched world of intense heat and volcanism, with temperatures hot enough to melt lead. Similar in structure and size to Earth, Venus spins slowly in the opposite direction of most planets; on Venus, the sun rises in the West and sets in the East, and one day lasts 243 Earth days! The planet has a thick, toxic atmosphere which traps heat in a runaway "greenhouse effect" and makes it nearly impossible to observe its hidden surface features. 
