@@ -8,11 +8,11 @@
 
 * [Teach The Solar System](https://github.com/HackTheSolarSystem/Hack-The-Solar-System)
 
+## Background
+
 You will create an online learning resource (such as an app or web page) at the high school level that teaches computational thinking in the context of solar system science. 
 
 _**This is an open-ended  challenge. Your project can come in the form of a visualization, an infographic, or some other type of interactive media on a web page or even a mobile app.**_
-
-## Background
 
 _**Please note: there will only be one team working on this challenge.**_
 
