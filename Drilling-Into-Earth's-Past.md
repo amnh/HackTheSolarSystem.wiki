@@ -1,5 +1,13 @@
 > #### Experiment With Technologies to Identify the Mineral Composition of Earth's Crust and Mantle Pixel by Pixel.
 
+## Hackathon Findings
+
+* tk
+
+## Hackathon Projects
+
+* [Drilling Earth's Past](https://github.com/HackTheSolarSystem/DrillingEarthsPast) and its [presentation](https://github.com/amnh/HackTheSolarSystem/blob/master/presentations/12_Drilling%20Earth's%20Past.pptx)
+
 ## Background
 
 _**Please note: Aspects of this challenge overlap with the [Meteorite Mineral Mapping](https://github.com/amnh/HackTheSolarSystem/wiki/Meteorite-Mineral-Mapping) challenge. Teams working on either challenge may wish to collaborate or share ideas with one another as they pursue their solutions.**_
