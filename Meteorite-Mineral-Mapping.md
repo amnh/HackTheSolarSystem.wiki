@@ -1,6 +1,5 @@
 > #### Experiment With Technologies to Identify the Mineral Composition of Meteorites Pixel by Pixel
 
-
 ## Hackathon Findings
 
 * tk
