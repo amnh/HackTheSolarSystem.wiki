@@ -1,9 +1,15 @@
 > #### Use Computer Vision and Machine Learning to Discover and Segment Chondrules in Meteorites
 
-Frame-seeker
-Meteoright
-Chondrule Segmentation 3d unet
-3d and 2d Bubbles In Rock Overnight Owls
+## Hackathon Findings
+
+* tk
+
+## Hackathon Projects
+
+* [Frame-seeker](https://github.com/HackTheSolarSystem/frame-seeker) and its [presentation](https://github.com/amnh/HackTheSolarSystem/blob/master/presentations/20_frame-seeker.pptx)
+* [Meteoright](https://github.com/HackTheSolarSystem/Meteoright) and its [presentation](https://github.com/amnh/HackTheSolarSystem/blob/master/presentations/21_Meteoright.pptx)
+* [Chondrule Segmentation 3d unet](https://github.com/HackTheSolarSystem/chondrule_segmentation-3d_unet) and its [presentation](https://github.com/amnh/HackTheSolarSystem/blob/master/presentations/22_chondrule_segmentation_3d_unet.pptx)
+* [3d and 2d Bubbles In Rock Overnight Owls](https://github.com/HackTheSolarSystem/3Dand2DBubblesInRock-OvernightOwls) and its [presentation](https://github.com/amnh/HackTheSolarSystem/blob/master/presentations/19_3Dand2DBubblesInRock-OvernightOwls.pptx)
 
 ## Background
 
