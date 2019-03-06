@@ -1,8 +1,15 @@
 > #### Create Software Tools That Help Us Predict and Quantify Jupiter's Atmospheric Flow.
 
-Storms of Jupiter
-Jupiter Storms
+## Hackathon Findings
 
+* tk
+
+## Hackathon Projects
+
+* [Storms of Jupiter](https://github.com/HackTheSolarSystem/StormsOfJupiter) and its [presentation](https://github.com/amnh/HackTheSolarSystem/blob/master/presentations/15_Storms%20of%20Jupiter.pptx)
+* [Jupiter Storms](https://github.com/HackTheSolarSystem/JupiterStorms) and its [presentation](https://github.com/amnh/HackTheSolarSystem/blob/master/presentations/14_Jupiter%20Storms.pptx)
+	
+	
 ## Background
 
 The planet Jupiter, or the father of the sky, is one of the gas giants in our solar system. A planet which may have no solid core whatsoever, Jupiter is the fifth planet from the Sun, and orbits about 778 million kilometers or 5.2 Astronomical Units (AU) from it (Earth is one AU from the Sun). Jupiter spins much faster than the Earth, with a rotational period of about 10 hours; and with a tilted axis of a mere 5 degrees, it spins nearly upright and thus has no seasons the way Earth and other planets do. Jupiter's fast rotation creates strong jet streams, separating its atmospheric clouds into dark belts and bright zones across long stretches. The several bands you can observe at different latitudes result in spots: vortices and storms along their interacting boundaries that resemble in shape to the ocean eddies (vortices) and atmospheric storms we see on Planet Earth.
