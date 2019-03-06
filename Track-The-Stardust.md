@@ -1,5 +1,13 @@
 > #### Automate the Segmentation of the Tracks Dust Particles Make in Aerogel
 
+## Hackathon Findings
+
+* tk
+
+## Hackathon Projects
+
+* [Star-Track](https://github.com/HackTheSolarSystem/star-track) and its [presentation](https://github.com/amnh/HackTheSolarSystem/blob/master/presentations/13_Star-Track.pptx)
+
 ## Background
 
 [NASA's Stardust mission](https://stardust.jpl.nasa.gov/home/index.html) launched from the Earth twenty years ago on February 7th, 1999, with the primary goal of collecting dust samples from a comet and returning them to Earth for laboratory analysis. Comets are ancient bodies composed of various ices and high temperature mineral rocks from the outermost reaches of the solar system, and contain materials that existed before the formation of the solar system, preserved in their ice for billions of years. Studying comet dust samples tells us about the nature of the comet from which it came, and the early stages of solar system formation and its initial environmental conditions.
