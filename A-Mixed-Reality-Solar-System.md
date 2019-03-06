@@ -6,10 +6,10 @@
 
 ## Hackathon Projects
 
-* [M R Solar System](https://github.com/HackTheSolarSystem/m-r-solar-system) and its [presentation](https://github.com/amnh/HackTheSolarSystem/blob/master/presentations/16_meteorite-mineral-mapping.pptx)
-* [Be A Star](https://github.com/HackTheSolarSystem/beAStar-front), [backend repo](https://github.com/HackTheSolarSystem/beAStar-back) and its [presentation](https://github.com/amnh/HackTheSolarSystem/blob/master/presentations/18_Lapis.pptx)
-* [Space Mobile](https://github.com/HackTheSolarSystem/SpaceMobile) and its [presentation](https://github.com/amnh/HackTheSolarSystem/blob/master/presentations/17_MineralMapping.pptx)
-* [Solar System VR-ified](https://github.com/HackTheSolarSystem/solar-system-vrified) and its [presentation](https://github.com/amnh/HackTheSolarSystem/blob/master/presentations/16_meteorite-mineral-mapping.pptx)
+* [M R Solar System](https://github.com/HackTheSolarSystem/m-r-solar-system) and its [presentation](https://github.com/amnh/HackTheSolarSystem/blob/master/presentations/1_m-r-solar-system.pptx)
+* [Be A Star](https://github.com/HackTheSolarSystem/beAStar-front), [backend repo](https://github.com/HackTheSolarSystem/beAStar-back) and its [presentation](https://github.com/amnh/HackTheSolarSystem/blob/master/presentations/4_beAStar.pptx)
+* [Space Mobile](https://github.com/HackTheSolarSystem/SpaceMobile) and its [presentation](https://github.com/amnh/HackTheSolarSystem/blob/master/presentations/3_SpaceMobile.pptx)
+* [Solar System VR-ified](https://github.com/HackTheSolarSystem/solar-system-vrified) and its [presentation](https://github.com/amnh/HackTheSolarSystem/blob/master/presentations/2_VRify%20the%20Solar%20System.pptx)
 * [Mixed Reality Flatiron](https://github.com/HackTheSolarSystem/MixedRealityFlatIron) and its [presentation](https://github.com/amnh/HackTheSolarSystem/blob/master/presentations/18_Lapis.pptx)
 * [Humane Spice Import](https://github.com/HackTheSolarSystem/humane-spice-import) and its [presentation](https://github.com/amnh/HackTheSolarSystem/blob/master/presentations/11_Humane%20SPICE%20Import.pptx)
 
