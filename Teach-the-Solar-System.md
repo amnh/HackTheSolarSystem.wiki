@@ -1,5 +1,7 @@
 > ####  Help High School Students Explore the Solar System While Developing Their Computational Thinking Skills
 
+* [Teach The Solar System](https://github.com/HackTheSolarSystem/Hack-The-Solar-System) and its [presentation](https://github.com/amnh/HackTheSolarSystem/blob/master/presentations/17_MineralMapping.pptx)
+
 You will create an online learning resource (such as an app or web page) at the high school level that teaches computational thinking in the context of solar system science. 
 
 _**This is an open-ended  challenge. Your project can come in the form of a visualization, an infographic, or some other type of interactive media on a web page or even a mobile app.**_
