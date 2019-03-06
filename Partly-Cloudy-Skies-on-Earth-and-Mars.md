@@ -7,7 +7,6 @@
 ## Hackathon Projects
 
 * [GS Weather Check](https://github.com/HackTheSolarSystem/goldmansachs-gs-weather-check-on-earth-and-mars) and its [presentation](https://github.com/amnh/HackTheSolarSystem/blob/master/presentations/5_goldmansachs-gs-weather-check-on-earth-and-mars.pptx)
-* [Celeste](https://github.com/HackTheSolarSystem/Celeste) and its [presentation](https://github.com/amnh/HackTheSolarSystem/blob/master/presentations/9_HackTheSolarSystem_Celeste.pptx)
 * [Team Watney](https://github.com/HackTheSolarSystem/TeamWatney) and its [presentation](https://github.com/amnh/HackTheSolarSystem/blob/master/presentations/6_TeamWatney.pptx)
 
 ## Background
