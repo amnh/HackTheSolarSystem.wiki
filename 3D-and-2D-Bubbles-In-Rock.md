@@ -1,5 +1,10 @@
 > #### Use Computer Vision and Machine Learning to Discover and Segment Chondrules in Meteorites
 
+Frame-seeker
+Meteoright
+Chondrule Segmentation 3d unet
+3d and 2d Bubbles In Rock Overnight Owls
+
 ## Background
 
 ### Abstract
