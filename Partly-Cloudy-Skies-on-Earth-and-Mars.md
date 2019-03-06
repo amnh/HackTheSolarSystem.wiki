@@ -1,5 +1,10 @@
 > #### Build a Prototype Server System that Gathers Satellite Data and Incorporates Daily Planetary Weather into OpenSpace
 
+GS Weather Check https://github.com/HackTheSolarSystem/goldmansachs-gs-weather-check-on-earth-and-mars
+Celeste https://github.com/HackTheSolarSystem/Celeste
+Team Watney https://github.com/HackTheSolarSystem/TeamWatney
+
+
 ## Background
 
 _**Please note: It is HIGHLY recommended that you download OpenSpace, install it, and play with it prior to coming to the hackathon. OpenSpace is beta software, and it may take some time for you to get it running on your laptop. Save that time and do it before the hackathon! You can get support at the official OpenSpace Slack channel, see Resources at the bottom of this page.**_
