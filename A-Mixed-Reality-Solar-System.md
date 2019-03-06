@@ -1,5 +1,23 @@
 > #### Experiment with Multi-User Mixed Reality Experiences to Educate Others About the Solar System
 
+M R Solar System
+Be A Star
+Space Mobile
+Solar System VR-ified
+Mixed Reality Flatiron
+Teach The Solar System
+
+https://github.com/HackTheSolarSystem/m-r-solar-system
+https://github.com/HackTheSolarSystem/beAStar-front
+https://github.com/HackTheSolarSystem/SpaceMobile
+https://github.com/HackTheSolarSystem/solar-system-vrified
+https://github.com/HackTheSolarSystem/MixedRealityFlatIron
+https://github.com/HackTheSolarSystem/Hack-The-Solar-System
+
+Humane Spice Import
+https://github.com/HackTheSolarSystem/humane-spice-import
+https://github.com/amnh/HackTheSolarSystem/blob/master/presentations/11_Humane%20SPICE%20Import.pptx
+
 ## Background
 
 The Science Visualization Group at AMNH (SVG - formerly known as Science Bulletins) is responsible for the production of a great deal of content for education, outreach, and science communication (including podcasts, graphics, interactives, videos, and space shows played in the Hayden Planetarium and around the world); for the administration of various programs and grants related to science visualization (including the [OpenSpace](https://www.openspaceproject.com/) project); and also for the exploration of new tools and technologies to improve and enhance exhibits or other Museum visitor experiences.
