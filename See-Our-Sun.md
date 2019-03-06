@@ -1,5 +1,7 @@
 > #### Use Collected Image Data to Create Projection Maps of the Sun in OpenSpace
 
+* [Celeste](https://github.com/HackTheSolarSystem/Celeste) and its [presentation](https://github.com/amnh/HackTheSolarSystem/blob/master/presentations/9_HackTheSolarSystem_Celeste.pptx)
+
 ## Background
 
 _**Please note: It is HIGHLY recommended that you download OpenSpace, install it, and play with it prior to coming to the hackathon. For this challenge you will need a special build of the software which enables solar browsing (linked below). OpenSpace is beta software, and it may take some time for you to get it running on your laptop. Save that time and do it before the hackathon! You can get support at the official OpenSpace Slack channel, see Resources at the bottom of this page.**_
