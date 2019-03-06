@@ -1,5 +1,16 @@
 > #### Experiment With Technologies to Identify the Mineral Composition of Meteorites Pixel by Pixel
 
+
+## Hackathon Findings
+
+* tk
+
+## Hackathon Projects
+
+* [Meteorite Mineral Mapping](https://github.com/HackTheSolarSystem/meteorite-mineral-mapping) and its [presentation](https://github.com/amnh/HackTheSolarSystem/blob/master/presentations/16_meteorite-mineral-mapping.pptx)
+* [Lapis](https://github.com/HackTheSolarSystem/Lapis) and its [presentation](https://github.com/amnh/HackTheSolarSystem/blob/master/presentations/18_Lapis.pptx)
+* [Mineral Mapping](https://github.com/HackTheSolarSystem/MineralMapping) and its [presentation](https://github.com/amnh/HackTheSolarSystem/blob/master/presentations/17_MineralMapping.pptx)
+
 ## Background
 
 _**Please note: Aspects of this challenge overlap with the [Drilling Into Earth's Past](https://github.com/amnh/HackTheSolarSystem/wiki/Drilling-Into-Earth%27s-Past) challenge. Teams working on either challenge may wish to collaborate or share ideas with one another as they pursue their solutions.**_
