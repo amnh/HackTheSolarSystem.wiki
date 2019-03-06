@@ -1,9 +1,14 @@
 > #### Build a Prototype Server System that Gathers Satellite Data and Incorporates Daily Planetary Weather into OpenSpace
 
-GS Weather Check https://github.com/HackTheSolarSystem/goldmansachs-gs-weather-check-on-earth-and-mars
-Celeste https://github.com/HackTheSolarSystem/Celeste
-Team Watney https://github.com/HackTheSolarSystem/TeamWatney
+## Hackathon Findings
 
+* tk
+
+## Hackathon Projects
+
+* [GS Weather Check](https://github.com/HackTheSolarSystem/goldmansachs-gs-weather-check-on-earth-and-mars) and its [presentation](https://github.com/amnh/HackTheSolarSystem/blob/master/presentations/5_goldmansachs-gs-weather-check-on-earth-and-mars.pptx)
+* [Celeste](https://github.com/HackTheSolarSystem/Celeste) and its [presentation](https://github.com/amnh/HackTheSolarSystem/blob/master/presentations/9_HackTheSolarSystem_Celeste.pptx)
+* [Team Watney](https://github.com/HackTheSolarSystem/TeamWatney) and its [presentation](https://github.com/amnh/HackTheSolarSystem/blob/master/presentations/6_TeamWatney.pptx)
 
 ## Background
 
