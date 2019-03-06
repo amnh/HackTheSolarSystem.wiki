@@ -1,18 +1,16 @@
 > #### Experiment with Multi-User Mixed Reality Experiences to Educate Others About the Solar System
 
-M R Solar System
-Be A Star
-Space Mobile
-Solar System VR-ified
-Mixed Reality Flatiron
-Teach The Solar System
+## Hackathon Findings
 
-https://github.com/HackTheSolarSystem/m-r-solar-system
-https://github.com/HackTheSolarSystem/beAStar-front https://github.com/HackTheSolarSystem/beAStar-back
-https://github.com/HackTheSolarSystem/SpaceMobile
-https://github.com/HackTheSolarSystem/solar-system-vrified
-https://github.com/HackTheSolarSystem/MixedRealityFlatIron
-https://github.com/HackTheSolarSystem/Hack-The-Solar-System
+* tk
+
+## Hackathon Projects
+
+* [M R Solar System](https://github.com/HackTheSolarSystem/m-r-solar-system) and its [presentation](https://github.com/amnh/HackTheSolarSystem/blob/master/presentations/16_meteorite-mineral-mapping.pptx)
+* [Be A Star](https://github.com/HackTheSolarSystem/beAStar-front), [backend repo](https://github.com/HackTheSolarSystem/beAStar-back) and its [presentation](https://github.com/amnh/HackTheSolarSystem/blob/master/presentations/18_Lapis.pptx)
+* [Space Mobile](https://github.com/HackTheSolarSystem/SpaceMobile) and its [presentation](https://github.com/amnh/HackTheSolarSystem/blob/master/presentations/17_MineralMapping.pptx)
+* [Solar System VR-ified](https://github.com/HackTheSolarSystem/solar-system-vrified) and its [presentation](https://github.com/amnh/HackTheSolarSystem/blob/master/presentations/16_meteorite-mineral-mapping.pptx)
+* [Mixed Reality Flatiron](https://github.com/HackTheSolarSystem/MixedRealityFlatIron) and its [presentation](https://github.com/amnh/HackTheSolarSystem/blob/master/presentations/18_Lapis.pptx)
 
 Humane Spice Import
 https://github.com/HackTheSolarSystem/humane-spice-import
