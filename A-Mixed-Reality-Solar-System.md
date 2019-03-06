@@ -8,7 +8,7 @@ Mixed Reality Flatiron
 Teach The Solar System
 
 https://github.com/HackTheSolarSystem/m-r-solar-system
-https://github.com/HackTheSolarSystem/beAStar-front
+https://github.com/HackTheSolarSystem/beAStar-front https://github.com/HackTheSolarSystem/beAStar-back
 https://github.com/HackTheSolarSystem/SpaceMobile
 https://github.com/HackTheSolarSystem/solar-system-vrified
 https://github.com/HackTheSolarSystem/MixedRealityFlatIron
