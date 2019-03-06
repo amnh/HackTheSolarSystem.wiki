@@ -1,7 +1,12 @@
 > #### Adapt the Open Source NASA Ames Stereo Pipeline for Radar Stereo Images
 
-Hidden Face Of Venus  https://github.com/HackTheSolarSystem/amnh2019-hacksolar-hiddenvenus-
-https://github.com/amnh/HackTheSolarSystem/blob/master/presentations/10_amnh2019-hacksolar-hiddenvenus.pptx
+## Hackathon Findings
+
+* tk
+
+## Hackathon Projects
+
+* [Hidden Face Of Venus](https://github.com/HackTheSolarSystem/amnh2019-hacksolar-hiddenvenus-) and its [presentation](https://github.com/amnh/HackTheSolarSystem/blob/master/presentations/10_amnh2019-hacksolar-hiddenvenus.pptx)
 
 ## Background
 
