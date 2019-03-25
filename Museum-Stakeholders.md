@@ -9,3 +9,4 @@ The museum curators, scientists, researchers, and staff below are the owners of 
 * [**Nick Bartzokas**](https://github.com/amnh/HackTheSolarSystem/wiki/Nick-Bartzokas)
 * [**Gabrielle Rabinowitz**](https://github.com/amnh/HackTheSolarSystem/wiki/Gabrielle-Rabinowitz)
 * [**Yvonne De La Pena**](https://github.com/amnh/HackTheSolarSystem/wiki/Yvonne-De-La-Pena)
+* [**Rebecca Greenberger**](https://github.com/amnh/HackTheSolarSystem/wiki/Rebecca-Greenberger)
